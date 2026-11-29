@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "dde8ebd6d16f072136200162b35dfc60659af61d8d4b0ea60b40cfc571764338",
-  "products": 27600,
+  "sourceSha256": "2ef94274a73bb0556a6517c74cf0b9830509b089e850090c5ff8ff3603da6f27",
+  "products": 27742,
   "unassigned": 3,
   "brands": [
     {
@@ -729,9 +729,9 @@
       "id_brand": 6112,
       "brand": "NextShapes",
       "file": "id_nextshapes.json",
-      "entries": 85,
-      "bytes": 106779,
-      "sha256": "a546dcc65cf8fc380add8a2843e92e2cfb7807f46ce5011bbd974fc6cb0f98f6"
+      "entries": 127,
+      "bytes": 159727,
+      "sha256": "7e216e31a57d22ffb021e9e12e6c8f6df6b9c0bd09fa4b21c101c4de2ee59151"
     },
     {
       "id_brand": 35857,
@@ -785,9 +785,9 @@
       "id_brand": 50604,
       "brand": "Polymaker",
       "file": "id_polymaker.json",
-      "entries": 894,
-      "bytes": 1140550,
-      "sha256": "b83e36774cab21805fa9d406137619bbb0e64bb2fad0092f6d011128977d93a0"
+      "entries": 900,
+      "bytes": 1147772,
+      "sha256": "88da219c89cc562a0e5c0bb4fa79356dbe67ddd2d937d21958d82ba1801ddb64"
     },
     {
       "id_brand": 18629,
@@ -866,8 +866,8 @@
       "brand": "Rosa3D",
       "file": "id_rosa3d.json",
       "entries": 558,
-      "bytes": 719213,
-      "sha256": "053a563ce3fe05df593dd6bcecaf14a9f8dbba99fb89f50420b39b703cb10b09"
+      "bytes": 719305,
+      "sha256": "a130779c444ba16adc2ceebb5964f3ebc1ed9c578519a67395b2a5eaae3b6d30"
     },
     {
       "id_brand": 1068,
@@ -972,6 +972,14 @@
       "entries": 119,
       "bytes": 148612,
       "sha256": "50ca7591ae46006edba22d6cad4c3d03cd6cc72c6f9224c24303727915f35ff7"
+    },
+    {
+      "id_brand": 46915,
+      "brand": "SunDots",
+      "file": "id_sundots.json",
+      "entries": 94,
+      "bytes": 116783,
+      "sha256": "ebe2ea18fa033b04c42fa4112059db4d5c6aad5b21206f01fd0c6ac86b16fad4"
     },
     {
       "id_brand": 51857,

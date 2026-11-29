@@ -56,7 +56,7 @@
     "series": "PC-ABS",
     "sku": "PWB-3D-F5045",
     "title": "PC-ABS - Black",
-    "updated_at": 1794434124112
+    "updated_at": 1795968801033
   },
   {
     "RFID_Data": {
@@ -2474,7 +2474,7 @@
     "series": "PP GF30",
     "sku": "PWB-3D-F4935",
     "title": "PP GF30 - Black",
-    "updated_at": 1794993963642
+    "updated_at": 1795968844548
   },
   {
     "RFID_Data": {
@@ -4294,7 +4294,7 @@
     "series": "PC-ABS",
     "sku": "PWB-3D-F4996",
     "title": "PC-ABS - Natural Ivory",
-    "updated_at": 1794434124112
+    "updated_at": 1795968805978
   },
   {
     "RFID_Data": {
@@ -7576,7 +7576,7 @@
     "series": "PC+PTFE",
     "sku": "PWB-3D-F0084",
     "title": "PC+PTFE - White",
-    "updated_at": 1794434124112
+    "updated_at": 1795968840085
   },
   {
     "RFID_Data": {
@@ -10556,7 +10556,7 @@
     "series": "PEBA-UV",
     "sku": "PWB-3D-F5123",
     "title": "PEBA-UV - Red",
-    "updated_at": 1794434124112
+    "updated_at": 1795968810899
   },
   {
     "RFID_Data": {
@@ -17891,7 +17891,7 @@
     "series": "PP GF30",
     "sku": "PWB-3D-F4936",
     "title": "PP GF30 - Natural",
-    "updated_at": 1794994014207
+    "updated_at": 1795968849362
   },
   {
     "RFID_Data": {
@@ -18005,7 +18005,7 @@
     "series": "ROSA-Flex 88A",
     "sku": "PWB-3D-F0244",
     "title": "ROSA-Flex 88A - Glow in The Dark",
-    "updated_at": 1794434124112
+    "updated_at": 1795969420134
   },
   {
     "RFID_Data": {
@@ -20340,19 +20340,19 @@
         "#61993B"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2850747433,
-    "img_src": null,
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=2850747433&v=1795970597",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PETG",
@@ -20362,7 +20362,7 @@
     "series": "PET-G Standard HS",
     "sku": "PWB-3D-F5112",
     "title": "PET-G Standard HS - Bright Green [RAL 6018]",
-    "updated_at": 1794434124112
+    "updated_at": 1795970592656
   },
   {
     "RFID_Data": {
@@ -23473,18 +23473,18 @@
     "aspect2": null,
     "barcode": "5907753135865",
     "brand": "Rosa3D",
-    "color": "#000000FF",
+    "color": "#000000",
     "color_info": {
       "colors": [
-        "#000000FF"
+        "#000000"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -23494,8 +23494,8 @@
       "type": "mono"
     },
     "id": 3275001219,
-    "img_src": "https://cdn.tigertag.io/img?id=3275001219&v=1",
-    "info1": true,
+    "img_src": "https://cdn.tigertag.io/img?id=3275001219&v=1795968537",
+    "info1": false,
     "info2": false,
     "info3": false,
     "material": "PCTG",
@@ -23505,7 +23505,7 @@
     "series": "PCTG",
     "sku": "PWB-3D-F04330",
     "title": "PCTG - Black",
-    "updated_at": 1795817912332
+    "updated_at": 1795968533065
   },
   {
     "RFID_Data": {
@@ -24148,7 +24148,7 @@
     "series": "PEBA-UV",
     "sku": "PWB-3D-F5108",
     "title": "PEBA-UV - Black",
-    "updated_at": 1794434124112
+    "updated_at": 1795968815711
   },
   {
     "RFID_Data": {
@@ -24325,7 +24325,7 @@
     "series": "PEBA-UV",
     "sku": "PWB-3D-F5125",
     "title": "PEBA-UV - Transparent",
-    "updated_at": 1794434124112
+    "updated_at": 1795968820779
   },
   {
     "RFID_Data": {
@@ -26167,7 +26167,7 @@
     "series": "PEBA-UV",
     "sku": "PWB-3D-F5120",
     "title": "PEBA-UV - White",
-    "updated_at": 1794434124112
+    "updated_at": 1795968825596
   },
   {
     "RFID_Data": {
@@ -27340,12 +27340,12 @@
         "#9B2423"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 3001",
       "ral_delta_e": 1.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -27355,8 +27355,8 @@
       "type": "mono"
     },
     "id": 3659900456,
-    "img_src": null,
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=3659900456&v=1795970631",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PETG",
@@ -27366,7 +27366,7 @@
     "series": "PET-G Standard HS",
     "sku": "PWB-3D-F5113",
     "title": "PET-G Standard HS - Dark Red [RAL 3001]",
-    "updated_at": 1794434124112
+    "updated_at": 1795970627396
   },
   {
     "RFID_Data": {
@@ -28276,7 +28276,7 @@
     "series": "PEBA-UV",
     "sku": "PWB-3D-F5124",
     "title": "PEBA-UV - Orange",
-    "updated_at": 1794434124112
+    "updated_at": 1795968830501
   },
   {
     "RFID_Data": {
@@ -31346,7 +31346,7 @@
     "series": "PEBA-UV",
     "sku": "PWB-3D-F5122",
     "title": "PEBA-UV - Gray",
-    "updated_at": 1794434124112
+    "updated_at": 1795968835255
   },
   {
     "RFID_Data": {
