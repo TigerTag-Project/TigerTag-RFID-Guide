@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "2ef94274a73bb0556a6517c74cf0b9830509b089e850090c5ff8ff3603da6f27",
-  "products": 27742,
+  "sourceSha256": "27c670f82a7b971c656cf380cf91021e72237bcf391ae6111b4bc70731f81535",
+  "products": 28082,
   "unassigned": 3,
   "brands": [
     {
@@ -162,8 +162,8 @@
       "brand": "ArianePlast",
       "file": "id_arianeplast.json",
       "entries": 643,
-      "bytes": 815584,
-      "sha256": "50da0bae4b8cb9e40428054000e7751bd30d5136bf69422ffe2faa0215e8bda5"
+      "bytes": 815567,
+      "sha256": "842f1601b7f42248d07af8c2f5cd528973f71e9786724449dede044f5d5e12e2"
     },
     {
       "id_brand": 45678,
@@ -606,6 +606,14 @@
       "sha256": "ef929d07e37e356e5b4d957799d91e22bb8bca5b0fd851fd17117411cd11b7e8"
     },
     {
+      "id_brand": 4742,
+      "brand": "Insignia",
+      "file": "id_insignia.json",
+      "entries": 53,
+      "bytes": 66598,
+      "sha256": "ad88e5453befd8833b1ba5a396f745d71465539ce28104c498103804594e1317"
+    },
+    {
       "id_brand": 2049,
       "brand": "Inslogic",
       "file": "id_inslogic.json",
@@ -700,6 +708,14 @@
       "entries": 177,
       "bytes": 221317,
       "sha256": "72d05741dfac34b2dfe05affd72495a11f6244702af485c8291a0e722d1cc981"
+    },
+    {
+      "id_brand": 41444,
+      "brand": "Make Market",
+      "file": "id_make_market.json",
+      "entries": 18,
+      "bytes": 22353,
+      "sha256": "e3039b6dffa1265591b407f574a73a222647ad578a1e8c5928caebc8771fa569"
     },
     {
       "id_brand": 5048,
@@ -977,9 +993,9 @@
       "id_brand": 46915,
       "brand": "SunDots",
       "file": "id_sundots.json",
-      "entries": 94,
-      "bytes": 116783,
-      "sha256": "ebe2ea18fa033b04c42fa4112059db4d5c6aad5b21206f01fd0c6ac86b16fad4"
+      "entries": 114,
+      "bytes": 141706,
+      "sha256": "14e0e1777a4881ee7e66935605511568a5f27bc237e92d041177fe452983c21c"
     },
     {
       "id_brand": 51857,
@@ -1094,6 +1110,14 @@
       "sha256": "26b525b66c9b509948a94b0e8169b613033ea8d1a38efa00b8e67251c1737233"
     },
     {
+      "id_brand": 41564,
+      "brand": "XYZprinting",
+      "file": "id_xyzprinting.json",
+      "entries": 25,
+      "bytes": 31431,
+      "sha256": "38319b698c93c55d1bc4962f9edd1e58c32179d3d382638a41952992e497c8ba"
+    },
+    {
       "id_brand": 52757,
       "brand": "Yumi",
       "file": "id_yumi.json",
@@ -1116,6 +1140,14 @@
       "entries": 289,
       "bytes": 365472,
       "sha256": "43d96d82a1e84d67bc2aa917bd644f73fa361612d74f17e09baa257054d8e023"
+    },
+    {
+      "id_brand": 12373,
+      "brand": "ZYLtech",
+      "file": "id_zyltech.json",
+      "entries": 224,
+      "bytes": 285989,
+      "sha256": "7a8d4cf5a6441d61786c8d62706dfa2e1168f210542fe6cf1db0848608cb95a4"
     }
   ]
 }
