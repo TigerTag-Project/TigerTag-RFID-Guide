@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "27c670f82a7b971c656cf380cf91021e72237bcf391ae6111b4bc70731f81535",
-  "products": 28082,
+  "sourceSha256": "379718e17375c4830d8092a10255c6c58c97b7b5d7c40220f27a4471036b319e",
+  "products": 28063,
   "unassigned": 3,
   "brands": [
     {
@@ -161,9 +161,9 @@
       "id_brand": 23181,
       "brand": "ArianePlast",
       "file": "id_arianeplast.json",
-      "entries": 643,
-      "bytes": 815567,
-      "sha256": "842f1601b7f42248d07af8c2f5cd528973f71e9786724449dede044f5d5e12e2"
+      "entries": 622,
+      "bytes": 788912,
+      "sha256": "8fc9d61c9d9a8cc13d89c9588002e0e43eced08e794f5523de3244d73bc422f8"
     },
     {
       "id_brand": 45678,
@@ -367,11 +367,11 @@
     },
     {
       "id_brand": 47930,
-      "brand": "eSun",
+      "brand": "eSUN",
       "file": "id_esun.json",
       "entries": 438,
       "bytes": 549506,
-      "sha256": "121e8d6febb8575bd05984f8487064b869f08da1ba6b9d8bbe6a1cbe4c5752f9"
+      "sha256": "4eb44d2656b13c7adcb0254239135c5756980e8785e9b72975e750cfad385fd9"
     },
     {
       "id_brand": 7674,
@@ -713,9 +713,9 @@
       "id_brand": 41444,
       "brand": "Make Market",
       "file": "id_make_market.json",
-      "entries": 18,
-      "bytes": 22353,
-      "sha256": "e3039b6dffa1265591b407f574a73a222647ad578a1e8c5928caebc8771fa569"
+      "entries": 20,
+      "bytes": 24819,
+      "sha256": "75767cb8f806f8abeb2996393dfd43f65cff0927576e3826fd995606593432cc"
     },
     {
       "id_brand": 5048,
