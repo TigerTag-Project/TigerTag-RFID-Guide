@@ -206,7 +206,7 @@
       "type": "mono"
     },
     "id": 24661484,
-    "img_src": "https://cdn.tigertag.io/img?id=24661484&v=1796132187",
+    "img_src": "https://cdn.tigertag.io/img?id=24661484&v=1796226783",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -217,7 +217,7 @@
     "series": "PCTG",
     "sku": "PCTG-ROUGE",
     "title": "PCTG - Rouge",
-    "updated_at": 1796132183224
+    "updated_at": 1796226780136
   },
   {
     "RFID_Data": {
@@ -316,7 +316,7 @@
       "type": "mono"
     },
     "id": 26683483,
-    "img_src": "https://cdn.tigertag.io/img?id=26683483&v=1796216432",
+    "img_src": "https://cdn.tigertag.io/img?id=26683483&v=1796225648",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -327,7 +327,7 @@
     "series": "INGEO 4043D",
     "sku": "B28H1-28M-28B1",
     "title": "INGEO 4043D - Vert Translucide",
-    "updated_at": 1796216428348
+    "updated_at": 1796225644849
   },
   {
     "RFID_Data": {
@@ -371,7 +371,7 @@
       "type": "mono"
     },
     "id": 36964070,
-    "img_src": "https://cdn.tigertag.io/img?id=36964070&v=1796198018",
+    "img_src": "https://cdn.tigertag.io/img?id=36964070&v=1796224960",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -382,7 +382,7 @@
     "series": "PLA+ Minéraux Marins",
     "sku": "G25-27H1-8K",
     "title": "PLA+ Minéraux Marins - Moule",
-    "updated_at": 1796198014530
+    "updated_at": 1796224956489
   },
   {
     "RFID_Data": {
@@ -540,7 +540,7 @@
       "type": "mono"
     },
     "id": 66474877,
-    "img_src": "https://cdn.tigertag.io/img?id=66474877&v=1796125173",
+    "img_src": "https://cdn.tigertag.io/img?id=66474877&v=1796228673",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -551,7 +551,7 @@
     "series": "TPU 95A",
     "sku": "G18-TPU95AVIO05",
     "title": "TPU 95A - Violet",
-    "updated_at": 1796125169358
+    "updated_at": 1796228669053
   },
   {
     "RFID_Data": {
@@ -874,7 +874,7 @@
       "type": "mono"
     },
     "id": 93563554,
-    "img_src": "https://cdn.tigertag.io/img?id=93563554&v=1796203411",
+    "img_src": "https://cdn.tigertag.io/img?id=93563554&v=1796226394",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -885,14 +885,14 @@
     "series": "INGEO 4043D",
     "sku": "B29H1-29M-29B1",
     "title": "INGEO 4043D - Jaune",
-    "updated_at": 1796203407194
+    "updated_at": 1796226389722
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 180,
-      "color_g": 105,
-      "color_r": 255,
+      "color_b": 157,
+      "color_g": 126,
+      "color_r": 220,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -912,10 +912,10 @@
     "aspect2": null,
     "barcode": "3760349167358",
     "brand": "ArianePlast",
-    "color": "#FF69B4",
+    "color": "#DC7E9D",
     "color_info": {
       "colors": [
-        "#FF69B4"
+        "#DC7E9D"
       ],
       "pantone": null,
       "pantones": [],
@@ -940,7 +940,7 @@
     "series": "PLA+ Silk",
     "sku": "REFPLASILKROSE",
     "title": "PLA+ Silk - Rose",
-    "updated_at": 1796217784479
+    "updated_at": 1796284151532
   },
   {
     "RFID_Data": {
@@ -1169,9 +1169,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 163,
-      "color_g": 86,
-      "color_r": 0,
+      "color_b": 174,
+      "color_g": 125,
+      "color_r": 12,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -1191,24 +1191,20 @@
     "aspect2": null,
     "barcode": "3760276363847",
     "brand": "ArianePlast",
-    "color": "#0056A3",
+    "color": "#0C7DAE",
     "color_info": {
       "colors": [
-        "#0056A3"
+        "#0C7DAE"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 5017",
-      "ral_delta_e": 2.9,
-      "ral_source": "auto",
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
       "ral_source_url": null,
       "ral_source_urls": [],
-      "ral_sources": [
-        "auto"
-      ],
-      "rals": [
-        "RAL 5017"
-      ],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 140697745,
@@ -1223,7 +1219,7 @@
     "series": "PLA Eco",
     "sku": "L13",
     "title": "PLA Eco - Bleu",
-    "updated_at": 1796132837919
+    "updated_at": 1796284151532
   },
   {
     "RFID_Data": {
@@ -1377,7 +1373,7 @@
       "type": "mono"
     },
     "id": 158813595,
-    "img_src": "https://cdn.tigertag.io/img?id=158813595&v=1796219353",
+    "img_src": "https://cdn.tigertag.io/img?id=158813595&v=1796227478",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1388,14 +1384,14 @@
     "series": "PLA+ ADN Anti-Contrefaçon",
     "sku": "F-ADNPLABLANC1-8K",
     "title": "PLA+ ADN Anti-Contrefaçon - Blanc",
-    "updated_at": 1796219350124
+    "updated_at": 1796227474119
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 114,
-      "color_g": 197,
-      "color_r": 147,
+      "color_b": 180,
+      "color_g": 181,
+      "color_r": 152,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -1415,10 +1411,10 @@
     "aspect2": null,
     "barcode": "3760349162377",
     "brand": "ArianePlast",
-    "color": "#93C572",
+    "color": "#98B5B4",
     "color_info": {
       "colors": [
-        "#93C572"
+        "#98B5B4"
       ],
       "pantone": null,
       "pantones": [],
@@ -1443,7 +1439,7 @@
     "series": "INGEO 4043D",
     "sku": "REFPLAPISTACHE",
     "title": "INGEO 4043D - Pistache",
-    "updated_at": 1796216734929
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
@@ -1719,7 +1715,7 @@
       "type": "mono"
     },
     "id": 202585908,
-    "img_src": "https://cdn.tigertag.io/img?id=202585908&v=1796130685",
+    "img_src": "https://cdn.tigertag.io/img?id=202585908&v=1796227881",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1730,7 +1726,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85AVIOLET500175",
     "title": "TPU 85A - Violet",
-    "updated_at": 1796130681233
+    "updated_at": 1796227877494
   },
   {
     "RFID_Data": {
@@ -1833,7 +1829,7 @@
       "type": "mono"
     },
     "id": 215408464,
-    "img_src": "https://cdn.tigertag.io/img?id=215408464&v=1796121789",
+    "img_src": "https://cdn.tigertag.io/img?id=215408464&v=1796227232",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1844,7 +1840,7 @@
     "series": "PLA Wood",
     "sku": "F-WOODLIEGE330",
     "title": "PLA Wood - Liege Cork",
-    "updated_at": 1796121783968
+    "updated_at": 1796227228446
   },
   {
     "RFID_Data": {
@@ -1947,7 +1943,7 @@
       "type": "mono"
     },
     "id": 230744740,
-    "img_src": "https://cdn.tigertag.io/img?id=230744740&v=1796199915",
+    "img_src": "https://cdn.tigertag.io/img?id=230744740&v=1796225457",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1958,7 +1954,7 @@
     "series": "INGEO 4043D",
     "sku": "A11H1-11M-11B1-23K",
     "title": "INGEO 4043D - Bleu Gris",
-    "updated_at": 1796199911670
+    "updated_at": 1796225454168
   },
   {
     "RFID_Data": {
@@ -2061,7 +2057,7 @@
       "type": "mono"
     },
     "id": 253168816,
-    "img_src": "https://cdn.tigertag.io/img?id=253168816&v=1796197800",
+    "img_src": "https://cdn.tigertag.io/img?id=253168816&v=1796224753",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2072,7 +2068,7 @@
     "series": "PLA+ Minéraux Marins",
     "sku": "G24M-G24B1-23K",
     "title": "PLA+ Minéraux Marins - Huitre",
-    "updated_at": 1796197795795
+    "updated_at": 1796224749336
   },
   {
     "RFID_Data": {
@@ -2120,7 +2116,7 @@
       "type": "mono"
     },
     "id": 257069887,
-    "img_src": "https://cdn.tigertag.io/img?id=257069887&v=1796143095",
+    "img_src": "https://cdn.tigertag.io/img?id=257069887&v=1796224770",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2131,7 +2127,7 @@
     "series": "PLA+ Conducteur",
     "sku": "PLACOND1175",
     "title": "PLA+ Conducteur - Noir",
-    "updated_at": 1796143090690
+    "updated_at": 1796224766220
   },
   {
     "RFID_Data": {
@@ -2175,7 +2171,7 @@
       "type": "mono"
     },
     "id": 257624996,
-    "img_src": "https://cdn.tigertag.io/img?id=257624996&v=1796199949",
+    "img_src": "https://cdn.tigertag.io/img?id=257624996&v=1796225591",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2186,7 +2182,7 @@
     "series": "INGEO 4043D",
     "sku": "A11H1-11M-11B1-8K",
     "title": "INGEO 4043D - Bleu Gris",
-    "updated_at": 1796199946026
+    "updated_at": 1796225587067
   },
   {
     "RFID_Data": {
@@ -2301,9 +2297,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 158,
-      "color_g": 66,
-      "color_r": 249,
+      "color_b": 221,
+      "color_g": 187,
+      "color_r": 238,
       "data1": 56,
       "data2": 220,
       "data3": 270,
@@ -2323,10 +2319,10 @@
     "aspect2": null,
     "barcode": "3760349168584",
     "brand": "ArianePlast",
-    "color": "#F9429E",
+    "color": "#EEBBDD",
     "color_info": {
       "colors": [
-        "#F9429E"
+        "#EEBBDD"
       ],
       "pantone": null,
       "pantones": [],
@@ -2351,7 +2347,7 @@
     "series": "PETG",
     "sku": "3760349168584",
     "title": "PETG - Rose Bonbon",
-    "updated_at": 1796140156100
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
@@ -2395,7 +2391,7 @@
       "type": "mono"
     },
     "id": 273211914,
-    "img_src": "https://cdn.tigertag.io/img?id=273211914&v=1796130121",
+    "img_src": "https://cdn.tigertag.io/img?id=273211914&v=1796227973",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2406,7 +2402,7 @@
     "series": "TPU 85A",
     "sku": "3760349160403",
     "title": "TPU 85A - Corail Pantone 16-1546",
-    "updated_at": 1796130117629
+    "updated_at": 1796227969313
   },
   {
     "RFID_Data": {
@@ -2505,7 +2501,7 @@
       "type": "mono"
     },
     "id": 276524378,
-    "img_src": "https://cdn.tigertag.io/img?id=276524378&v=1796123757",
+    "img_src": "https://cdn.tigertag.io/img?id=276524378&v=1796224110",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2516,7 +2512,7 @@
     "series": "ABS",
     "sku": "F9H1-9M-9B1",
     "title": "ABS - Translucide",
-    "updated_at": 1796123753198
+    "updated_at": 1796224106474
   },
   {
     "RFID_Data": {
@@ -2560,7 +2556,7 @@
       "type": "mono"
     },
     "id": 278978079,
-    "img_src": "https://cdn.tigertag.io/img?id=278978079&v=1796219985",
+    "img_src": "https://cdn.tigertag.io/img?id=278978079&v=1796227584",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2571,7 +2567,7 @@
     "series": "PA6",
     "sku": "3760349162094",
     "title": "PA6 - Translucide",
-    "updated_at": 1796219981384
+    "updated_at": 1796227579745
   },
   {
     "RFID_Data": {
@@ -2674,7 +2670,7 @@
       "type": "mono"
     },
     "id": 291697659,
-    "img_src": "https://cdn.tigertag.io/img?id=291697659&v=1796123496",
+    "img_src": "https://cdn.tigertag.io/img?id=291697659&v=1796224123",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2685,7 +2681,7 @@
     "series": "ABS",
     "sku": "ABS-NOIR-900",
     "title": "ABS - Noir",
-    "updated_at": 1796123492962
+    "updated_at": 1796224119051
   },
   {
     "RFID_Data": {
@@ -2729,7 +2725,7 @@
       "type": "mono"
     },
     "id": 299157474,
-    "img_src": "https://cdn.tigertag.io/img?id=299157474&v=1796055629",
+    "img_src": "https://cdn.tigertag.io/img?id=299157474&v=1796223908",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2740,14 +2736,14 @@
     "series": "PLA+ Silk",
     "sku": "B34H1-34M-34B1",
     "title": "PLA+ Silk - Blanc",
-    "updated_at": 1796055624588
+    "updated_at": 1796223903391
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 168,
-      "color_g": 90,
-      "color_r": 127,
+      "color_b": 182,
+      "color_g": 94,
+      "color_r": 100,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -2767,10 +2763,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#7F5AA8",
+    "color": "#645EB6",
     "color_info": {
       "colors": [
-        "#7F5AA8"
+        "#645EB6"
       ],
       "pantone": null,
       "pantones": [],
@@ -2784,7 +2780,7 @@
       "type": "mono"
     },
     "id": 301180912,
-    "img_src": "https://cdn.tigertag.io/img?id=301180912&v=1796216578",
+    "img_src": "https://cdn.tigertag.io/img?id=301180912&v=1796225884",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2795,7 +2791,7 @@
     "series": "INGEO 4043D",
     "sku": "A27H1-27M-27B1",
     "title": "INGEO 4043D - Violet Translucide",
-    "updated_at": 1796216573602
+    "updated_at": 1796225880458
   },
   {
     "RFID_Data": {
@@ -2839,7 +2835,7 @@
       "type": "mono"
     },
     "id": 302686888,
-    "img_src": "https://cdn.tigertag.io/img?id=302686888&v=1796204993",
+    "img_src": "https://cdn.tigertag.io/img?id=302686888&v=1796225907",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2850,7 +2846,7 @@
     "series": "INGEO 4043D",
     "sku": "3770008753549",
     "title": "INGEO 4043D - Ocre Jaune",
-    "updated_at": 1796204989251
+    "updated_at": 1796225904011
   },
   {
     "RFID_Data": {
@@ -3063,7 +3059,7 @@
       "type": "mono"
     },
     "id": 319912572,
-    "img_src": "https://cdn.tigertag.io/img?id=319912572&v=1796205370",
+    "img_src": "https://cdn.tigertag.io/img?id=319912572&v=1796225971",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3074,7 +3070,7 @@
     "series": "INGEO 4043D",
     "sku": "A6H1-6M-6B1",
     "title": "INGEO 4043D - Naturel Translucide",
-    "updated_at": 1796205367019
+    "updated_at": 1796225966235
   },
   {
     "RFID_Data": {
@@ -3232,7 +3228,7 @@
       "type": "mono"
     },
     "id": 351671332,
-    "img_src": "https://cdn.tigertag.io/img?id=351671332&v=1796123735",
+    "img_src": "https://cdn.tigertag.io/img?id=351671332&v=1796224162",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3243,7 +3239,7 @@
     "series": "ABS",
     "sku": "F5H1-5M-5B1",
     "title": "ABS - Rouge",
-    "updated_at": 1796123731635
+    "updated_at": 1796224158695
   },
   {
     "RFID_Data": {
@@ -3405,7 +3401,7 @@
       "type": "mono"
     },
     "id": 374515429,
-    "img_src": "https://cdn.tigertag.io/img?id=374515429&v=1796217889",
+    "img_src": "https://cdn.tigertag.io/img?id=374515429&v=1796227673",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3416,7 +3412,7 @@
     "series": "PETG",
     "sku": "3760276362178",
     "title": "PETG - Noir",
-    "updated_at": 1796217885783
+    "updated_at": 1796227669051
   },
   {
     "RFID_Data": {
@@ -3625,7 +3621,7 @@
       "type": "mono"
     },
     "id": 410793434,
-    "img_src": "https://cdn.tigertag.io/img?id=410793434&v=1796055898",
+    "img_src": "https://cdn.tigertag.io/img?id=410793434&v=1796223950",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3636,7 +3632,7 @@
     "series": "PLA+ Silk",
     "sku": "B32H1-32M-32B1",
     "title": "PLA+ Silk - Vert Fonce",
-    "updated_at": 1796055894533
+    "updated_at": 1796223945740
   },
   {
     "RFID_Data": {
@@ -3680,7 +3676,7 @@
       "type": "mono"
     },
     "id": 410899857,
-    "img_src": "https://cdn.tigertag.io/img?id=410899857&v=1796199883",
+    "img_src": "https://cdn.tigertag.io/img?id=410899857&v=1796226241",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3691,7 +3687,7 @@
     "series": "INGEO 4043D",
     "sku": "A11H1-11M-11B1",
     "title": "INGEO 4043D - Bleu Gris",
-    "updated_at": 1796199878657
+    "updated_at": 1796226237309
   },
   {
     "RFID_Data": {
@@ -3735,8 +3731,8 @@
       "type": "mono"
     },
     "id": 413533280,
-    "img_src": "https://cdn.tigertag.io/img?id=413533280&v=1796119779",
-    "info1": true,
+    "img_src": "https://cdn.tigertag.io/img?id=413533280&v=1796232577",
+    "info1": false,
     "info2": false,
     "info3": false,
     "material": "PETG",
@@ -3746,7 +3742,7 @@
     "series": "PETG Métallisé",
     "sku": "3760276362598",
     "title": "PETG Métallisé - Argent",
-    "updated_at": 1796119775747
+    "updated_at": 1796232573255
   },
   {
     "RFID_Data": {
@@ -3845,7 +3841,7 @@
       "type": "mono"
     },
     "id": 428204665,
-    "img_src": "https://cdn.tigertag.io/img?id=428204665&v=1796124357",
+    "img_src": "https://cdn.tigertag.io/img?id=428204665&v=1796228651",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3856,7 +3852,7 @@
     "series": "TPU 95A",
     "sku": "F-TPU95ACORAIL500",
     "title": "TPU 95A - Corail Pantone 16-1546",
-    "updated_at": 1796124352933
+    "updated_at": 1796228647342
   },
   {
     "RFID_Data": {
@@ -3959,7 +3955,7 @@
       "type": "mono"
     },
     "id": 429918786,
-    "img_src": "https://cdn.tigertag.io/img?id=429918786&v=1796201019",
+    "img_src": "https://cdn.tigertag.io/img?id=429918786&v=1796226316",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3970,7 +3966,7 @@
     "series": "INGEO 4043D",
     "sku": "B27H1-27M-27B1",
     "title": "INGEO 4043D - Corail Pantone 16-1546",
-    "updated_at": 1796201016073
+    "updated_at": 1796226311947
   },
   {
     "RFID_Data": {
@@ -4352,7 +4348,7 @@
       "type": "mono"
     },
     "id": 498468702,
-    "img_src": "https://cdn.tigertag.io/img?id=498468702&v=1796130272",
+    "img_src": "https://cdn.tigertag.io/img?id=498468702&v=1796228199",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -4363,7 +4359,7 @@
     "series": "TPU 85A",
     "sku": "A-TPU85AKAKI05175",
     "title": "TPU 85A - Kaki",
-    "updated_at": 1796130268801
+    "updated_at": 1796228195297
   },
   {
     "RFID_Data": {
@@ -4576,7 +4572,7 @@
       "type": "mono"
     },
     "id": 523910436,
-    "img_src": "https://cdn.tigertag.io/img?id=523910436&v=1796198062",
+    "img_src": "https://cdn.tigertag.io/img?id=523910436&v=1796225048",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -4587,7 +4583,7 @@
     "series": "PLA+ Litho CMYK",
     "sku": "3760349168485",
     "title": "PLA+ Litho CMYK - Cyan CMYK Litophanie",
-    "updated_at": 1796198058535
+    "updated_at": 1796225044711
   },
   {
     "RFID_Data": {
@@ -4769,9 +4765,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 87,
-      "color_g": 139,
-      "color_r": 46,
+      "color_b": 151,
+      "color_g": 185,
+      "color_r": 49,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -4791,10 +4787,10 @@
     "aspect2": null,
     "barcode": "3760349162476",
     "brand": "ArianePlast",
-    "color": "#2E8B57",
+    "color": "#31B997",
     "color_info": {
       "colors": [
-        "#2E8B57"
+        "#31B997"
       ],
       "pantone": null,
       "pantones": [],
@@ -4819,7 +4815,7 @@
     "series": "INGEO 4043D",
     "sku": "REFPLAVERTTRANSLUCIDE",
     "title": "INGEO 4043D - Vert Translucide",
-    "updated_at": 1796217668491
+    "updated_at": 1796284151532
   },
   {
     "RFID_Data": {
@@ -4867,7 +4863,7 @@
       "type": "mono"
     },
     "id": 550275408,
-    "img_src": "https://cdn.tigertag.io/img?id=550275408&v=1796130197",
+    "img_src": "https://cdn.tigertag.io/img?id=550275408&v=1796228227",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -4878,7 +4874,7 @@
     "series": "TPU 85A",
     "sku": "3760349160069",
     "title": "TPU 85A - Gris",
-    "updated_at": 1796130193008
+    "updated_at": 1796228222703
   },
   {
     "RFID_Data": {
@@ -4985,7 +4981,7 @@
       "type": "mono"
     },
     "id": 560590815,
-    "img_src": "https://cdn.tigertag.io/img?id=560590815&v=1796123234",
+    "img_src": "https://cdn.tigertag.io/img?id=560590815&v=1796224203",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -4996,7 +4992,7 @@
     "series": "ABS",
     "sku": "F10H1-10M-10B1",
     "title": "ABS - Gris",
-    "updated_at": 1796123229384
+    "updated_at": 1796224198489
   },
   {
     "RFID_Data": {
@@ -5030,17 +5026,23 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/haute-resistance/5146-1090-pctg-23kg-175mm-filament-3d-francais.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/haute-resistance/5146-1090-pctg-23kg-175mm-filament-3d-francais.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 565531738,
-    "img_src": "https://cdn.tigertag.io/img?id=565531738&v=1796131936",
+    "img_src": "https://cdn.tigertag.io/img?id=565531738&v=1796227015",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -5051,7 +5053,7 @@
     "series": "PCTG",
     "sku": "3760349166733",
     "title": "PCTG - Jaune - RAL 1003",
-    "updated_at": 1796131932276
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -5085,16 +5087,18 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 2002",
-      "ral_delta_e": 2.5,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral": "RAL 3020",
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/pla-format-23kg/218-125-fil-pla-rouge-ral3020-3d-filament-arianeplast-23kg.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/pla-format-23kg/218-125-fil-pla-rouge-ral3020-3d-filament-arianeplast-23kg.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
-        "RAL 2002"
+        "RAL 3020"
       ],
       "type": "mono"
     },
@@ -5110,7 +5114,7 @@
     "series": "INGEO 4043D",
     "sku": "B18H1-18M-18B1-23K",
     "title": "INGEO 4043D - Rouge RAL 3020",
-    "updated_at": 1796215270458
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -5158,7 +5162,7 @@
       "type": "mono"
     },
     "id": 583274908,
-    "img_src": "https://cdn.tigertag.io/img?id=583274908&v=1796202230",
+    "img_src": "https://cdn.tigertag.io/img?id=583274908&v=1796226334",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -5169,7 +5173,7 @@
     "series": "INGEO 4043D",
     "sku": "B7H1-7M-7B1",
     "title": "INGEO 4043D - Gris",
-    "updated_at": 1796202226326
+    "updated_at": 1796226330294
   },
   {
     "RFID_Data": {
@@ -5217,7 +5221,7 @@
       "type": "mono"
     },
     "id": 589011642,
-    "img_src": "https://cdn.tigertag.io/img?id=589011642&v=1796131991",
+    "img_src": "https://cdn.tigertag.io/img?id=589011642&v=1796227033",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -5228,7 +5232,7 @@
     "series": "PCTG",
     "sku": "PCTG-NOIR",
     "title": "PCTG - Noir",
-    "updated_at": 1796131987184
+    "updated_at": 1796227029103
   },
   {
     "RFID_Data": {
@@ -5382,7 +5386,7 @@
       "type": "mono"
     },
     "id": 618112628,
-    "img_src": "https://cdn.tigertag.io/img?id=618112628&v=1796199354",
+    "img_src": "https://cdn.tigertag.io/img?id=618112628&v=1796226358",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -5393,7 +5397,7 @@
     "series": "INGEO 4043D",
     "sku": "A9H1-9M-9B1-8K",
     "title": "INGEO 4043D - Argent",
-    "updated_at": 1796199349947
+    "updated_at": 1796226354597
   },
   {
     "RFID_Data": {
@@ -5767,7 +5771,7 @@
       "type": "mono"
     },
     "id": 700474658,
-    "img_src": "https://cdn.tigertag.io/img?id=700474658&v=1796207331",
+    "img_src": "https://cdn.tigertag.io/img?id=700474658&v=1796230899",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -5778,7 +5782,7 @@
     "series": "INGEO 4043D",
     "sku": "REFPLAPECHE",
     "title": "INGEO 4043D - Pêche",
-    "updated_at": 1796207327218
+    "updated_at": 1796230893167
   },
   {
     "RFID_Data": {
@@ -6050,7 +6054,7 @@
       "type": "mono"
     },
     "id": 718562463,
-    "img_src": "https://cdn.tigertag.io/img?id=718562463&v=1796115981",
+    "img_src": "https://cdn.tigertag.io/img?id=718562463&v=1796226634",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6061,7 +6065,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C8H1-8M-8B1-23K",
     "title": "PLA+ Métallisé - Bleu",
-    "updated_at": 1796115976713
+    "updated_at": 1796226630148
   },
   {
     "RFID_Data": {
@@ -6282,7 +6286,7 @@
       "type": "mono"
     },
     "id": 734113647,
-    "img_src": "https://cdn.tigertag.io/img?id=734113647&v=1796051765",
+    "img_src": "https://cdn.tigertag.io/img?id=734113647&v=1796227737",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6293,7 +6297,7 @@
     "series": "PLA+ Silk",
     "sku": "SILKROUGE1175",
     "title": "PLA+ Silk - Rouge",
-    "updated_at": 1796051761483
+    "updated_at": 1796227732608
   },
   {
     "RFID_Data": {
@@ -6366,7 +6370,7 @@
       "data4": 70,
       "data5": 4,
       "data6": 90,
-      "data7": 100,
+      "data7": 110,
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 23181,
@@ -6400,7 +6404,7 @@
       "type": "mono"
     },
     "id": 744979074,
-    "img_src": "https://cdn.tigertag.io/img?id=744979074&v=1796198415",
+    "img_src": "https://cdn.tigertag.io/img?id=744979074&v=1796225074",
     "info1": true,
     "info2": true,
     "info3": false,
@@ -6411,7 +6415,7 @@
     "series": "ABS Recyclé",
     "sku": "REFABSRECY",
     "title": "ABS Recyclé - Gris",
-    "updated_at": 1796198411807
+    "updated_at": 1796284606244
   },
   {
     "RFID_Data": {
@@ -6514,7 +6518,7 @@
       "type": "mono"
     },
     "id": 768455576,
-    "img_src": "https://cdn.tigertag.io/img?id=768455576&v=1796116140",
+    "img_src": "https://cdn.tigertag.io/img?id=768455576&v=1796226651",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6525,7 +6529,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C11H1-11M-11B1",
     "title": "PLA+ Métallisé - Gris anthracite",
-    "updated_at": 1796116136726
+    "updated_at": 1796226647539
   },
   {
     "RFID_Data": {
@@ -6683,7 +6687,7 @@
       "type": "mono"
     },
     "id": 815781890,
-    "img_src": "https://cdn.tigertag.io/img?id=815781890&v=1796128388",
+    "img_src": "https://cdn.tigertag.io/img?id=815781890&v=1796227193",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6694,7 +6698,7 @@
     "series": "PLA Tough+",
     "sku": "3760276363489",
     "title": "PLA Tough+ - Blanc",
-    "updated_at": 1796128383385
+    "updated_at": 1796227189571
   },
   {
     "RFID_Data": {
@@ -6848,7 +6852,7 @@
       "type": "mono"
     },
     "id": 842542383,
-    "img_src": "https://cdn.tigertag.io/img?id=842542383&v=1796131786",
+    "img_src": "https://cdn.tigertag.io/img?id=842542383&v=1796227051",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6859,7 +6863,7 @@
     "series": "PCTG",
     "sku": "D26H1-26M-26B1",
     "title": "PCTG - Gris Clair",
-    "updated_at": 1796131782039
+    "updated_at": 1796227047644
   },
   {
     "RFID_Data": {
@@ -7021,7 +7025,7 @@
       "type": "mono"
     },
     "id": 861162283,
-    "img_src": "https://cdn.tigertag.io/img?id=861162283&v=1796123102",
+    "img_src": "https://cdn.tigertag.io/img?id=861162283&v=1796224215",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -7032,7 +7036,7 @@
     "series": "ABS",
     "sku": "REFABSNAT900",
     "title": "ABS - Blanc Naturel",
-    "updated_at": 1796123098712
+    "updated_at": 1796224211403
   },
   {
     "RFID_Data": {
@@ -7076,7 +7080,7 @@
       "type": "mono"
     },
     "id": 867380929,
-    "img_src": "https://cdn.tigertag.io/img?id=867380929&v=1796215889",
+    "img_src": "https://cdn.tigertag.io/img?id=867380929&v=1796226375",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7087,7 +7091,7 @@
     "series": "INGEO 4043D",
     "sku": "F-PLAVERTBOUTRAN8175",
     "title": "INGEO 4043D - Vert Bouteille Translucide",
-    "updated_at": 1796215885780
+    "updated_at": 1796226371484
   },
   {
     "RFID_Data": {
@@ -7304,7 +7308,7 @@
       "type": "mono"
     },
     "id": 901102037,
-    "img_src": "https://cdn.tigertag.io/img?id=901102037&v=1796142608",
+    "img_src": "https://cdn.tigertag.io/img?id=901102037&v=1796225095",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7315,7 +7319,7 @@
     "series": "PLA Ingeo 3D700",
     "sku": "3760349162957",
     "title": "PLA Ingeo 3D700 - Noir",
-    "updated_at": 1796142604417
+    "updated_at": 1796225091069
   },
   {
     "RFID_Data": {
@@ -7356,18 +7360,18 @@
         "#1E5BD8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "gradient"
     },
     "id": 901150035,
-    "img_src": "https://cdn.tigertag.io/img?id=901150035&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=901150035&v=1796227756",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7378,14 +7382,14 @@
     "series": "PLA+ Multicouleurs",
     "sku": "G16M-23K",
     "title": "PLA+ Multicouleurs - Multicouleurs",
-    "updated_at": 1792797276919
+    "updated_at": 1796227752566
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 87,
-      "color_g": 139,
-      "color_r": 46,
+      "color_b": 17,
+      "color_g": 215,
+      "color_r": 21,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -7405,10 +7409,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#2E8B57",
+    "color": "#15D711",
     "color_info": {
       "colors": [
-        "#2E8B57"
+        "#15D711"
       ],
       "pantone": null,
       "pantones": [],
@@ -7433,7 +7437,7 @@
     "series": "INGEO 4043D",
     "sku": "A22H1-22M-22B1-8K",
     "title": "INGEO 4043D - Vert Fluo",
-    "updated_at": 1796216090150
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
@@ -7536,7 +7540,7 @@
       "type": "mono"
     },
     "id": 916660874,
-    "img_src": "https://cdn.tigertag.io/img?id=916660874&v=1796130460",
+    "img_src": "https://cdn.tigertag.io/img?id=916660874&v=1796228256",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7547,7 +7551,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85ARGE500175",
     "title": "TPU 85A - Rouge",
-    "updated_at": 1796130456233
+    "updated_at": 1796228252364
   },
   {
     "RFID_Data": {
@@ -7933,7 +7937,7 @@
       "type": "mono"
     },
     "id": 956877699,
-    "img_src": "https://cdn.tigertag.io/img?id=956877699&v=1796201411",
+    "img_src": "https://cdn.tigertag.io/img?id=956877699&v=1796226412",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7944,7 +7948,7 @@
     "series": "INGEO 4043D",
     "sku": "C21H1-21M-21B1",
     "title": "INGEO 4043D - Gold",
-    "updated_at": 1796201406952
+    "updated_at": 1796226408659
   },
   {
     "RFID_Data": {
@@ -8373,7 +8377,7 @@
       "type": "mono"
     },
     "id": 990761282,
-    "img_src": "https://cdn.tigertag.io/img?id=990761282&v=1796125003",
+    "img_src": "https://cdn.tigertag.io/img?id=990761282&v=1796228694",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8384,7 +8388,7 @@
     "series": "TPU 95A",
     "sku": "G21-TPU95ATRANS05",
     "title": "TPU 95A - Translucide",
-    "updated_at": 1796124999432
+    "updated_at": 1796228690352
   },
   {
     "RFID_Data": {
@@ -8593,7 +8597,7 @@
       "type": "mono"
     },
     "id": 1009986784,
-    "img_src": "https://cdn.tigertag.io/img?id=1009986784&v=1796206302",
+    "img_src": "https://cdn.tigertag.io/img?id=1009986784&v=1796225116",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8604,7 +8608,7 @@
     "series": "INGEO 4043D",
     "sku": "B14H1-14M-14B1",
     "title": "INGEO 4043D - Peche",
-    "updated_at": 1796206298832
+    "updated_at": 1796225112143
   },
   {
     "RFID_Data": {
@@ -8821,7 +8825,7 @@
       "type": "mono"
     },
     "id": 1021325973,
-    "img_src": "https://cdn.tigertag.io/img?id=1021325973&v=1796209182",
+    "img_src": "https://cdn.tigertag.io/img?id=1021325973&v=1796225144",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8832,7 +8836,7 @@
     "series": "INGEO 4043D",
     "sku": "B15H1-15M-15B1",
     "title": "INGEO 4043D - Rose Funky",
-    "updated_at": 1796209178182
+    "updated_at": 1796225140233
   },
   {
     "RFID_Data": {
@@ -8876,7 +8880,7 @@
       "type": "mono"
     },
     "id": 1028614850,
-    "img_src": "https://cdn.tigertag.io/img?id=1028614850&v=1796124655",
+    "img_src": "https://cdn.tigertag.io/img?id=1028614850&v=1796228280",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8887,7 +8891,7 @@
     "series": "TPU 95A",
     "sku": "G25-TPU95AKAKI05",
     "title": "TPU 95A - Kaki",
-    "updated_at": 1796124651312
+    "updated_at": 1796228276309
   },
   {
     "RFID_Data": {
@@ -9093,18 +9097,18 @@
         "#1E5BD8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "gradient"
     },
     "id": 1047225189,
-    "img_src": "https://cdn.tigertag.io/img?id=1047225189&v=3",
+    "img_src": "https://cdn.tigertag.io/img?id=1047225189&v=1796227343",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9115,7 +9119,7 @@
     "series": "PLA+ Multicouleurs",
     "sku": "G16M",
     "title": "PLA+ Multicouleurs - Multicouleurs",
-    "updated_at": 1792797278169
+    "updated_at": 1796227338457
   },
   {
     "RFID_Data": {
@@ -9159,7 +9163,7 @@
       "type": "mono"
     },
     "id": 1055169523,
-    "img_src": "https://cdn.tigertag.io/img?id=1055169523&v=1796058438",
+    "img_src": "https://cdn.tigertag.io/img?id=1055169523&v=1796223787",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9170,7 +9174,7 @@
     "series": "PLA+ Silk",
     "sku": "B33H1-33M-33B1",
     "title": "PLA+ Silk - Bleu Fonce",
-    "updated_at": 1796058434201
+    "updated_at": 1796223781840
   },
   {
     "RFID_Data": {
@@ -9322,17 +9326,23 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/haute-resistance/3148-1022-pctg-filament-3d-arianeplast-175mm-fabrique-en-france.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/haute-resistance/3148-1022-pctg-filament-3d-arianeplast-175mm-fabrique-en-france.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 1077992250,
-    "img_src": "https://cdn.tigertag.io/img?id=1077992250&v=1796131885",
+    "img_src": "https://cdn.tigertag.io/img?id=1077992250&v=1796226670",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9343,7 +9353,7 @@
     "series": "PCTG",
     "sku": "D28H1-28M-28B1",
     "title": "PCTG - Jaune - RAL 1003",
-    "updated_at": 1796131880791
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -9387,7 +9397,7 @@
       "type": "mono"
     },
     "id": 1078210939,
-    "img_src": "https://cdn.tigertag.io/img?id=1078210939&v=1796206170",
+    "img_src": "https://cdn.tigertag.io/img?id=1078210939&v=1796225162",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9398,7 +9408,7 @@
     "series": "INGEO 4043D",
     "sku": "B11H1-11M-11B1",
     "title": "INGEO 4043D - Peau 5Y09SP",
-    "updated_at": 1796206165525
+    "updated_at": 1796225158343
   },
   {
     "RFID_Data": {
@@ -9497,7 +9507,7 @@
       "type": "mono"
     },
     "id": 1081071864,
-    "img_src": "https://cdn.tigertag.io/img?id=1081071864&v=1796207510",
+    "img_src": "https://cdn.tigertag.io/img?id=1081071864&v=1796225183",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9508,7 +9518,7 @@
     "series": "INGEO 4043D",
     "sku": "A30H1-30M-30B1",
     "title": "INGEO 4043D - Purple",
-    "updated_at": 1796207506263
+    "updated_at": 1796225180532
   },
   {
     "RFID_Data": {
@@ -9611,7 +9621,7 @@
       "type": "mono"
     },
     "id": 1087239571,
-    "img_src": "https://cdn.tigertag.io/img?id=1087239571&v=1796143329",
+    "img_src": "https://cdn.tigertag.io/img?id=1087239571&v=1796224421",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9622,14 +9632,14 @@
     "series": "PETG PTFE",
     "sku": "PETGPTFEBLANC175",
     "title": "PETG PTFE - Blanc",
-    "updated_at": 1796143325025
+    "updated_at": 1796224417360
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 203,
-      "color_g": 192,
-      "color_r": 255,
+      "color_b": 99,
+      "color_g": 40,
+      "color_r": 214,
       "data1": 56,
       "data2": 240,
       "data3": 280,
@@ -9649,10 +9659,10 @@
     "aspect2": null,
     "barcode": "3760349160991",
     "brand": "ArianePlast",
-    "color": "#FFC0CB",
+    "color": "#D62863",
     "color_info": {
       "colors": [
-        "#FFC0CB"
+        "#D62863"
       ],
       "pantone": null,
       "pantones": [],
@@ -9677,7 +9687,7 @@
     "series": "ABS",
     "sku": "3760349160991",
     "title": "ABS - Rose",
-    "updated_at": 1796123643389
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
@@ -9721,7 +9731,7 @@
       "type": "mono"
     },
     "id": 1088042943,
-    "img_src": "https://cdn.tigertag.io/img?id=1088042943&v=1796056180",
+    "img_src": "https://cdn.tigertag.io/img?id=1088042943&v=1796223812",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9732,7 +9742,7 @@
     "series": "PLA+ Silk",
     "sku": "C30-PLASILKGRI1",
     "title": "PLA+ Silk - Gris",
-    "updated_at": 1796056176605
+    "updated_at": 1796223808348
   },
   {
     "RFID_Data": {
@@ -9894,8 +9904,8 @@
       "type": "mono"
     },
     "id": 1123275127,
-    "img_src": "https://cdn.tigertag.io/img?id=1123275127&v=1796137156",
-    "info1": true,
+    "img_src": "https://cdn.tigertag.io/img?id=1123275127&v=1796232705",
+    "info1": false,
     "info2": false,
     "info3": false,
     "material": "PETG",
@@ -9905,7 +9915,7 @@
     "series": "PETG",
     "sku": "3760349160410",
     "title": "PETG - Bleu France",
-    "updated_at": 1796137152193
+    "updated_at": 1796232701362
   },
   {
     "RFID_Data": {
@@ -9953,7 +9963,7 @@
       "type": "mono"
     },
     "id": 1125775822,
-    "img_src": "https://cdn.tigertag.io/img?id=1125775822&v=1796124416",
+    "img_src": "https://cdn.tigertag.io/img?id=1125775822&v=1796228315",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9964,7 +9974,7 @@
     "series": "TPU 95A",
     "sku": "F-TPU95AGRIS500",
     "title": "TPU 95A - Gris",
-    "updated_at": 1796124412393
+    "updated_at": 1796228311178
   },
   {
     "RFID_Data": {
@@ -10173,7 +10183,7 @@
       "type": "mono"
     },
     "id": 1154907932,
-    "img_src": "https://cdn.tigertag.io/img?id=1154907932&v=1796220164",
+    "img_src": "https://cdn.tigertag.io/img?id=1154907932&v=1796227364",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10184,7 +10194,7 @@
     "series": "PMMA",
     "sku": "PMMA1175",
     "title": "PMMA - Naturel",
-    "updated_at": 1796220159895
+    "updated_at": 1796227359855
   },
   {
     "RFID_Data": {
@@ -10342,7 +10352,7 @@
       "type": "mono"
     },
     "id": 1196522437,
-    "img_src": "https://cdn.tigertag.io/img?id=1196522437&v=1796129998",
+    "img_src": "https://cdn.tigertag.io/img?id=1196522437&v=1796227785",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10353,7 +10363,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85ABLANC500175",
     "title": "TPU 85A - Blanc",
-    "updated_at": 1796129994120
+    "updated_at": 1796227780866
   },
   {
     "RFID_Data": {
@@ -10452,7 +10462,7 @@
       "type": "mono"
     },
     "id": 1203725554,
-    "img_src": "https://cdn.tigertag.io/img?id=1203725554&v=1796130498",
+    "img_src": "https://cdn.tigertag.io/img?id=1203725554&v=1796227805",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10463,7 +10473,7 @@
     "series": "TPU 85A",
     "sku": "3760349160113",
     "title": "TPU 85A - Translucide",
-    "updated_at": 1796130493584
+    "updated_at": 1796227801460
   },
   {
     "RFID_Data": {
@@ -10507,7 +10517,7 @@
       "type": "mono"
     },
     "id": 1244083246,
-    "img_src": "https://cdn.tigertag.io/img?id=1244083246&v=1796220081",
+    "img_src": "https://cdn.tigertag.io/img?id=1244083246&v=1796227389",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10518,7 +10528,7 @@
     "series": "PC",
     "sku": "FPOLYC500175",
     "title": "PC - Naturel",
-    "updated_at": 1796220076082
+    "updated_at": 1796227385684
   },
   {
     "RFID_Data": {
@@ -10617,7 +10627,7 @@
       "type": "mono"
     },
     "id": 1249772020,
-    "img_src": "https://cdn.tigertag.io/img?id=1249772020&v=1796216137",
+    "img_src": "https://cdn.tigertag.io/img?id=1249772020&v=1796225203",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10628,7 +10638,7 @@
     "series": "INGEO 4043D",
     "sku": "A19H1-19M-19B1",
     "title": "INGEO 4043D - Vert Pantone 3268C",
-    "updated_at": 1796216133723
+    "updated_at": 1796225198810
   },
   {
     "RFID_Data": {
@@ -10672,7 +10682,7 @@
       "type": "mono"
     },
     "id": 1251723462,
-    "img_src": "https://cdn.tigertag.io/img?id=1251723462&v=1796055849",
+    "img_src": "https://cdn.tigertag.io/img?id=1251723462&v=1796223830",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10683,7 +10693,7 @@
     "series": "PLA+ Silk",
     "sku": "ARIANEPLAST-5271",
     "title": "PLA+ Silk - Gold",
-    "updated_at": 1796055845170
+    "updated_at": 1796223826218
   },
   {
     "RFID_Data": {
@@ -10727,7 +10737,7 @@
       "type": "mono"
     },
     "id": 1273852157,
-    "img_src": "https://cdn.tigertag.io/img?id=1273852157&v=1796204677",
+    "img_src": "https://cdn.tigertag.io/img?id=1273852157&v=1796225219",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10738,7 +10748,7 @@
     "series": "INGEO 4043D",
     "sku": "A24H1-24M-24B1",
     "title": "INGEO 4043D - Kaki",
-    "updated_at": 1796204673576
+    "updated_at": 1796225215351
   },
   {
     "RFID_Data": {
@@ -10786,7 +10796,7 @@
       "type": "mono"
     },
     "id": 1275912118,
-    "img_src": "https://cdn.tigertag.io/img?id=1275912118&v=1796142433",
+    "img_src": "https://cdn.tigertag.io/img?id=1275912118&v=1796224443",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -10797,7 +10807,7 @@
     "series": "PA12 Carbone",
     "sku": "FNYLCF900175",
     "title": "PA12 Carbone - Noir",
-    "updated_at": 1796142429475
+    "updated_at": 1796224438788
   },
   {
     "RFID_Data": {
@@ -11014,7 +11024,7 @@
       "type": "mono"
     },
     "id": 1304661120,
-    "img_src": "https://cdn.tigertag.io/img?id=1304661120&v=1796117395",
+    "img_src": "https://cdn.tigertag.io/img?id=1304661120&v=1796226430",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -11025,7 +11035,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C10H1-10M-10B1",
     "title": "PLA+ Métallisé - Vert",
-    "updated_at": 1796117391564
+    "updated_at": 1796226426552
   },
   {
     "RFID_Data": {
@@ -11238,7 +11248,7 @@
       "type": "mono"
     },
     "id": 1321276082,
-    "img_src": "https://cdn.tigertag.io/img?id=1321276082&v=1796056136",
+    "img_src": "https://cdn.tigertag.io/img?id=1321276082&v=1796223844",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -11249,7 +11259,7 @@
     "series": "PLA+ Silk",
     "sku": "B33H1-33M-33B1-8K",
     "title": "PLA+ Silk - Bleu Foncé",
-    "updated_at": 1796056132531
+    "updated_at": 1796223840389
   },
   {
     "RFID_Data": {
@@ -11407,7 +11417,7 @@
       "type": "mono"
     },
     "id": 1332373497,
-    "img_src": "https://cdn.tigertag.io/img?id=1332373497&v=1796206010",
+    "img_src": "https://cdn.tigertag.io/img?id=1332373497&v=1796225237",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -11418,7 +11428,7 @@
     "series": "INGEO 4043D",
     "sku": "B10H1-10M-10B1",
     "title": "INGEO 4043D - Peau 5Y06SP",
-    "updated_at": 1796206006490
+    "updated_at": 1796225231331
   },
   {
     "RFID_Data": {
@@ -11572,7 +11582,7 @@
       "type": "mono"
     },
     "id": 1348057605,
-    "img_src": "https://cdn.tigertag.io/img?id=1348057605&v=1796124224",
+    "img_src": "https://cdn.tigertag.io/img?id=1348057605&v=1796228347",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -11583,7 +11593,7 @@
     "series": "TPU 95A",
     "sku": "G30-TPU95ABLC05",
     "title": "TPU 95A - Blanc",
-    "updated_at": 1796124220922
+    "updated_at": 1796228343242
   },
   {
     "RFID_Data": {
@@ -11682,7 +11692,7 @@
       "type": "mono"
     },
     "id": 1370488869,
-    "img_src": "https://cdn.tigertag.io/img?id=1370488869&v=1796131834",
+    "img_src": "https://cdn.tigertag.io/img?id=1370488869&v=1796226687",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -11693,7 +11703,7 @@
     "series": "PCTG",
     "sku": "3760349166719",
     "title": "PCTG - Gris Clair",
-    "updated_at": 1796131830897
+    "updated_at": 1796226683542
   },
   {
     "RFID_Data": {
@@ -11910,7 +11920,7 @@
       "type": "mono"
     },
     "id": 1388715283,
-    "img_src": "https://cdn.tigertag.io/img?id=1388715283&v=1796204764",
+    "img_src": "https://cdn.tigertag.io/img?id=1388715283&v=1796225254",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -11921,7 +11931,7 @@
     "series": "INGEO 4043D",
     "sku": "B12H1-12M-12B1",
     "title": "INGEO 4043D - Marron",
-    "updated_at": 1796204760393
+    "updated_at": 1796225249763
   },
   {
     "RFID_Data": {
@@ -11985,12 +11995,12 @@
       "color_g": 28,
       "color_r": 28,
       "data1": 56,
-      "data2": 190,
-      "data3": 240,
+      "data2": 200,
+      "data3": 230,
       "data4": 60,
       "data5": 8,
-      "data6": 45,
-      "data7": 55,
+      "data6": 80,
+      "data7": 80,
       "id_aspect1": 238,
       "id_aspect2": null,
       "id_brand": 23181,
@@ -12035,7 +12045,7 @@
     "series": "PLA+ Carbone",
     "sku": "F-PLACARBO500175-23K",
     "title": "PLA+ Carbone - Carbone",
-    "updated_at": 1796142253160
+    "updated_at": 1796284871331
   },
   {
     "RFID_Data": {
@@ -12083,7 +12093,7 @@
       "type": "mono"
     },
     "id": 1407201772,
-    "img_src": "https://cdn.tigertag.io/img?id=1407201772&v=1796130234",
+    "img_src": "https://cdn.tigertag.io/img?id=1407201772&v=1796227834",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -12094,7 +12104,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85AGRIS500175",
     "title": "TPU 85A - Gris",
-    "updated_at": 1796130230657
+    "updated_at": 1796227829556
   },
   {
     "RFID_Data": {
@@ -12201,7 +12211,7 @@
       "type": "mono"
     },
     "id": 1415608697,
-    "img_src": "https://cdn.tigertag.io/img?id=1415608697&v=1796117159",
+    "img_src": "https://cdn.tigertag.io/img?id=1415608697&v=1796226448",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -12212,14 +12222,14 @@
     "series": "PLA+ Métallisé",
     "sku": "C5H1-5M-5B1",
     "title": "PLA+ Métallisé - Rouge",
-    "updated_at": 1796117155352
+    "updated_at": 1796226444400
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 128,
-      "color_g": 128,
-      "color_r": 128,
+      "color_b": 41,
+      "color_g": 41,
+      "color_r": 40,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -12239,14 +12249,14 @@
     "aspect2": null,
     "barcode": "3760276362734",
     "brand": "ArianePlast",
-    "color": "#808080",
+    "color": "#282929",
     "color_info": {
       "colors": [
-        "#808080"
+        "#282929"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 7037",
+      "ral": "RAL 9017",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
@@ -12255,7 +12265,7 @@
         "auto"
       ],
       "rals": [
-        "RAL 7037"
+        "RAL 9017"
       ],
       "type": "mono"
     },
@@ -12271,7 +12281,7 @@
     "series": "PLA Recyclé",
     "sku": "3760276362734",
     "title": "PLA Recyclé - Gris",
-    "updated_at": 1796219171617
+    "updated_at": 1796283830648
   },
   {
     "RFID_Data": {
@@ -12374,7 +12384,7 @@
       "type": "mono"
     },
     "id": 1434791176,
-    "img_src": "https://cdn.tigertag.io/img?id=1434791176&v=1796123448",
+    "img_src": "https://cdn.tigertag.io/img?id=1434791176&v=1796223963",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -12385,7 +12395,7 @@
     "series": "ABS",
     "sku": "F18H1-18M-18B1",
     "title": "ABS - Marron",
-    "updated_at": 1796123444002
+    "updated_at": 1796223959012
   },
   {
     "RFID_Data": {
@@ -12429,7 +12439,7 @@
       "type": "mono"
     },
     "id": 1436563288,
-    "img_src": "https://cdn.tigertag.io/img?id=1436563288&v=1796116737",
+    "img_src": "https://cdn.tigertag.io/img?id=1436563288&v=1796226466",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -12440,7 +12450,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C9H1-9M-9B1",
     "title": "PLA+ Métallisé - Ocre",
-    "updated_at": 1796116734076
+    "updated_at": 1796226462561
   },
   {
     "RFID_Data": {
@@ -12488,7 +12498,7 @@
       "type": "mono"
     },
     "id": 1472876234,
-    "img_src": "https://cdn.tigertag.io/img?id=1472876234&v=1796115815",
+    "img_src": "https://cdn.tigertag.io/img?id=1472876234&v=1796226485",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -12499,7 +12509,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C4H1-4M-4B1-23K",
     "title": "PLA+ Métallisé - Aluminium",
-    "updated_at": 1796115810775
+    "updated_at": 1796226480612
   },
   {
     "RFID_Data": {
@@ -12657,7 +12667,7 @@
       "type": "mono"
     },
     "id": 1499170527,
-    "img_src": "https://cdn.tigertag.io/img?id=1499170527&v=1796218842",
+    "img_src": "https://cdn.tigertag.io/img?id=1499170527&v=1796227413",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -12668,7 +12678,7 @@
     "series": "PLA+ ADN Anti-Contrefaçon",
     "sku": "F-ADNPLANOIR1",
     "title": "PLA+ ADN Anti-Contrefaçon - Noir",
-    "updated_at": 1796218838371
+    "updated_at": 1796227408929
   },
   {
     "RFID_Data": {
@@ -12775,7 +12785,7 @@
       "type": "mono"
     },
     "id": 1504537729,
-    "img_src": "https://cdn.tigertag.io/img?id=1504537729&v=1796142120",
+    "img_src": "https://cdn.tigertag.io/img?id=1504537729&v=1796224465",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -12786,7 +12796,7 @@
     "series": "PA6 Carbone",
     "sku": "AP-PA6CF-NOIRCARBONE-750G",
     "title": "PA6 Carbone - Noir",
-    "updated_at": 1796142117140
+    "updated_at": 1796224462182
   },
   {
     "RFID_Data": {
@@ -13054,7 +13064,7 @@
       "type": "mono"
     },
     "id": 1556019503,
-    "img_src": "https://cdn.tigertag.io/img?id=1556019503&v=1796133545",
+    "img_src": "https://cdn.tigertag.io/img?id=1556019503&v=1796224229",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -13065,14 +13075,14 @@
     "series": "ASA",
     "sku": "G30H1-30M-30B1",
     "title": "ASA - Blanc",
-    "updated_at": 1796133541755
+    "updated_at": 1796224224378
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 0,
-      "color_g": 0,
-      "color_r": 0,
+      "color_b": 231,
+      "color_g": 234,
+      "color_r": 232,
       "data1": 56,
       "data2": 260,
       "data3": 290,
@@ -13086,21 +13096,21 @@
       "id_material": 10738,
       "id_type": 142,
       "id_unit": 21,
-      "measure": 660
+      "measure": 750
     },
     "aspect1": "Basic",
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#000000",
+    "color": "#E8EAE7",
     "color_info": {
       "colors": [
-        "#000000"
+        "#E8EAE7"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 9005",
-      "ral_delta_e": 2.1,
+      "ral": "RAL 9003",
+      "ral_delta_e": 3,
       "ral_source": "auto",
       "ral_source_url": null,
       "ral_source_urls": [],
@@ -13108,23 +13118,23 @@
         "auto"
       ],
       "rals": [
-        "RAL 9005"
+        "RAL 9003"
       ],
       "type": "mono"
     },
     "id": 1558074477,
-    "img_src": "https://cdn.tigertag.io/img?id=1558074477&v=1796219469",
+    "img_src": "https://cdn.tigertag.io/img?id=1558074477&v=1796284214",
     "info1": false,
     "info2": false,
     "info3": false,
     "material": "PC-PTFE",
-    "measure": "660 g",
-    "name": "Noir",
+    "measure": "750 g",
+    "name": "Blanc",
     "product_type": "Filament",
     "series": "PC-PTFE",
     "sku": "FPCPTFE660175",
-    "title": "PC-PTFE - Noir",
-    "updated_at": 1796219465297
+    "title": "PC-PTFE - Blanc",
+    "updated_at": 1796284210184
   },
   {
     "RFID_Data": {
@@ -13227,7 +13237,7 @@
       "type": "mono"
     },
     "id": 1568258199,
-    "img_src": "https://cdn.tigertag.io/img?id=1568258199&v=1796056093",
+    "img_src": "https://cdn.tigertag.io/img?id=1568258199&v=1796223856",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -13238,7 +13248,7 @@
     "series": "PLA+ Silk",
     "sku": "B33H1-33M-33B1-23K",
     "title": "PLA+ Silk - Bleu Foncé",
-    "updated_at": 1796056090021
+    "updated_at": 1796223853227
   },
   {
     "RFID_Data": {
@@ -13298,9 +13308,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 114,
-      "color_g": 197,
-      "color_r": 147,
+      "color_b": 218,
+      "color_g": 230,
+      "color_r": 184,
       "data1": 56,
       "data2": 220,
       "data3": 270,
@@ -13320,10 +13330,10 @@
     "aspect2": null,
     "barcode": "3760349168669",
     "brand": "ArianePlast",
-    "color": "#93C572",
+    "color": "#B8E6DA",
     "color_info": {
       "colors": [
-        "#93C572"
+        "#B8E6DA"
       ],
       "pantone": null,
       "pantones": [],
@@ -13348,7 +13358,7 @@
     "series": "PETG",
     "sku": "3760349168669",
     "title": "PETG - Pistache",
-    "updated_at": 1796140088483
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
@@ -13396,7 +13406,7 @@
       "type": "mono"
     },
     "id": 1579965599,
-    "img_src": "https://cdn.tigertag.io/img?id=1579965599&v=1796142746",
+    "img_src": "https://cdn.tigertag.io/img?id=1579965599&v=1796224484",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -13407,7 +13417,7 @@
     "series": "PLA Ingeo 3D700",
     "sku": "3760349162964",
     "title": "PLA Ingeo 3D700 - Noir",
-    "updated_at": 1796142742441
+    "updated_at": 1796224480784
   },
   {
     "RFID_Data": {
@@ -13451,7 +13461,7 @@
       "type": "mono"
     },
     "id": 1580618636,
-    "img_src": "https://cdn.tigertag.io/img?id=1580618636&v=1796220038",
+    "img_src": "https://cdn.tigertag.io/img?id=1580618636&v=1796227459",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -13462,7 +13472,7 @@
     "series": "PA6",
     "sku": "FPA6660neturel175",
     "title": "PA6 - Translucide",
-    "updated_at": 1796220034059
+    "updated_at": 1796227454842
   },
   {
     "RFID_Data": {
@@ -13624,7 +13634,7 @@
       "type": "mono"
     },
     "id": 1591887167,
-    "img_src": "https://cdn.tigertag.io/img?id=1591887167&v=1796197931",
+    "img_src": "https://cdn.tigertag.io/img?id=1591887167&v=1796224560",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -13635,7 +13645,7 @@
     "series": "PLA+ Minéraux Marins",
     "sku": "G25-27H1",
     "title": "PLA+ Minéraux Marins - Moule",
-    "updated_at": 1796197926865
+    "updated_at": 1796224555888
   },
   {
     "RFID_Data": {
@@ -13793,7 +13803,7 @@
       "type": "mono"
     },
     "id": 1598711679,
-    "img_src": "https://cdn.tigertag.io/img?id=1598711679&v=1796143059",
+    "img_src": "https://cdn.tigertag.io/img?id=1598711679&v=1796224526",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -13804,7 +13814,7 @@
     "series": "PS Anti-statique ESD",
     "sku": "FPSESD660175",
     "title": "PS Anti-statique ESD - Noir",
-    "updated_at": 1796143054927
+    "updated_at": 1796224522056
   },
   {
     "RFID_Data": {
@@ -14072,7 +14082,7 @@
       "type": "mono"
     },
     "id": 1637267027,
-    "img_src": "https://cdn.tigertag.io/img?id=1637267027&v=1796123589",
+    "img_src": "https://cdn.tigertag.io/img?id=1637267027&v=1796223976",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -14083,7 +14093,7 @@
     "series": "ABS",
     "sku": "REFABSORANGE",
     "title": "ABS - Orange",
-    "updated_at": 1796123585823
+    "updated_at": 1796223972211
   },
   {
     "RFID_Data": {
@@ -14127,7 +14137,7 @@
       "type": "mono"
     },
     "id": 1642298828,
-    "img_src": "https://cdn.tigertag.io/img?id=1642298828&v=1796123845",
+    "img_src": "https://cdn.tigertag.io/img?id=1642298828&v=1796223989",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14138,7 +14148,7 @@
     "series": "ABS",
     "sku": "F6H1-6M-6B1",
     "title": "ABS - Violet",
-    "updated_at": 1796123840857
+    "updated_at": 1796223985097
   },
   {
     "RFID_Data": {
@@ -14241,7 +14251,7 @@
       "type": "mono"
     },
     "id": 1656925576,
-    "img_src": "https://cdn.tigertag.io/img?id=1656925576&v=1796122941",
+    "img_src": "https://cdn.tigertag.io/img?id=1656925576&v=1796224007",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14252,7 +14262,7 @@
     "series": "ABS",
     "sku": "F11H1-11M-11B1",
     "title": "ABS - Aluminium",
-    "updated_at": 1796122937262
+    "updated_at": 1796224003561
   },
   {
     "RFID_Data": {
@@ -14414,7 +14424,7 @@
       "type": "mono"
     },
     "id": 1666028386,
-    "img_src": "https://cdn.tigertag.io/img?id=1666028386&v=1796143399",
+    "img_src": "https://cdn.tigertag.io/img?id=1666028386&v=1796224596",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14425,7 +14435,7 @@
     "series": "PLA+ ADN Anti-Contrefaçon",
     "sku": "F-ADNPLABLANC1-23K",
     "title": "PLA+ ADN Anti-Contrefaçon - Blanc",
-    "updated_at": 1796143395057
+    "updated_at": 1796224592092
   },
   {
     "RFID_Data": {
@@ -14473,7 +14483,7 @@
       "type": "mono"
     },
     "id": 1672915257,
-    "img_src": "https://cdn.tigertag.io/img?id=1672915257&v=1796128536",
+    "img_src": "https://cdn.tigertag.io/img?id=1672915257&v=1796227088",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14484,7 +14494,7 @@
     "series": "PLA Tough+",
     "sku": "F-TOUGHBLEUFRANCE-23K",
     "title": "PLA Tough+ - Bleu France",
-    "updated_at": 1796128532770
+    "updated_at": 1796227084518
   },
   {
     "RFID_Data": {
@@ -14532,7 +14542,7 @@
       "type": "mono"
     },
     "id": 1681087312,
-    "img_src": "https://cdn.tigertag.io/img?id=1681087312&v=1796143026",
+    "img_src": "https://cdn.tigertag.io/img?id=1681087312&v=1796224617",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14543,14 +14553,14 @@
     "series": "PS Anti-statique ESD",
     "sku": "3760349163114",
     "title": "PS Anti-statique ESD - Noir",
-    "updated_at": 1796143022301
+    "updated_at": 1796224612765
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 203,
-      "color_g": 192,
-      "color_r": 255,
+      "color_b": 99,
+      "color_g": 40,
+      "color_r": 214,
       "data1": 56,
       "data2": 240,
       "data3": 280,
@@ -14570,10 +14580,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#FFC0CB",
+    "color": "#D62863",
     "color_info": {
       "colors": [
-        "#FFC0CB"
+        "#D62863"
       ],
       "pantone": null,
       "pantones": [],
@@ -14587,7 +14597,7 @@
       "type": "mono"
     },
     "id": 1687000104,
-    "img_src": "https://cdn.tigertag.io/img?id=1687000104&v=1796123685",
+    "img_src": "https://cdn.tigertag.io/img?id=1687000104&v=1796224026",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14598,7 +14608,7 @@
     "series": "ABS",
     "sku": "F16H1-16M-16B1",
     "title": "ABS - Rose",
-    "updated_at": 1796123682497
+    "updated_at": 1796224021298
   },
   {
     "RFID_Data": {
@@ -14642,7 +14652,7 @@
       "type": "mono"
     },
     "id": 1689133653,
-    "img_src": "https://cdn.tigertag.io/img?id=1689133653&v=1796197973",
+    "img_src": "https://cdn.tigertag.io/img?id=1689133653&v=1796224636",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14653,7 +14663,7 @@
     "series": "PLA+ Minéraux Marins",
     "sku": "G25-27H1-23K",
     "title": "PLA+ Minéraux Marins - Moule",
-    "updated_at": 1796197969381
+    "updated_at": 1796224632223
   },
   {
     "RFID_Data": {
@@ -14697,7 +14707,7 @@
       "type": "mono"
     },
     "id": 1710650411,
-    "img_src": "https://cdn.tigertag.io/img?id=1710650411&v=1796055746",
+    "img_src": "https://cdn.tigertag.io/img?id=1710650411&v=1796223870",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -14708,7 +14718,7 @@
     "series": "PLA+ Silk",
     "sku": "B34H1-34M-34B1-8K",
     "title": "PLA+ Silk - Blanc",
-    "updated_at": 1796055742776
+    "updated_at": 1796223866144
   },
   {
     "RFID_Data": {
@@ -14752,7 +14762,7 @@
       "type": "mono"
     },
     "id": 1712416622,
-    "img_src": "https://cdn.tigertag.io/img?id=1712416622&v=1796122897",
+    "img_src": "https://cdn.tigertag.io/img?id=1712416622&v=1796224038",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -14763,7 +14773,7 @@
     "series": "ABS",
     "sku": "REFABSALUMETAL900",
     "title": "ABS - Aluminium",
-    "updated_at": 1796122893173
+    "updated_at": 1796224034782
   },
   {
     "RFID_Data": {
@@ -14866,7 +14876,7 @@
       "type": "mono"
     },
     "id": 1723082941,
-    "img_src": "https://cdn.tigertag.io/img?id=1723082941&v=1796198449",
+    "img_src": "https://cdn.tigertag.io/img?id=1723082941&v=1796224657",
     "info1": true,
     "info2": true,
     "info3": false,
@@ -14877,7 +14887,7 @@
     "series": "PLA Recyclé",
     "sku": "REFPLARECYGRIS",
     "title": "PLA Recyclé - Gris",
-    "updated_at": 1796198444901
+    "updated_at": 1796224653808
   },
   {
     "RFID_Data": {
@@ -15212,7 +15222,7 @@
       "type": "mono"
     },
     "id": 1758471505,
-    "img_src": "https://cdn.tigertag.io/img?id=1758471505&v=1796123613",
+    "img_src": "https://cdn.tigertag.io/img?id=1758471505&v=1796224052",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -15223,7 +15233,7 @@
     "series": "ABS",
     "sku": "F17H1-17M-17B1",
     "title": "ABS - Orange",
-    "updated_at": 1796123609064
+    "updated_at": 1796224048856
   },
   {
     "RFID_Data": {
@@ -15326,7 +15336,7 @@
       "type": "mono"
     },
     "id": 1775625370,
-    "img_src": "https://cdn.tigertag.io/img?id=1775625370&v=1796125116",
+    "img_src": "https://cdn.tigertag.io/img?id=1775625370&v=1796228371",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -15337,7 +15347,7 @@
     "series": "TPU 95A",
     "sku": "G17-TPU95AVRFLU05",
     "title": "TPU 95A - Vert Fluo",
-    "updated_at": 1796125113242
+    "updated_at": 1796228366533
   },
   {
     "RFID_Data": {
@@ -15385,7 +15395,7 @@
       "type": "mono"
     },
     "id": 1794095217,
-    "img_src": "https://cdn.tigertag.io/img?id=1794095217&v=1796142400",
+    "img_src": "https://cdn.tigertag.io/img?id=1794095217&v=1796285228",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -15396,7 +15406,7 @@
     "series": "PP Carbone",
     "sku": "3760349167068",
     "title": "PP Carbone - Noir Carbone",
-    "updated_at": 1796142396330
+    "updated_at": 1796285224331
   },
   {
     "RFID_Data": {
@@ -15440,7 +15450,7 @@
       "type": "mono"
     },
     "id": 1794597063,
-    "img_src": "https://cdn.tigertag.io/img?id=1794597063&v=1796123376",
+    "img_src": "https://cdn.tigertag.io/img?id=1794597063&v=1796224067",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -15451,7 +15461,7 @@
     "series": "ABS",
     "sku": "REFABSJAUNEFLUO",
     "title": "ABS - Jaune Fluo",
-    "updated_at": 1796123372724
+    "updated_at": 1796224063410
   },
   {
     "RFID_Data": {
@@ -15713,16 +15723,18 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 1018",
-      "ral_delta_e": 2,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral": "RAL 1003",
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/3d-filament-tpu-shore-95a/5137-1217-filament-tpu-95a-rose-funky.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/3d-filament-tpu-shore-95a/5137-1217-filament-tpu-95a-rose-funky.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
-        "RAL 1018"
+        "RAL 1003"
       ],
       "type": "mono"
     },
@@ -15738,7 +15750,7 @@
     "series": "TPU 95A",
     "sku": "3760349166498",
     "title": "TPU 95A - Jaune Securite RAL 1003",
-    "updated_at": 1796124569912
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -15786,7 +15798,7 @@
       "type": "mono"
     },
     "id": 1833625554,
-    "img_src": "https://cdn.tigertag.io/img?id=1833625554&v=1796122004",
+    "img_src": "https://cdn.tigertag.io/img?id=1833625554&v=1796227214",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -15797,7 +15809,7 @@
     "series": "PLA Wood",
     "sku": "G7-8-9M",
     "title": "PLA Wood - Bambou",
-    "updated_at": 1796122000265
+    "updated_at": 1796227210315
   },
   {
     "RFID_Data": {
@@ -15841,7 +15853,7 @@
       "type": "mono"
     },
     "id": 1843183325,
-    "img_src": "https://cdn.tigertag.io/img?id=1843183325&v=1796116948",
+    "img_src": "https://cdn.tigertag.io/img?id=1843183325&v=1796226508",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -15852,7 +15864,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C12H1-12M-12B1",
     "title": "PLA+ Métallisé - Rose",
-    "updated_at": 1796116944442
+    "updated_at": 1796226504441
   },
   {
     "RFID_Data": {
@@ -15896,7 +15908,7 @@
       "type": "mono"
     },
     "id": 1844106175,
-    "img_src": "https://cdn.tigertag.io/img?id=1844106175&v=1796133504",
+    "img_src": "https://cdn.tigertag.io/img?id=1844106175&v=1796224243",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -15907,7 +15919,7 @@
     "series": "ASA",
     "sku": "3770006552182",
     "title": "ASA - Blanc",
-    "updated_at": 1796133500754
+    "updated_at": 1796224236827
   },
   {
     "RFID_Data": {
@@ -15997,12 +16009,14 @@
       "pantone": null,
       "pantones": [],
       "ral": "RAL 3020",
-      "ral_delta_e": 0,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/asa-format-500-g/117-25-asa-anti-uv-rouge-3d-filament-arianeplast-500g-ral-3020.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/asa-format-500-g/117-25-asa-anti-uv-rouge-3d-filament-arianeplast-500g-ral-3020.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
         "RAL 3020"
@@ -16010,7 +16024,7 @@
       "type": "mono"
     },
     "id": 1854759039,
-    "img_src": "https://cdn.tigertag.io/img?id=1854759039&v=1796133753",
+    "img_src": "https://cdn.tigertag.io/img?id=1854759039&v=1796224253",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -16021,7 +16035,7 @@
     "series": "ASA",
     "sku": "3770006552175",
     "title": "ASA - Rouge RAL3020",
-    "updated_at": 1796133748524
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -16120,7 +16134,7 @@
       "type": "mono"
     },
     "id": 1860859074,
-    "img_src": "https://cdn.tigertag.io/img?id=1860859074&v=1796204968",
+    "img_src": "https://cdn.tigertag.io/img?id=1860859074&v=1796225273",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -16131,7 +16145,7 @@
     "series": "INGEO 4043D",
     "sku": "B23H1-23M-23B1",
     "title": "INGEO 4043D - Ocre Jaune",
-    "updated_at": 1796204965007
+    "updated_at": 1796225270131
   },
   {
     "RFID_Data": {
@@ -16175,7 +16189,7 @@
       "type": "mono"
     },
     "id": 1864985469,
-    "img_src": "https://cdn.tigertag.io/img?id=1864985469&v=1796215088",
+    "img_src": "https://cdn.tigertag.io/img?id=1864985469&v=1796225296",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -16186,7 +16200,7 @@
     "series": "INGEO 4043D",
     "sku": "B16H1-16M-16B1",
     "title": "INGEO 4043D - Rose Fuschia Translucide",
-    "updated_at": 1796215083753
+    "updated_at": 1796225291373
   },
   {
     "RFID_Data": {
@@ -16230,7 +16244,7 @@
       "type": "mono"
     },
     "id": 1869412286,
-    "img_src": "https://cdn.tigertag.io/img?id=1869412286&v=1796130160",
+    "img_src": "https://cdn.tigertag.io/img?id=1869412286&v=1796227859",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -16241,7 +16255,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85ACORAIL500175",
     "title": "TPU 85A - Corail Pantone 16-1546",
-    "updated_at": 1796130155555
+    "updated_at": 1796227855461
   },
   {
     "RFID_Data": {
@@ -16403,7 +16417,7 @@
       "type": "mono"
     },
     "id": 1885786132,
-    "img_src": "https://cdn.tigertag.io/img?id=1885786132&v=1796203806",
+    "img_src": "https://cdn.tigertag.io/img?id=1885786132&v=1796225313",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -16414,7 +16428,7 @@
     "series": "INGEO 4043D",
     "sku": "B26H1-26M-26B1",
     "title": "INGEO 4043D - Jaune Pantone 116U",
-    "updated_at": 1796203801855
+    "updated_at": 1796225309851
   },
   {
     "RFID_Data": {
@@ -16504,12 +16518,14 @@
       "pantone": null,
       "pantones": [],
       "ral": "RAL 3020",
-      "ral_delta_e": 0,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/3d-filament-petg/455-257-petg-rouge-securite-ral-3020-3d-filament-arianeplast-fabrique-en-france.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/3d-filament-petg/455-257-petg-rouge-securite-ral-3020-3d-filament-arianeplast-fabrique-en-france.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
         "RAL 3020"
@@ -16528,7 +16544,7 @@
     "series": "PETG",
     "sku": "3760276360075",
     "title": "PETG - Rouge Securite RAL3020",
-    "updated_at": 1796140723893
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -16576,7 +16592,7 @@
       "type": "mono"
     },
     "id": 1898203001,
-    "img_src": "https://cdn.tigertag.io/img?id=1898203001&v=1796142155",
+    "img_src": "https://cdn.tigertag.io/img?id=1898203001&v=1796224695",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -16587,7 +16603,7 @@
     "series": "PA6 Carbone",
     "sku": "FPA6CF900175",
     "title": "PA6 Carbone - Noir",
-    "updated_at": 1796142151479
+    "updated_at": 1796224690475
   },
   {
     "RFID_Data": {
@@ -16855,8 +16871,8 @@
       "type": "mono"
     },
     "id": 1961144526,
-    "img_src": "https://cdn.tigertag.io/img?id=1961144526&v=1796137231",
-    "info1": true,
+    "img_src": "https://cdn.tigertag.io/img?id=1961144526&v=1796232761",
+    "info1": false,
     "info2": false,
     "info3": false,
     "material": "PETG",
@@ -16866,7 +16882,7 @@
     "series": "PETG",
     "sku": "3760349162575",
     "title": "PETG - Bleu France",
-    "updated_at": 1796137226276
+    "updated_at": 1796232758197
   },
   {
     "RFID_Data": {
@@ -16893,24 +16909,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#00008BFF",
+    "color": "#00008B",
     "color_info": {
       "colors": [
-        "#00008BFF"
+        "#00008B"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1964804841,
-    "img_src": "https://cdn.tigertag.io/img?id=1964804841&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=1964804841&v=1796220311",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -16921,7 +16937,7 @@
     "series": "PETG",
     "sku": "3760276363175",
     "title": "PETG - Dark Blue",
-    "updated_at": 1788419458093
+    "updated_at": 1796220307302
   },
   {
     "RFID_Data": {
@@ -17075,7 +17091,7 @@
       "type": "mono"
     },
     "id": 1972930172,
-    "img_src": "https://cdn.tigertag.io/img?id=1972930172&v=1796216286",
+    "img_src": "https://cdn.tigertag.io/img?id=1972930172&v=1796225337",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -17086,7 +17102,7 @@
     "series": "INGEO 4043D",
     "sku": "A21H1-21M-21B1",
     "title": "INGEO 4043D - Vert Pomme",
-    "updated_at": 1796216282442
+    "updated_at": 1796225333134
   },
   {
     "RFID_Data": {
@@ -17189,7 +17205,7 @@
       "type": "mono"
     },
     "id": 1974403814,
-    "img_src": "https://cdn.tigertag.io/img?id=1974403814&v=1796132460",
+    "img_src": "https://cdn.tigertag.io/img?id=1974403814&v=1796226712",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -17200,7 +17216,7 @@
     "series": "PCTG",
     "sku": "3760349166740",
     "title": "PCTG - Vert",
-    "updated_at": 1796132456531
+    "updated_at": 1796226708806
   },
   {
     "RFID_Data": {
@@ -17244,7 +17260,7 @@
       "type": "mono"
     },
     "id": 1978839319,
-    "img_src": "https://cdn.tigertag.io/img?id=1978839319&v=1796112045",
+    "img_src": "https://cdn.tigertag.io/img?id=1978839319&v=1796228786",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -17255,7 +17271,7 @@
     "series": "PLA+ Silk",
     "sku": "B32H1-32M-32B1-23K",
     "title": "PLA+ Silk - Vert Foncé",
-    "updated_at": 1796112040647
+    "updated_at": 1796228781673
   },
   {
     "RFID_Data": {
@@ -17299,7 +17315,7 @@
       "type": "mono"
     },
     "id": 1982929600,
-    "img_src": "https://cdn.tigertag.io/img?id=1982929600&v=1796115924",
+    "img_src": "https://cdn.tigertag.io/img?id=1982929600&v=1796226526",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -17310,7 +17326,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C8H1-8M-8B1",
     "title": "PLA+ Métallisé - Bleu",
-    "updated_at": 1796115920386
+    "updated_at": 1796226522278
   },
   {
     "RFID_Data": {
@@ -17358,7 +17374,7 @@
       "type": "mono"
     },
     "id": 1983003200,
-    "img_src": "https://cdn.tigertag.io/img?id=1983003200&v=1796132139",
+    "img_src": "https://cdn.tigertag.io/img?id=1983003200&v=1796226732",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -17369,7 +17385,7 @@
     "series": "PCTG",
     "sku": "3760349166962",
     "title": "PCTG - Orange",
-    "updated_at": 1796132135328
+    "updated_at": 1796226727519
   },
   {
     "RFID_Data": {
@@ -17468,7 +17484,7 @@
       "type": "mono"
     },
     "id": 2004423498,
-    "img_src": "https://cdn.tigertag.io/img?id=2004423498&v=1796055695",
+    "img_src": "https://cdn.tigertag.io/img?id=2004423498&v=1796223882",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -17479,7 +17495,7 @@
     "series": "PLA+ Silk",
     "sku": "B34H1-34M-34B1-23K",
     "title": "PLA+ Silk - Blanc",
-    "updated_at": 1796055691085
+    "updated_at": 1796223878295
   },
   {
     "RFID_Data": {
@@ -18038,7 +18054,7 @@
       "type": "mono"
     },
     "id": 2077852918,
-    "img_src": "https://cdn.tigertag.io/img?id=2077852918&v=1796207543",
+    "img_src": "https://cdn.tigertag.io/img?id=2077852918&v=1796225353",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18049,7 +18065,7 @@
     "series": "INGEO 4043D",
     "sku": "B13H1-13M-13B1",
     "title": "INGEO 4043D - Rose Bonbon",
-    "updated_at": 1796207539966
+    "updated_at": 1796225349015
   },
   {
     "RFID_Data": {
@@ -18093,7 +18109,7 @@
       "type": "mono"
     },
     "id": 2078010500,
-    "img_src": "https://cdn.tigertag.io/img?id=2078010500&v=1796117911",
+    "img_src": "https://cdn.tigertag.io/img?id=2078010500&v=1796226543",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18104,7 +18120,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C6H1-6M-6B1",
     "title": "PLA+ Métallisé - Violet",
-    "updated_at": 1796117907469
+    "updated_at": 1796226539500
   },
   {
     "RFID_Data": {
@@ -18168,9 +18184,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 44,
-      "color_g": 52,
-      "color_r": 208,
+      "color_b": 80,
+      "color_g": 75,
+      "color_r": 167,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -18190,10 +18206,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#D0342C",
+    "color": "#A74B50",
     "color_info": {
       "colors": [
-        "#D0342C"
+        "#A74B50"
       ],
       "pantone": null,
       "pantones": [],
@@ -18218,7 +18234,7 @@
     "series": "INGEO 4043D",
     "sku": "REFPLAROUGEMETAL",
     "title": "INGEO 4043D - Rouge Metal",
-    "updated_at": 1796217219040
+    "updated_at": 1796284151532
   },
   {
     "RFID_Data": {
@@ -18266,7 +18282,7 @@
       "type": "mono"
     },
     "id": 2097225959,
-    "img_src": "https://cdn.tigertag.io/img?id=2097225959&v=1796115728",
+    "img_src": "https://cdn.tigertag.io/img?id=2097225959&v=1796226563",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18277,7 +18293,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C4H1-4M-4B1",
     "title": "PLA+ Métallisé - Aluminium",
-    "updated_at": 1796115722206
+    "updated_at": 1796226557742
   },
   {
     "RFID_Data": {
@@ -18366,13 +18382,19 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/3d-filament-petg/2559-1254-petg-jaune-ral1003-3d-filament-arianeplast-fabrique-en-france-3760349167037.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/3d-filament-petg/2559-1254-petg-jaune-ral1003-3d-filament-arianeplast-fabrique-en-france-3760349167037.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 2104214505,
@@ -18387,7 +18409,7 @@
     "series": "PETG",
     "sku": "3760349167037",
     "title": "PETG - Jaune RAL1003",
-    "updated_at": 1796139219113
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -18506,12 +18528,12 @@
       "color_g": 0,
       "color_r": 0,
       "data1": 56,
-      "data2": 240,
-      "data3": 280,
+      "data2": 230,
+      "data3": 250,
       "data4": 70,
       "data5": 6,
       "data6": 90,
-      "data7": 100,
+      "data7": 110,
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 23181,
@@ -18545,9 +18567,9 @@
       "type": "mono"
     },
     "id": 2131494555,
-    "img_src": "https://cdn.tigertag.io/img?id=2131494555&v=1796142545",
+    "img_src": "https://cdn.tigertag.io/img?id=2131494555&v=1796284727",
     "info1": false,
-    "info2": false,
+    "info2": true,
     "info3": false,
     "material": "ABS",
     "measure": "900 g",
@@ -18556,7 +18578,7 @@
     "series": "ABS Recyclé",
     "sku": "3760349161202",
     "title": "ABS Recyclé - Noir",
-    "updated_at": 1796142541521
+    "updated_at": 1796284723886
   },
   {
     "RFID_Data": {
@@ -18590,17 +18612,23 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/pla-format-1-kg/2924-972-pla-jaune-securite-ral-1003-3d-filament-arianeplast-1kg.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/pla-format-1-kg/2924-972-pla-jaune-securite-ral-1003-3d-filament-arianeplast-1kg.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 2141889517,
-    "img_src": "https://cdn.tigertag.io/img?id=2141889517&v=1796204002",
+    "img_src": "https://cdn.tigertag.io/img?id=2141889517&v=1796225376",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18611,7 +18639,7 @@
     "series": "INGEO 4043D",
     "sku": "B21H1-21M-21B1",
     "title": "INGEO 4043D - Jaune Securite RAL 1003",
-    "updated_at": 1796203997565
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -18710,7 +18738,7 @@
       "type": "mono"
     },
     "id": 2153012022,
-    "img_src": "https://cdn.tigertag.io/img?id=2153012022&v=1796128328",
+    "img_src": "https://cdn.tigertag.io/img?id=2153012022&v=1796227127",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18721,7 +18749,7 @@
     "series": "PLA Tough+",
     "sku": "F-TOUGHBLANC-23K",
     "title": "PLA Tough+ - Blanc",
-    "updated_at": 1796128323623
+    "updated_at": 1796227113419
   },
   {
     "RFID_Data": {
@@ -18765,7 +18793,7 @@
       "type": "mono"
     },
     "id": 2158649946,
-    "img_src": "https://cdn.tigertag.io/img?id=2158649946&v=1796199983",
+    "img_src": "https://cdn.tigertag.io/img?id=2158649946&v=1796225392",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18776,7 +18804,7 @@
     "series": "INGEO 4043D",
     "sku": "A18H1-18M-18B1",
     "title": "INGEO 4043D - Bleu interferentiel",
-    "updated_at": 1796199979093
+    "updated_at": 1796225389171
   },
   {
     "RFID_Data": {
@@ -18817,18 +18845,18 @@
         "#1E5BD8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "gradient"
     },
     "id": 2160998282,
-    "img_src": "https://cdn.tigertag.io/img?id=2160998282&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=2160998282&v=1796227504",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18839,7 +18867,7 @@
     "series": "PLA+ Multicouleurs",
     "sku": "3760349168133",
     "title": "PLA+ Multicouleurs - Multicouleurs",
-    "updated_at": 1792797271478
+    "updated_at": 1796227500023
   },
   {
     "RFID_Data": {
@@ -18938,7 +18966,7 @@
       "type": "mono"
     },
     "id": 2181227262,
-    "img_src": "https://cdn.tigertag.io/img?id=2181227262&v=1796124944",
+    "img_src": "https://cdn.tigertag.io/img?id=2181227262&v=1796228401",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -18949,7 +18977,7 @@
     "series": "TPU 95A",
     "sku": "G28-TPU95ARGE05",
     "title": "TPU 95A - Rouge",
-    "updated_at": 1796124941257
+    "updated_at": 1796228397438
   },
   {
     "RFID_Data": {
@@ -19225,7 +19253,7 @@
       "type": "mono"
     },
     "id": 2247046035,
-    "img_src": "https://cdn.tigertag.io/img?id=2247046035&v=1796199551",
+    "img_src": "https://cdn.tigertag.io/img?id=2247046035&v=1796225409",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -19236,7 +19264,7 @@
     "series": "INGEO 4043D",
     "sku": "A1-2-3M-1-2-3B1-1-2-3B2-8K",
     "title": "INGEO 4043D - Blanc",
-    "updated_at": 1796199547545
+    "updated_at": 1796225405070
   },
   {
     "RFID_Data": {
@@ -19280,7 +19308,7 @@
       "type": "mono"
     },
     "id": 2247343614,
-    "img_src": "https://cdn.tigertag.io/img?id=2247343614&v=1796138107",
+    "img_src": "https://cdn.tigertag.io/img?id=2247343614&v=1796230926",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -19291,7 +19319,7 @@
     "series": "PETG",
     "sku": "REFPETGGRISANTHRA",
     "title": "PETG - Gris Anthracite",
-    "updated_at": 1796138103186
+    "updated_at": 1796230922107
   },
   {
     "RFID_Data": {
@@ -19504,7 +19532,7 @@
       "type": "mono"
     },
     "id": 2257928823,
-    "img_src": "https://cdn.tigertag.io/img?id=2257928823&v=1796215763",
+    "img_src": "https://cdn.tigertag.io/img?id=2257928823&v=1796225426",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -19515,7 +19543,7 @@
     "series": "INGEO 4043D",
     "sku": "A25H1-25M-25B1",
     "title": "INGEO 4043D - Vert Bouteille Translucide",
-    "updated_at": 1796215758828
+    "updated_at": 1796225421124
   },
   {
     "RFID_Data": {
@@ -19559,7 +19587,7 @@
       "type": "mono"
     },
     "id": 2260189078,
-    "img_src": "https://cdn.tigertag.io/img?id=2260189078&v=1796200167",
+    "img_src": "https://cdn.tigertag.io/img?id=2260189078&v=1796225441",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -19570,7 +19598,7 @@
     "series": "INGEO 4043D",
     "sku": "F21H1-F21M-8K",
     "title": "INGEO 4043D - Bleu Navy",
-    "updated_at": 1796200163696
+    "updated_at": 1796225437540
   },
   {
     "RFID_Data": {
@@ -19658,12 +19686,12 @@
         "#0055A4"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5017",
       "ral_delta_e": 2.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -19673,7 +19701,7 @@
       "type": "mono"
     },
     "id": 2278875987,
-    "img_src": "https://cdn.tigertag.io/img?id=2278875987&v=2",
+    "img_src": "https://cdn.tigertag.io/img?id=2278875987&v=1796227538",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -19684,7 +19712,7 @@
     "series": "INGEO 4043D",
     "sku": "A15H1-15M-15B1-8K",
     "title": "INGEO 4043D - Bleu France",
-    "updated_at": 1790867250051
+    "updated_at": 1796227531799
   },
   {
     "RFID_Data": {
@@ -19803,12 +19831,12 @@
       "color_g": 0,
       "color_r": 0,
       "data1": 56,
-      "data2": 240,
-      "data3": 280,
+      "data2": 230,
+      "data3": 250,
       "data4": 70,
       "data5": 6,
       "data6": 90,
-      "data7": 100,
+      "data7": 110,
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 23181,
@@ -19842,18 +19870,18 @@
       "type": "mono"
     },
     "id": 2284600402,
-    "img_src": "https://cdn.tigertag.io/img?id=2284600402&v=1796142490",
+    "img_src": "https://cdn.tigertag.io/img?id=2284600402&v=1796285049",
     "info1": false,
-    "info2": false,
+    "info2": true,
     "info3": false,
     "material": "ABS",
     "measure": "2000 g",
     "name": "Noir",
     "product_type": "Filament",
     "series": "ABS Recyclé",
-    "sku": "absrecy",
+    "sku": "3760349168089",
     "title": "ABS Recyclé - Noir",
-    "updated_at": 1796142486713
+    "updated_at": 1796285044778
   },
   {
     "RFID_Data": {
@@ -20062,7 +20090,7 @@
       "type": "mono"
     },
     "id": 2312874095,
-    "img_src": "https://cdn.tigertag.io/img?id=2312874095&v=1796124828",
+    "img_src": "https://cdn.tigertag.io/img?id=2312874095&v=1796228430",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -20073,7 +20101,7 @@
     "series": "TPU 95A",
     "sku": "G22-TPU95APEAU05",
     "title": "TPU 95A - Peau 3Y09SP",
-    "updated_at": 1796124824303
+    "updated_at": 1796228426367
   },
   {
     "RFID_Data": {
@@ -20172,7 +20200,7 @@
       "type": "mono"
     },
     "id": 2316885554,
-    "img_src": "https://cdn.tigertag.io/img?id=2316885554&v=1796201149",
+    "img_src": "https://cdn.tigertag.io/img?id=2316885554&v=1796225502",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -20183,7 +20211,7 @@
     "series": "INGEO 4043D",
     "sku": "C16H1-16M-16B1",
     "title": "INGEO 4043D - Cuivre",
-    "updated_at": 1796201146006
+    "updated_at": 1796225498124
   },
   {
     "RFID_Data": {
@@ -20326,18 +20354,18 @@
         "#C8F7C5"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2336524275,
-    "img_src": "https://cdn.tigertag.io/img?id=2336524275&v=3",
+    "img_src": "https://cdn.tigertag.io/img?id=2336524275&v=1796227560",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -20348,7 +20376,7 @@
     "series": "INGEO 4043D",
     "sku": "A-PLAPHOSPHOVERT1175",
     "title": "INGEO 4043D - Phosphorescent",
-    "updated_at": 1786458929906
+    "updated_at": 1796227556245
   },
   {
     "RFID_Data": {
@@ -20392,7 +20420,7 @@
       "type": "mono"
     },
     "id": 2337615292,
-    "img_src": "https://cdn.tigertag.io/img?id=2337615292&v=1796200307",
+    "img_src": "https://cdn.tigertag.io/img?id=2337615292&v=1796225525",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -20403,7 +20431,7 @@
     "series": "INGEO 4043D",
     "sku": "A13H1-13M-13B1",
     "title": "INGEO 4043D - Bleu Perle",
-    "updated_at": 1796200304209
+    "updated_at": 1796225520726
   },
   {
     "RFID_Data": {
@@ -20565,7 +20593,7 @@
       "type": "mono"
     },
     "id": 2359997351,
-    "img_src": "https://cdn.tigertag.io/img?id=2359997351&v=1796203616",
+    "img_src": "https://cdn.tigertag.io/img?id=2359997351&v=1796225551",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -20576,7 +20604,7 @@
     "series": "INGEO 4043D",
     "sku": "B22H1-22M-22B1",
     "title": "INGEO 4043D - Jaune Fluo",
-    "updated_at": 1796203612570
+    "updated_at": 1796225548058
   },
   {
     "RFID_Data": {
@@ -20805,9 +20833,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 35,
-      "color_g": 83,
-      "color_r": 59,
+      "color_b": 145,
+      "color_g": 162,
+      "color_r": 146,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -20827,10 +20855,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#3B5323",
+    "color": "#92A291",
     "color_info": {
       "colors": [
-        "#3B5323"
+        "#92A291"
       ],
       "pantone": null,
       "pantones": [],
@@ -20855,7 +20883,7 @@
     "series": "PLA Wood",
     "sku": "3760349168188",
     "title": "PLA Wood - Vert Fonce",
-    "updated_at": 1796122377887
+    "updated_at": 1796284151532
   },
   {
     "RFID_Data": {
@@ -20899,7 +20927,7 @@
       "type": "mono"
     },
     "id": 2401613293,
-    "img_src": "https://cdn.tigertag.io/img?id=2401613293&v=1796112215",
+    "img_src": "https://cdn.tigertag.io/img?id=2401613293&v=1796228827",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -20910,7 +20938,7 @@
     "series": "PLA+ Silk",
     "sku": "C30-PLASILKGRI1-23K",
     "title": "PLA+ Silk - Gris",
-    "updated_at": 1796112210340
+    "updated_at": 1796228823302
   },
   {
     "RFID_Data": {
@@ -20954,7 +20982,7 @@
       "type": "mono"
     },
     "id": 2402433351,
-    "img_src": "https://cdn.tigertag.io/img?id=2402433351&v=1796143364",
+    "img_src": "https://cdn.tigertag.io/img?id=2402433351&v=1796224724",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -20965,7 +20993,7 @@
     "series": "PETG PTFE",
     "sku": "3760349168249",
     "title": "PETG PTFE - Blanc",
-    "updated_at": 1796143360041
+    "updated_at": 1796224720424
   },
   {
     "RFID_Data": {
@@ -21013,7 +21041,7 @@
       "type": "mono"
     },
     "id": 2423346673,
-    "img_src": "https://cdn.tigertag.io/img?id=2423346673&v=1796122047",
+    "img_src": "https://cdn.tigertag.io/img?id=2423346673&v=1796227251",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21024,7 +21052,7 @@
     "series": "PLA Wood",
     "sku": "3760276362000",
     "title": "PLA Wood - Bambou",
-    "updated_at": 1796122044204
+    "updated_at": 1796227247285
   },
   {
     "RFID_Data": {
@@ -21068,7 +21096,7 @@
       "type": "mono"
     },
     "id": 2424486763,
-    "img_src": "https://cdn.tigertag.io/img?id=2424486763&v=1796215397",
+    "img_src": "https://cdn.tigertag.io/img?id=2424486763&v=1796225572",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21079,7 +21107,7 @@
     "series": "INGEO 4043D",
     "sku": "A10H1-10M-10B1",
     "title": "INGEO 4043D - Turquoise",
-    "updated_at": 1796215393506
+    "updated_at": 1796225568355
   },
   {
     "RFID_Data": {
@@ -21127,7 +21155,7 @@
       "type": "mono"
     },
     "id": 2429629621,
-    "img_src": "https://cdn.tigertag.io/img?id=2429629621&v=1796115872",
+    "img_src": "https://cdn.tigertag.io/img?id=2429629621&v=1796226580",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21138,7 +21166,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C4H1-4M-4B1-8K",
     "title": "PLA+ Métallisé - Aluminium",
-    "updated_at": 1796115868151
+    "updated_at": 1796226576516
   },
   {
     "RFID_Data": {
@@ -21186,7 +21214,7 @@
       "type": "mono"
     },
     "id": 2436127130,
-    "img_src": "https://cdn.tigertag.io/img?id=2436127130&v=1796131363",
+    "img_src": "https://cdn.tigertag.io/img?id=2436127130&v=1796226750",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21197,7 +21225,7 @@
     "series": "PCTG",
     "sku": "PCTG-BLEU",
     "title": "PCTG - Bleu",
-    "updated_at": 1796131359206
+    "updated_at": 1796226746434
   },
   {
     "RFID_Data": {
@@ -21241,7 +21269,7 @@
       "type": "mono"
     },
     "id": 2455317630,
-    "img_src": "https://cdn.tigertag.io/img?id=2455317630&v=1796130818",
+    "img_src": "https://cdn.tigertag.io/img?id=2455317630&v=1796226767",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21252,7 +21280,7 @@
     "series": "PCTG",
     "sku": "PCTG-BLANC",
     "title": "PCTG - Blanc",
-    "updated_at": 1796130814348
+    "updated_at": 1796226763369
   },
   {
     "RFID_Data": {
@@ -21286,13 +21314,19 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/refill-pla/5173-1120-refill-pla-jaune-securite-ral-1003-1kg-175mm-filament-3d.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/refill-pla/5173-1120-refill-pla-jaune-securite-ral-1003-1kg-175mm-filament-3d.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 2457168508,
@@ -21307,7 +21341,7 @@
     "series": "INGEO 4043D",
     "sku": "REFPLAJAUNESECURITERAL1003",
     "title": "INGEO 4043D - Jaune Securite RAL 1003",
-    "updated_at": 1796206936300
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -21355,7 +21389,7 @@
       "type": "mono"
     },
     "id": 2471715273,
-    "img_src": "https://cdn.tigertag.io/img?id=2471715273&v=1796130612",
+    "img_src": "https://cdn.tigertag.io/img?id=2471715273&v=1796227905",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21366,7 +21400,7 @@
     "series": "TPU 85A",
     "sku": "G15-TPU85AVERT05",
     "title": "TPU 85A - Vert",
-    "updated_at": 1796130609019
+    "updated_at": 1796227901291
   },
   {
     "RFID_Data": {
@@ -21455,13 +21489,19 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/pla-format-23kg/2925-974-pla-jaune-securite-ral-1003-3d-filament-arianeplast-23kg.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/pla-format-23kg/2925-974-pla-jaune-securite-ral-1003-3d-filament-arianeplast-23kg.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 2479060457,
@@ -21476,7 +21516,7 @@
     "series": "INGEO 4043D",
     "sku": "B21H1-21M-21B1-23K",
     "title": "INGEO 4043D - Jaune Sécurité RAL 1003",
-    "updated_at": 1796204070113
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -21565,16 +21605,18 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 2002",
-      "ral_delta_e": 2.5,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral": "RAL 3020",
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/pla-format-8kg/817-333-fil-pla-rouge-ral3020-3d-filament-arianeplast-8kg.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/pla-format-8kg/817-333-fil-pla-rouge-ral3020-3d-filament-arianeplast-8kg.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
-        "RAL 2002"
+        "RAL 3020"
       ],
       "type": "mono"
     },
@@ -21590,7 +21632,7 @@
     "series": "INGEO 4043D",
     "sku": "B18H1-18M-18B1-8K",
     "title": "INGEO 4043D - Rouge RAL 3020",
-    "updated_at": 1796215314859
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -21634,7 +21676,7 @@
       "type": "mono"
     },
     "id": 2502427659,
-    "img_src": "https://cdn.tigertag.io/img?id=2502427659&v=1796123171",
+    "img_src": "https://cdn.tigertag.io/img?id=2502427659&v=1796224080",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21645,7 +21687,7 @@
     "series": "ABS",
     "sku": "F20H1-20M-20B1",
     "title": "ABS - Bleu Ciel",
-    "updated_at": 1796123167747
+    "updated_at": 1796224076636
   },
   {
     "RFID_Data": {
@@ -21862,7 +21904,7 @@
       "type": "mono"
     },
     "id": 2541226253,
-    "img_src": "https://cdn.tigertag.io/img?id=2541226253&v=1796130083",
+    "img_src": "https://cdn.tigertag.io/img?id=2541226253&v=1796227929",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -21873,7 +21915,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85ABLEU500175",
     "title": "TPU 85A - Bleu",
-    "updated_at": 1796130079561
+    "updated_at": 1796227925360
   },
   {
     "RFID_Data": {
@@ -22200,7 +22242,7 @@
       "type": "mono"
     },
     "id": 2582310424,
-    "img_src": "https://cdn.tigertag.io/img?id=2582310424&v=1796112300",
+    "img_src": "https://cdn.tigertag.io/img?id=2582310424&v=1796228857",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -22211,7 +22253,7 @@
     "series": "PLA+ Silk",
     "sku": "B35H1-35M-35B1-23K",
     "title": "PLA+ Silk - Noir",
-    "updated_at": 1796112295549
+    "updated_at": 1796228853489
   },
   {
     "RFID_Data": {
@@ -22365,7 +22407,7 @@
       "type": "mono"
     },
     "id": 2598180933,
-    "img_src": "https://cdn.tigertag.io/img?id=2598180933&v=1796199817",
+    "img_src": "https://cdn.tigertag.io/img?id=2598180933&v=1796225610",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -22376,7 +22418,7 @@
     "series": "INGEO 4043D",
     "sku": "A29H1-29M-29B1-8K",
     "title": "INGEO 4043D - Blanc Nacre",
-    "updated_at": 1796199813698
+    "updated_at": 1796225606199
   },
   {
     "RFID_Data": {
@@ -22420,7 +22462,7 @@
       "type": "mono"
     },
     "id": 2605636948,
-    "img_src": "https://cdn.tigertag.io/img?id=2605636948&v=1796123284",
+    "img_src": "https://cdn.tigertag.io/img?id=2605636948&v=1796224098",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -22431,7 +22473,7 @@
     "series": "ABS",
     "sku": "F19H1-19M-19B1",
     "title": "ABS - Gris Anthracite",
-    "updated_at": 1796123279796
+    "updated_at": 1796224094110
   },
   {
     "RFID_Data": {
@@ -22593,7 +22635,7 @@
       "type": "mono"
     },
     "id": 2621146869,
-    "img_src": "https://cdn.tigertag.io/img?id=2621146869&v=1796132365",
+    "img_src": "https://cdn.tigertag.io/img?id=2621146869&v=1796226804",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -22604,7 +22646,7 @@
     "series": "PCTG",
     "sku": "3760349168348",
     "title": "PCTG - Translucide",
-    "updated_at": 1796132361345
+    "updated_at": 1796226799583
   },
   {
     "RFID_Data": {
@@ -22758,7 +22800,7 @@
       "type": "mono"
     },
     "id": 2637326527,
-    "img_src": "https://cdn.tigertag.io/img?id=2637326527&v=1796131309",
+    "img_src": "https://cdn.tigertag.io/img?id=2637326527&v=1796226820",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -22769,7 +22811,7 @@
     "series": "PCTG",
     "sku": "3760349166757",
     "title": "PCTG - Blanc",
-    "updated_at": 1796131302552
+    "updated_at": 1796226816752
   },
   {
     "RFID_Data": {
@@ -22817,7 +22859,7 @@
       "type": "mono"
     },
     "id": 2641502203,
-    "img_src": "https://cdn.tigertag.io/img?id=2641502203&v=1796130572",
+    "img_src": "https://cdn.tigertag.io/img?id=2641502203&v=1796227951",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -22828,7 +22870,7 @@
     "series": "TPU 85A",
     "sku": "3760349160076",
     "title": "TPU 85A - Vert",
-    "updated_at": 1796130568940
+    "updated_at": 1796227947399
   },
   {
     "RFID_Data": {
@@ -22976,21 +23018,23 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 1018",
-      "ral_delta_e": 2,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral": "RAL 1003",
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/3d-filament-tpu-shore-95a/5137-1217-filament-tpu-95a-rose-funky.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/3d-filament-tpu-shore-95a/5137-1217-filament-tpu-95a-rose-funky.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
-        "RAL 1018"
+        "RAL 1003"
       ],
       "type": "mono"
     },
     "id": 2658265770,
-    "img_src": "https://cdn.tigertag.io/img?id=2658265770&v=1796124596",
+    "img_src": "https://cdn.tigertag.io/img?id=2658265770&v=1796228453",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -23001,7 +23045,7 @@
     "series": "TPU 95A",
     "sku": "G23-TPU95A1003-05",
     "title": "TPU 95A - Jaune Securite RAL 1003",
-    "updated_at": 1796124593555
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -23045,7 +23089,7 @@
       "type": "mono"
     },
     "id": 2665519008,
-    "img_src": "https://cdn.tigertag.io/img?id=2665519008&v=1796200136",
+    "img_src": "https://cdn.tigertag.io/img?id=2665519008&v=1796225628",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -23056,7 +23100,7 @@
     "series": "INGEO 4043D",
     "sku": "F21H1-F21M",
     "title": "INGEO 4043D - Bleu Navy",
-    "updated_at": 1796200131615
+    "updated_at": 1796225624959
   },
   {
     "RFID_Data": {
@@ -23100,7 +23144,7 @@
       "type": "mono"
     },
     "id": 2671370061,
-    "img_src": "https://cdn.tigertag.io/img?id=2671370061&v=1796112169",
+    "img_src": "https://cdn.tigertag.io/img?id=2671370061&v=1796228885",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -23111,7 +23155,7 @@
     "series": "PLA+ Silk",
     "sku": "REFPLASILKBLE1175",
     "title": "PLA+ Silk - Bleu Fonce",
-    "updated_at": 1796112164378
+    "updated_at": 1796228881926
   },
   {
     "RFID_Data": {
@@ -23269,7 +23313,7 @@
       "type": "mono"
     },
     "id": 2698907086,
-    "img_src": "https://cdn.tigertag.io/img?id=2698907086&v=1796200753",
+    "img_src": "https://cdn.tigertag.io/img?id=2698907086&v=1796225668",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -23280,7 +23324,7 @@
     "series": "INGEO 4043D",
     "sku": "C19H1-19M-19B1",
     "title": "INGEO 4043D - Bordeaux",
-    "updated_at": 1796200750090
+    "updated_at": 1796225664397
   },
   {
     "RFID_Data": {
@@ -23324,7 +23368,7 @@
       "type": "mono"
     },
     "id": 2710935821,
-    "img_src": "https://cdn.tigertag.io/img?id=2710935821&v=1796056378",
+    "img_src": "https://cdn.tigertag.io/img?id=2710935821&v=1796223894",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -23335,7 +23379,7 @@
     "series": "PLA+ Silk",
     "sku": "B35H1-35M-35B1",
     "title": "PLA+ Silk - Noir",
-    "updated_at": 1796056374752
+    "updated_at": 1796223890765
   },
   {
     "RFID_Data": {
@@ -23383,7 +23427,7 @@
       "type": "mono"
     },
     "id": 2715106436,
-    "img_src": "https://cdn.tigertag.io/img?id=2715106436&v=1796133671",
+    "img_src": "https://cdn.tigertag.io/img?id=2715106436&v=1796224265",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -23394,7 +23438,7 @@
     "series": "ASA",
     "sku": "G29H1-29M-29B1",
     "title": "ASA - Noir",
-    "updated_at": 1796133667365
+    "updated_at": 1796224260434
   },
   {
     "RFID_Data": {
@@ -23442,7 +23486,7 @@
       "type": "mono"
     },
     "id": 2717665538,
-    "img_src": "https://cdn.tigertag.io/img?id=2717665538&v=1796140011",
+    "img_src": "https://cdn.tigertag.io/img?id=2717665538&v=1796227070",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -23453,7 +23497,7 @@
     "series": "PETG",
     "sku": "3760349165712",
     "title": "PETG - Orange Pantone 171C",
-    "updated_at": 1796140007676
+    "updated_at": 1796227066091
   },
   {
     "RFID_Data": {
@@ -23733,9 +23777,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 87,
-      "color_g": 139,
-      "color_r": 46,
+      "color_b": 17,
+      "color_g": 215,
+      "color_r": 21,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -23755,10 +23799,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#2E8B57",
+    "color": "#15D711",
     "color_info": {
       "colors": [
-        "#2E8B57"
+        "#15D711"
       ],
       "pantone": null,
       "pantones": [],
@@ -23783,7 +23827,7 @@
     "series": "INGEO 4043D",
     "sku": "A22H1-22M-22B1-23K",
     "title": "INGEO 4043D - Vert Fluo",
-    "updated_at": 1796215999662
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
@@ -23847,9 +23891,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 180,
-      "color_g": 105,
-      "color_r": 255,
+      "color_b": 162,
+      "color_g": 106,
+      "color_r": 204,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -23869,10 +23913,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#FF69B4",
+    "color": "#CC6AA2",
     "color_info": {
       "colors": [
-        "#FF69B4"
+        "#CC6AA2"
       ],
       "pantone": null,
       "pantones": [],
@@ -23897,7 +23941,7 @@
     "series": "INGEO 4043D",
     "sku": "REFPLAROSEMETAL",
     "title": "INGEO 4043D - Rose Metal",
-    "updated_at": 1796217077826
+    "updated_at": 1796284151532
   },
   {
     "RFID_Data": {
@@ -23996,7 +24040,7 @@
       "type": "mono"
     },
     "id": 2788301136,
-    "img_src": "https://cdn.tigertag.io/img?id=2788301136&v=1796215512",
+    "img_src": "https://cdn.tigertag.io/img?id=2788301136&v=1796225687",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24007,7 +24051,7 @@
     "series": "INGEO 4043D",
     "sku": "A26H1-26M-26B1",
     "title": "INGEO 4043D - Ultra Violet Pantone 5F4B8B",
-    "updated_at": 1796215508762
+    "updated_at": 1796225683055
   },
   {
     "RFID_Data": {
@@ -24051,7 +24095,7 @@
       "type": "mono"
     },
     "id": 2796324796,
-    "img_src": "https://cdn.tigertag.io/img?id=2796324796&v=1796138242",
+    "img_src": "https://cdn.tigertag.io/img?id=2796324796&v=1796230959",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24062,7 +24106,7 @@
     "series": "PETG",
     "sku": "3760276363106",
     "title": "PETG - Gris Anthracite",
-    "updated_at": 1796138237786
+    "updated_at": 1796230955292
   },
   {
     "RFID_Data": {
@@ -24169,7 +24213,7 @@
       "type": "mono"
     },
     "id": 2813427788,
-    "img_src": "https://cdn.tigertag.io/img?id=2813427788&v=1796125060",
+    "img_src": "https://cdn.tigertag.io/img?id=2813427788&v=1796228476",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24180,7 +24224,7 @@
     "series": "TPU 95A",
     "sku": "G26-TPU95AVERT05",
     "title": "TPU 95A - Vert",
-    "updated_at": 1796125056568
+    "updated_at": 1796228472188
   },
   {
     "RFID_Data": {
@@ -24224,7 +24268,7 @@
       "type": "mono"
     },
     "id": 2818160164,
-    "img_src": "https://cdn.tigertag.io/img?id=2818160164&v=1796198149",
+    "img_src": "https://cdn.tigertag.io/img?id=2818160164&v=1796224792",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24235,7 +24279,7 @@
     "series": "PLA+ Litho CMYK",
     "sku": "3760349168492",
     "title": "PLA+ Litho CMYK - Magenta CMYK Litophanie",
-    "updated_at": 1796198144964
+    "updated_at": 1796224789213
   },
   {
     "RFID_Data": {
@@ -24279,7 +24323,7 @@
       "type": "mono"
     },
     "id": 2832848909,
-    "img_src": "https://cdn.tigertag.io/img?id=2832848909&v=1796137545",
+    "img_src": "https://cdn.tigertag.io/img?id=2832848909&v=1796230993",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24290,7 +24334,7 @@
     "series": "PETG",
     "sku": "3770008753785",
     "title": "PETG - Bleu Nuit",
-    "updated_at": 1796137541109
+    "updated_at": 1796230989432
   },
   {
     "RFID_Data": {
@@ -24511,7 +24555,7 @@
       "type": "mono"
     },
     "id": 2858706096,
-    "img_src": "https://cdn.tigertag.io/img?id=2858706096&v=1796205116",
+    "img_src": "https://cdn.tigertag.io/img?id=2858706096&v=1796225705",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24522,7 +24566,7 @@
     "series": "INGEO 4043D",
     "sku": "F-PLAORJAUN1",
     "title": "INGEO 4043D - Or Jaune",
-    "updated_at": 1796205112773
+    "updated_at": 1796225700847
   },
   {
     "RFID_Data": {
@@ -24570,7 +24614,7 @@
       "type": "mono"
     },
     "id": 2860044865,
-    "img_src": "https://cdn.tigertag.io/img?id=2860044865&v=1796142047",
+    "img_src": "https://cdn.tigertag.io/img?id=2860044865&v=1796224815",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24581,7 +24625,7 @@
     "series": "PA6 Carbone",
     "sku": "AP-PA6CF-NOIRCARBONE-350G",
     "title": "PA6 Carbone - Noir",
-    "updated_at": 1796142044111
+    "updated_at": 1796224811233
   },
   {
     "RFID_Data": {
@@ -24739,7 +24783,7 @@
       "type": "mono"
     },
     "id": 2868305975,
-    "img_src": "https://cdn.tigertag.io/img?id=2868305975&v=1796198106",
+    "img_src": "https://cdn.tigertag.io/img?id=2868305975&v=1796224836",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24750,14 +24794,14 @@
     "series": "PLA+ Litho CMYK",
     "sku": "3760349168478",
     "title": "PLA+ Litho CMYK - Jaune CMYK Litophanie",
-    "updated_at": 1796198102784
+    "updated_at": 1796224832519
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 128,
-      "color_g": 128,
-      "color_r": 128,
+      "color_b": 41,
+      "color_g": 41,
+      "color_r": 40,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -24777,14 +24821,14 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#808080",
+    "color": "#282929",
     "color_info": {
       "colors": [
-        "#808080"
+        "#282929"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 7037",
+      "ral": "RAL 9017",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
@@ -24793,7 +24837,7 @@
         "auto"
       ],
       "rals": [
-        "RAL 7037"
+        "RAL 9017"
       ],
       "type": "mono"
     },
@@ -24809,7 +24853,7 @@
     "series": "PLA Recyclé",
     "sku": "C1H1-1M-1B1-1B2",
     "title": "PLA Recyclé - Gris",
-    "updated_at": 1796219228856
+    "updated_at": 1796283830648
   },
   {
     "RFID_Data": {
@@ -24844,12 +24888,14 @@
       "pantone": null,
       "pantones": [],
       "ral": "RAL 3020",
-      "ral_delta_e": 0,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/3d-filament-petg/455-257-petg-rouge-securite-ral-3020-3d-filament-arianeplast-fabrique-en-france.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/3d-filament-petg/455-257-petg-rouge-securite-ral-3020-3d-filament-arianeplast-fabrique-en-france.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
         "RAL 3020"
@@ -24868,7 +24914,7 @@
     "series": "PETG",
     "sku": "3760276363366",
     "title": "PETG - Rouge Securite RAL3020",
-    "updated_at": 1796140883383
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -24967,7 +25013,7 @@
       "type": "mono"
     },
     "id": 2920921584,
-    "img_src": "https://cdn.tigertag.io/img?id=2920921584&v=1796112499",
+    "img_src": "https://cdn.tigertag.io/img?id=2920921584&v=1796228947",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -24978,7 +25024,7 @@
     "series": "PLA+ Silk",
     "sku": "B30H1-30M-30B1-8K",
     "title": "PLA+ Silk - Rose",
-    "updated_at": 1796112494915
+    "updated_at": 1796228943242
   },
   {
     "RFID_Data": {
@@ -25081,7 +25127,7 @@
       "type": "mono"
     },
     "id": 2939361467,
-    "img_src": "https://cdn.tigertag.io/img?id=2939361467&v=1796204404",
+    "img_src": "https://cdn.tigertag.io/img?id=2939361467&v=1796225727",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25092,7 +25138,7 @@
     "series": "INGEO 4043D",
     "sku": "B6H1-6M-6B1",
     "title": "INGEO 4043D - Gris Clair",
-    "updated_at": 1796204399484
+    "updated_at": 1796225723309
   },
   {
     "RFID_Data": {
@@ -25140,7 +25186,7 @@
       "type": "mono"
     },
     "id": 2947865752,
-    "img_src": "https://cdn.tigertag.io/img?id=2947865752&v=1796133628",
+    "img_src": "https://cdn.tigertag.io/img?id=2947865752&v=1796224280",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25151,7 +25197,7 @@
     "series": "ASA",
     "sku": "3770006552748",
     "title": "ASA - Noir",
-    "updated_at": 1796133624349
+    "updated_at": 1796224276290
   },
   {
     "RFID_Data": {
@@ -25195,8 +25241,8 @@
       "type": "mono"
     },
     "id": 2949148082,
-    "img_src": "https://cdn.tigertag.io/img?id=2949148082&v=1796119805",
-    "info1": true,
+    "img_src": "https://cdn.tigertag.io/img?id=2949148082&v=1796232645",
+    "info1": false,
     "info2": false,
     "info3": false,
     "material": "PETG",
@@ -25206,7 +25252,7 @@
     "series": "PETG Métallisé",
     "sku": "3760276362659",
     "title": "PETG Métallisé - Argent",
-    "updated_at": 1796119801200
+    "updated_at": 1796232638517
   },
   {
     "RFID_Data": {
@@ -25364,7 +25410,7 @@
       "type": "mono"
     },
     "id": 2965726532,
-    "img_src": "https://cdn.tigertag.io/img?id=2965726532&v=1796197841",
+    "img_src": "https://cdn.tigertag.io/img?id=2965726532&v=1796224851",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25375,7 +25421,7 @@
     "series": "PLA+ Minéraux Marins",
     "sku": "G24M-G24B1-8K",
     "title": "PLA+ Minéraux Marins - Huitre",
-    "updated_at": 1796197837967
+    "updated_at": 1796224847271
   },
   {
     "RFID_Data": {
@@ -25419,7 +25465,7 @@
       "type": "mono"
     },
     "id": 2986851151,
-    "img_src": "https://cdn.tigertag.io/img?id=2986851151&v=1796207371",
+    "img_src": "https://cdn.tigertag.io/img?id=2986851151&v=1796225838",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25430,7 +25476,7 @@
     "series": "INGEO 4043D",
     "sku": "A28H1-M-B1",
     "title": "INGEO 4043D - Pistache",
-    "updated_at": 1796207367334
+    "updated_at": 1796225834626
   },
   {
     "RFID_Data": {
@@ -25474,7 +25520,7 @@
       "type": "mono"
     },
     "id": 2995215599,
-    "img_src": "https://cdn.tigertag.io/img?id=2995215599&v=1796205814",
+    "img_src": "https://cdn.tigertag.io/img?id=2995215599&v=1796225862",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25485,7 +25531,7 @@
     "series": "INGEO 4043D",
     "sku": "B9H1-9M-9B1",
     "title": "INGEO 4043D - Peau 3Y09SP",
-    "updated_at": 1796205810508
+    "updated_at": 1796225858876
   },
   {
     "RFID_Data": {
@@ -25584,7 +25630,7 @@
       "type": "mono"
     },
     "id": 3012472592,
-    "img_src": "https://cdn.tigertag.io/img?id=3012472592&v=1796117657",
+    "img_src": "https://cdn.tigertag.io/img?id=3012472592&v=1796226597",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25595,7 +25641,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C7H1-7M-7B1",
     "title": "PLA+ Métallisé - Vert Fonce",
-    "updated_at": 1796117653519
+    "updated_at": 1796226593785
   },
   {
     "RFID_Data": {
@@ -25698,7 +25744,7 @@
       "type": "mono"
     },
     "id": 3046803578,
-    "img_src": "https://cdn.tigertag.io/img?id=3046803578&v=1796142086",
+    "img_src": "https://cdn.tigertag.io/img?id=3046803578&v=1796224867",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25709,7 +25755,7 @@
     "series": "PA6 Carbone",
     "sku": "AP-PA6CF-NOIRCARBONE-500G",
     "title": "PA6 Carbone - Noir",
-    "updated_at": 1796142082247
+    "updated_at": 1796224863858
   },
   {
     "RFID_Data": {
@@ -25977,7 +26023,7 @@
       "type": "mono"
     },
     "id": 3090326116,
-    "img_src": "https://cdn.tigertag.io/img?id=3090326116&v=1796131683",
+    "img_src": "https://cdn.tigertag.io/img?id=3090326116&v=1796226838",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -25988,7 +26034,7 @@
     "series": "PCTG",
     "sku": "PCTG-ANTHRACITE",
     "title": "PCTG - Gris Anthracite",
-    "updated_at": 1796131679060
+    "updated_at": 1796226834371
   },
   {
     "RFID_Data": {
@@ -26032,7 +26078,7 @@
       "type": "mono"
     },
     "id": 3092716538,
-    "img_src": "https://cdn.tigertag.io/img?id=3092716538&v=1796128437",
+    "img_src": "https://cdn.tigertag.io/img?id=3092716538&v=1796227135",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -26043,7 +26089,7 @@
     "series": "PLA Tough+",
     "sku": "F-TOUGHBLANC-8K",
     "title": "PLA Tough+ - Blanc",
-    "updated_at": 1796128433723
+    "updated_at": 1796227130801
   },
   {
     "RFID_Data": {
@@ -26091,7 +26137,7 @@
       "type": "mono"
     },
     "id": 3096227000,
-    "img_src": "https://cdn.tigertag.io/img?id=3096227000&v=1796132037",
+    "img_src": "https://cdn.tigertag.io/img?id=3096227000&v=1796226862",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -26102,14 +26148,14 @@
     "series": "PCTG",
     "sku": "3760349166702",
     "title": "PCTG - Noir",
-    "updated_at": 1796132033263
+    "updated_at": 1796226855012
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 168,
-      "color_g": 90,
-      "color_r": 127,
+      "color_b": 182,
+      "color_g": 94,
+      "color_r": 100,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -26129,10 +26175,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#7F5AA8",
+    "color": "#645EB6",
     "color_info": {
       "colors": [
-        "#7F5AA8"
+        "#645EB6"
       ],
       "pantone": null,
       "pantones": [],
@@ -26157,7 +26203,7 @@
     "series": "INGEO 4043D",
     "sku": "A27H1-27M-27B1-23K",
     "title": "INGEO 4043D - Violet Translucide",
-    "updated_at": 1796216623982
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
@@ -26260,7 +26306,7 @@
       "type": "mono"
     },
     "id": 3118208180,
-    "img_src": "https://cdn.tigertag.io/img?id=3118208180&v=1796128250",
+    "img_src": "https://cdn.tigertag.io/img?id=3118208180&v=1796227154",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -26271,7 +26317,7 @@
     "series": "PLA Tough+",
     "sku": "F-TOUGHALUMINIUMM-23K",
     "title": "PLA Tough+ - Aluminium Métallisé",
-    "updated_at": 1796128246854
+    "updated_at": 1796227149749
   },
   {
     "RFID_Data": {
@@ -26319,7 +26365,7 @@
       "type": "mono"
     },
     "id": 3120554830,
-    "img_src": "https://cdn.tigertag.io/img?id=3120554830&v=1796205637",
+    "img_src": "https://cdn.tigertag.io/img?id=3120554830&v=1796225928",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -26330,7 +26376,7 @@
     "series": "INGEO 4043D",
     "sku": "B20H1-20M-20B1",
     "title": "INGEO 4043D - Orange",
-    "updated_at": 1796205634268
+    "updated_at": 1796225924097
   },
   {
     "RFID_Data": {
@@ -26374,7 +26420,7 @@
       "type": "mono"
     },
     "id": 3129861642,
-    "img_src": "https://cdn.tigertag.io/img?id=3129861642&v=1796199518",
+    "img_src": "https://cdn.tigertag.io/img?id=3129861642&v=1796225951",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -26385,7 +26431,7 @@
     "series": "INGEO 4043D",
     "sku": "A1-2-3M-1-2-3B1-1-2-3B2-23K",
     "title": "INGEO 4043D - Blanc",
-    "updated_at": 1796199514284
+    "updated_at": 1796225947323
   },
   {
     "RFID_Data": {
@@ -26559,12 +26605,12 @@
       "color_g": 28,
       "color_r": 28,
       "data1": 56,
-      "data2": 190,
-      "data3": 240,
+      "data2": 200,
+      "data3": 230,
       "data4": 60,
       "data5": 8,
-      "data6": 45,
-      "data7": 55,
+      "data6": 80,
+      "data7": 80,
       "id_aspect1": 238,
       "id_aspect2": null,
       "id_brand": 23181,
@@ -26609,7 +26655,7 @@
     "series": "PLA+ Carbone",
     "sku": "3760349165057",
     "title": "PLA+ Carbone - Carbone",
-    "updated_at": 1796142202974
+    "updated_at": 1796284871331
   },
   {
     "RFID_Data": {
@@ -26699,12 +26745,14 @@
       "pantone": null,
       "pantones": [],
       "ral": "RAL 3020",
-      "ral_delta_e": 0,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/asa-format-1-kg/94-10-asa-anti-uv-3d-filament-arianeplast-rouge-1kg-ral-3020.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/asa-format-1-kg/94-10-asa-anti-uv-3d-filament-arianeplast-rouge-1kg-ral-3020.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
         "RAL 3020"
@@ -26712,7 +26760,7 @@
       "type": "mono"
     },
     "id": 3206450631,
-    "img_src": "https://cdn.tigertag.io/img?id=3206450631&v=1796133796",
+    "img_src": "https://cdn.tigertag.io/img?id=3206450631&v=1796224295",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -26723,7 +26771,7 @@
     "series": "ASA",
     "sku": "G27H1-27M-27B1",
     "title": "ASA - Rouge RAL3020",
-    "updated_at": 1796133792401
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -26940,7 +26988,7 @@
       "type": "mono"
     },
     "id": 3228547724,
-    "img_src": "https://cdn.tigertag.io/img?id=3228547724&v=1796131631",
+    "img_src": "https://cdn.tigertag.io/img?id=3228547724&v=1796226884",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -26951,7 +26999,7 @@
     "series": "PCTG",
     "sku": "3760349166771",
     "title": "PCTG - Bleu",
-    "updated_at": 1796131627723
+    "updated_at": 1796226879711
   },
   {
     "RFID_Data": {
@@ -26960,12 +27008,12 @@
       "color_g": 28,
       "color_r": 28,
       "data1": 56,
-      "data2": 190,
-      "data3": 240,
+      "data2": 200,
+      "data3": 230,
       "data4": 60,
       "data5": 8,
-      "data6": 45,
-      "data7": 55,
+      "data6": 80,
+      "data7": 80,
       "id_aspect1": 238,
       "id_aspect2": null,
       "id_brand": 23181,
@@ -26999,7 +27047,7 @@
       "type": "mono"
     },
     "id": 3249597987,
-    "img_src": "https://cdn.tigertag.io/img?id=3249597987&v=1796142292",
+    "img_src": "https://cdn.tigertag.io/img?id=3249597987&v=1796224886",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27010,7 +27058,7 @@
     "series": "PLA+ Carbone",
     "sku": "F-PLACARBO500175",
     "title": "PLA+ Carbone - Carbone",
-    "updated_at": 1796142288920
+    "updated_at": 1796284871331
   },
   {
     "RFID_Data": {
@@ -27058,7 +27106,7 @@
       "type": "mono"
     },
     "id": 3252231915,
-    "img_src": "https://cdn.tigertag.io/img?id=3252231915&v=1796200622",
+    "img_src": "https://cdn.tigertag.io/img?id=3252231915&v=1796225995",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27069,7 +27117,7 @@
     "series": "INGEO 4043D",
     "sku": "A17H1-17M-17B1",
     "title": "INGEO 4043D - Bleuet",
-    "updated_at": 1796200618311
+    "updated_at": 1796225992254
   },
   {
     "RFID_Data": {
@@ -27337,7 +27385,7 @@
       "type": "mono"
     },
     "id": 3296250801,
-    "img_src": "https://cdn.tigertag.io/img?id=3296250801&v=1796133584",
+    "img_src": "https://cdn.tigertag.io/img?id=3296250801&v=1796224310",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27348,7 +27396,7 @@
     "series": "ASA",
     "sku": "3770006552830",
     "title": "ASA - Noir",
-    "updated_at": 1796133581367
+    "updated_at": 1796224306404
   },
   {
     "RFID_Data": {
@@ -27396,7 +27444,7 @@
       "type": "mono"
     },
     "id": 3299347161,
-    "img_src": "https://cdn.tigertag.io/img?id=3299347161&v=1796144029",
+    "img_src": "https://cdn.tigertag.io/img?id=3299347161&v=1796224922",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27407,14 +27455,14 @@
     "series": "PLA+ Minéraux Marins",
     "sku": "G24M-G24B1",
     "title": "PLA+ Minéraux Marins - Huitre",
-    "updated_at": 1796144025921
+    "updated_at": 1796224917684
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 168,
-      "color_g": 90,
-      "color_r": 127,
+      "color_b": 182,
+      "color_g": 94,
+      "color_r": 100,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -27434,10 +27482,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#7F5AA8",
+    "color": "#645EB6",
     "color_info": {
       "colors": [
-        "#7F5AA8"
+        "#645EB6"
       ],
       "pantone": null,
       "pantones": [],
@@ -27462,14 +27510,14 @@
     "series": "INGEO 4043D",
     "sku": "A27H1-27M-27B1-8K",
     "title": "INGEO 4043D - Violet Translucide",
-    "updated_at": 1796216678875
+    "updated_at": 1796222085286
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 87,
-      "color_g": 139,
-      "color_r": 46,
+      "color_b": 17,
+      "color_g": 215,
+      "color_r": 21,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -27489,10 +27537,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#2E8B57",
+    "color": "#15D711",
     "color_info": {
       "colors": [
-        "#2E8B57"
+        "#15D711"
       ],
       "pantone": null,
       "pantones": [],
@@ -27506,7 +27554,7 @@
       "type": "mono"
     },
     "id": 3305083381,
-    "img_src": "https://cdn.tigertag.io/img?id=3305083381&v=1796215937",
+    "img_src": "https://cdn.tigertag.io/img?id=3305083381&v=1796226017",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27517,7 +27565,7 @@
     "series": "INGEO 4043D",
     "sku": "A22H1-22M-22B1",
     "title": "INGEO 4043D - Vert Fluo",
-    "updated_at": 1796215932721
+    "updated_at": 1796226012632
   },
   {
     "RFID_Data": {
@@ -27565,7 +27613,7 @@
       "type": "mono"
     },
     "id": 3309238929,
-    "img_src": "https://cdn.tigertag.io/img?id=3309238929&v=1796204925",
+    "img_src": "https://cdn.tigertag.io/img?id=3309238929&v=1796226036",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27576,7 +27624,7 @@
     "series": "INGEO 4043D",
     "sku": "B1-2-3M-1-2-3B1-1-2-3B2",
     "title": "INGEO 4043D - Noir",
-    "updated_at": 1796204921557
+    "updated_at": 1796226032591
   },
   {
     "RFID_Data": {
@@ -27620,7 +27668,7 @@
       "type": "mono"
     },
     "id": 3311004521,
-    "img_src": "https://cdn.tigertag.io/img?id=3311004521&v=1796123354",
+    "img_src": "https://cdn.tigertag.io/img?id=3311004521&v=1796224136",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27631,7 +27679,7 @@
     "series": "ABS",
     "sku": "F7H1-7M-7B1",
     "title": "ABS - Jaune Fluo",
-    "updated_at": 1796123350698
+    "updated_at": 1796224133094
   },
   {
     "RFID_Data": {
@@ -27679,7 +27727,7 @@
       "type": "mono"
     },
     "id": 3314130813,
-    "img_src": "https://cdn.tigertag.io/img?id=3314130813&v=1796199850",
+    "img_src": "https://cdn.tigertag.io/img?id=3314130813&v=1796226066",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27690,7 +27738,7 @@
     "series": "INGEO 4043D",
     "sku": "A15H1-15M-15B1",
     "title": "INGEO 4043D - Bleu France",
-    "updated_at": 1796199846407
+    "updated_at": 1796226062595
   },
   {
     "RFID_Data": {
@@ -27724,13 +27772,19 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/refill-petg/5152-1100-refill-filament-petg-jaune-ral1003-3d-1kg-175mm.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/refill-petg/5152-1100-refill-filament-petg-jaune-ral1003-3d-1kg-175mm.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 3321745975,
@@ -27745,7 +27799,7 @@
     "series": "PETG",
     "sku": "REFPETGJAUNERAL1003",
     "title": "PETG - Jaune RAL1003",
-    "updated_at": 1796139145888
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -27793,7 +27847,7 @@
       "type": "mono"
     },
     "id": 3326340628,
-    "img_src": "https://cdn.tigertag.io/img?id=3326340628&v=1796121960",
+    "img_src": "https://cdn.tigertag.io/img?id=3326340628&v=1796227271",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27804,7 +27858,7 @@
     "series": "PLA Wood",
     "sku": "F-WOODBAMBOU330",
     "title": "PLA Wood - Bambou",
-    "updated_at": 1796121956405
+    "updated_at": 1796227266465
   },
   {
     "RFID_Data": {
@@ -27848,7 +27902,7 @@
       "type": "mono"
     },
     "id": 3328497949,
-    "img_src": "https://cdn.tigertag.io/img?id=3328497949&v=1796131733",
+    "img_src": "https://cdn.tigertag.io/img?id=3328497949&v=1796226901",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27859,7 +27913,7 @@
     "series": "PCTG",
     "sku": "3760349166726",
     "title": "PCTG - Gris Anthracite",
-    "updated_at": 1796131729304
+    "updated_at": 1796226897447
   },
   {
     "RFID_Data": {
@@ -27907,7 +27961,7 @@
       "type": "mono"
     },
     "id": 3329488820,
-    "img_src": "https://cdn.tigertag.io/img?id=3329488820&v=1796128487",
+    "img_src": "https://cdn.tigertag.io/img?id=3329488820&v=1796227173",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -27918,7 +27972,7 @@
     "series": "PLA Tough+",
     "sku": "3760276363465",
     "title": "PLA Tough+ - Bleu France",
-    "updated_at": 1796128483593
+    "updated_at": 1796227169555
   },
   {
     "RFID_Data": {
@@ -28017,7 +28071,7 @@
       "type": "mono"
     },
     "id": 3359587073,
-    "img_src": "https://cdn.tigertag.io/img?id=3359587073&v=1796205040",
+    "img_src": "https://cdn.tigertag.io/img?id=3359587073&v=1796226088",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -28028,7 +28082,7 @@
     "series": "INGEO 4043D",
     "sku": "B19H1-19M-19B1",
     "title": "INGEO 4043D - Ocre Orange",
-    "updated_at": 1796205037204
+    "updated_at": 1796226084145
   },
   {
     "RFID_Data": {
@@ -28131,7 +28185,7 @@
       "type": "mono"
     },
     "id": 3378953041,
-    "img_src": "https://cdn.tigertag.io/img?id=3378953041&v=1796121871",
+    "img_src": "https://cdn.tigertag.io/img?id=3378953041&v=1796227300",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -28142,7 +28196,7 @@
     "series": "PLA Wood",
     "sku": "G1-2-3M",
     "title": "PLA Wood - Liege Cork",
-    "updated_at": 1796121867490
+    "updated_at": 1796227295674
   },
   {
     "RFID_Data": {
@@ -28571,7 +28625,7 @@
       "type": "mono"
     },
     "id": 3440905785,
-    "img_src": "https://cdn.tigertag.io/img?id=3440905785&v=1796219317",
+    "img_src": "https://cdn.tigertag.io/img?id=3440905785&v=1796227607",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -28582,7 +28636,7 @@
     "series": "PLA+ ADN Anti-Contrefaçon",
     "sku": "F-ADNPLABLANC1",
     "title": "PLA+ ADN Anti-Contrefaçon - Blanc",
-    "updated_at": 1796219312413
+    "updated_at": 1796227603310
   },
   {
     "RFID_Data": {
@@ -28850,7 +28904,7 @@
       "type": "mono"
     },
     "id": 3461075558,
-    "img_src": "https://cdn.tigertag.io/img?id=3461075558&v=1796123822",
+    "img_src": "https://cdn.tigertag.io/img?id=3461075558&v=1796224149",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -28861,7 +28915,7 @@
     "series": "ABS",
     "sku": "F4H1-4M-4B1",
     "title": "ABS - Vert Pomme",
-    "updated_at": 1796123818304
+    "updated_at": 1796224145872
   },
   {
     "RFID_Data": {
@@ -28905,7 +28959,7 @@
       "type": "mono"
     },
     "id": 3467823149,
-    "img_src": "https://cdn.tigertag.io/img?id=3467823149&v=1796200483",
+    "img_src": "https://cdn.tigertag.io/img?id=3467823149&v=1796226108",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -28916,7 +28970,7 @@
     "series": "INGEO 4043D",
     "sku": "A14H1-14M-14B1",
     "title": "INGEO 4043D - Bleu Translucide",
-    "updated_at": 1796200479245
+    "updated_at": 1796226104449
   },
   {
     "RFID_Data": {
@@ -29061,12 +29115,14 @@
       "pantone": null,
       "pantones": [],
       "ral": "RAL 3020",
-      "ral_delta_e": 0,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/asa-format-2kg/118-27-asa-anti-uv-rouge-3d-filament-arianeplast-2kg-ral-3020.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/asa-format-2kg/118-27-asa-anti-uv-rouge-3d-filament-arianeplast-2kg-ral-3020.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
         "RAL 3020"
@@ -29074,7 +29130,7 @@
       "type": "mono"
     },
     "id": 3482615598,
-    "img_src": "https://cdn.tigertag.io/img?id=3482615598&v=1796133710",
+    "img_src": "https://cdn.tigertag.io/img?id=3482615598&v=1796224325",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -29085,7 +29141,7 @@
     "series": "ASA",
     "sku": "3770006552823",
     "title": "ASA - Rouge RAL3020",
-    "updated_at": 1796133706250
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -29129,7 +29185,7 @@
       "type": "mono"
     },
     "id": 3489566746,
-    "img_src": "https://cdn.tigertag.io/img?id=3489566746&v=1796220122",
+    "img_src": "https://cdn.tigertag.io/img?id=3489566746&v=1796227629",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -29140,7 +29196,7 @@
     "series": "PC",
     "sku": "3760349167082",
     "title": "PC - Naturel",
-    "updated_at": 1796220118077
+    "updated_at": 1796227625054
   },
   {
     "RFID_Data": {
@@ -29373,9 +29429,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 128,
-      "color_g": 128,
-      "color_r": 128,
+      "color_b": 49,
+      "color_g": 46,
+      "color_r": 44,
       "data1": 56,
       "data2": 200,
       "data3": 250,
@@ -29395,15 +29451,15 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#808080",
+    "color": "#2C2E31",
     "color_info": {
       "colors": [
-        "#808080"
+        "#2C2E31"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 7037",
-      "ral_delta_e": 2,
+      "ral": "RAL 9004",
+      "ral_delta_e": 0.9,
       "ral_source": "auto",
       "ral_source_url": null,
       "ral_source_urls": [],
@@ -29411,12 +29467,12 @@
         "auto"
       ],
       "rals": [
-        "RAL 7037"
+        "RAL 9004"
       ],
       "type": "mono"
     },
     "id": 3513994281,
-    "img_src": "https://cdn.tigertag.io/img?id=3513994281&v=1796142994",
+    "img_src": "https://cdn.tigertag.io/img?id=3513994281&v=1796224940",
     "info1": false,
     "info2": true,
     "info3": false,
@@ -29427,7 +29483,7 @@
     "series": "TPU Recyclé",
     "sku": "F-TPURECY500175",
     "title": "TPU Recyclé - Gris",
-    "updated_at": 1796142990447
+    "updated_at": 1796283830648
   },
   {
     "RFID_Data": {
@@ -29509,18 +29565,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#808080FF",
+    "color": "#808080",
     "color_info": {
       "colors": [
-        "#808080FF"
+        "#808080"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7037",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -29530,7 +29586,7 @@
       "type": "mono"
     },
     "id": 3528685089,
-    "img_src": "https://cdn.tigertag.io/img?id=3528685089&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3528685089&v=1796227652",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -29541,7 +29597,7 @@
     "series": "PETG",
     "sku": "refillpetgchange",
     "title": "PETG - Change Color",
-    "updated_at": 1790954110522
+    "updated_at": 1796227648316
   },
   {
     "RFID_Data": {
@@ -29640,7 +29696,7 @@
       "type": "mono"
     },
     "id": 3584295632,
-    "img_src": "https://cdn.tigertag.io/img?id=3584295632&v=1796132319",
+    "img_src": "https://cdn.tigertag.io/img?id=3584295632&v=1796226933",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -29651,7 +29707,7 @@
     "series": "PCTG",
     "sku": "PCTG-TRANSLU",
     "title": "PCTG - Translucide",
-    "updated_at": 1796132314951
+    "updated_at": 1796226930138
   },
   {
     "RFID_Data": {
@@ -29809,7 +29865,7 @@
       "type": "mono"
     },
     "id": 3592046841,
-    "img_src": "https://cdn.tigertag.io/img?id=3592046841&v=1796055570",
+    "img_src": "https://cdn.tigertag.io/img?id=3592046841&v=1796223924",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -29820,7 +29876,7 @@
     "series": "PLA+ Silk",
     "sku": "B30H1-30M-30B1",
     "title": "PLA+ Silk - Rose",
-    "updated_at": 1796055566148
+    "updated_at": 1796223920217
   },
   {
     "RFID_Data": {
@@ -29864,7 +29920,7 @@
       "type": "mono"
     },
     "id": 3601497132,
-    "img_src": "https://cdn.tigertag.io/img?id=3601497132&v=1796124538",
+    "img_src": "https://cdn.tigertag.io/img?id=3601497132&v=1796228498",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -29875,7 +29931,7 @@
     "series": "TPU 95A",
     "sku": "G20-TPU95AJNFLU05",
     "title": "TPU 95A - Jaune Fluo",
-    "updated_at": 1796124535316
+    "updated_at": 1796228494556
   },
   {
     "RFID_Data": {
@@ -30029,7 +30085,7 @@
       "type": "mono"
     },
     "id": 3657264680,
-    "img_src": "https://cdn.tigertag.io/img?id=3657264680&v=1796204191",
+    "img_src": "https://cdn.tigertag.io/img?id=3657264680&v=1796226131",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30040,7 +30096,7 @@
     "series": "INGEO 4043D",
     "sku": "B25H1-25M-25B1",
     "title": "INGEO 4043D - Jaune Translucide",
-    "updated_at": 1796204187399
+    "updated_at": 1796226127322
   },
   {
     "RFID_Data": {
@@ -30249,7 +30305,7 @@
       "type": "mono"
     },
     "id": 3668903302,
-    "img_src": "https://cdn.tigertag.io/img?id=3668903302&v=1796132233",
+    "img_src": "https://cdn.tigertag.io/img?id=3668903302&v=1796226953",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30260,7 +30316,7 @@
     "series": "PCTG",
     "sku": "3760349166764",
     "title": "PCTG - Rouge",
-    "updated_at": 1796132235214
+    "updated_at": 1796226949793
   },
   {
     "RFID_Data": {
@@ -30308,7 +30364,7 @@
       "type": "mono"
     },
     "id": 3672404006,
-    "img_src": "https://cdn.tigertag.io/img?id=3672404006&v=1796123519",
+    "img_src": "https://cdn.tigertag.io/img?id=3672404006&v=1796224176",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -30319,7 +30375,7 @@
     "series": "ABS",
     "sku": "REFABSNOIR",
     "title": "ABS - Noir",
-    "updated_at": 1796123515288
+    "updated_at": 1796224171784
   },
   {
     "RFID_Data": {
@@ -30363,7 +30419,7 @@
       "type": "mono"
     },
     "id": 3679891203,
-    "img_src": "https://cdn.tigertag.io/img?id=3679891203&v=1796129921",
+    "img_src": "https://cdn.tigertag.io/img?id=3679891203&v=1796228002",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30374,7 +30430,7 @@
     "series": "TPU 85A",
     "sku": "3760349160083",
     "title": "TPU 85A - Blanc",
-    "updated_at": 1796129916859
+    "updated_at": 1796227997907
   },
   {
     "RFID_Data": {
@@ -30418,7 +30474,7 @@
       "type": "mono"
     },
     "id": 3702860995,
-    "img_src": "https://cdn.tigertag.io/img?id=3702860995&v=1796199307",
+    "img_src": "https://cdn.tigertag.io/img?id=3702860995&v=1796226152",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30429,7 +30485,7 @@
     "series": "INGEO 4043D",
     "sku": "A9H1-9M-9B1-23K",
     "title": "INGEO 4043D - Argent",
-    "updated_at": 1796199303112
+    "updated_at": 1796226148856
   },
   {
     "RFID_Data": {
@@ -30528,7 +30584,7 @@
       "type": "mono"
     },
     "id": 3730167012,
-    "img_src": "https://cdn.tigertag.io/img?id=3730167012&v=1796123194",
+    "img_src": "https://cdn.tigertag.io/img?id=3730167012&v=1796224189",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30539,7 +30595,7 @@
     "series": "ABS",
     "sku": "F8H1-8M-8B1",
     "title": "ABS - Bordeaux",
-    "updated_at": 1796123190141
+    "updated_at": 1796224185025
   },
   {
     "RFID_Data": {
@@ -30638,7 +30694,7 @@
       "type": "mono"
     },
     "id": 3736958915,
-    "img_src": "https://cdn.tigertag.io/img?id=3736958915&v=1796121914",
+    "img_src": "https://cdn.tigertag.io/img?id=3736958915&v=1796227323",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30649,7 +30705,7 @@
     "series": "PLA Wood",
     "sku": "3760276363274",
     "title": "PLA Wood - Liege Cork",
-    "updated_at": 1796121911276
+    "updated_at": 1796227319101
   },
   {
     "RFID_Data": {
@@ -30697,7 +30753,7 @@
       "type": "mono"
     },
     "id": 3738228007,
-    "img_src": "https://cdn.tigertag.io/img?id=3738228007&v=1796130310",
+    "img_src": "https://cdn.tigertag.io/img?id=3738228007&v=1796228031",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30708,7 +30764,7 @@
     "series": "TPU 85A",
     "sku": "3760349160052",
     "title": "TPU 85A - Noir",
-    "updated_at": 1796130306168
+    "updated_at": 1796228028245
   },
   {
     "RFID_Data": {
@@ -30752,7 +30808,7 @@
       "type": "mono"
     },
     "id": 3741727611,
-    "img_src": "https://cdn.tigertag.io/img?id=3741727611&v=1796056531",
+    "img_src": "https://cdn.tigertag.io/img?id=3741727611&v=1796223937",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30763,7 +30819,7 @@
     "series": "PLA+ Silk",
     "sku": "PLASILKLAGON1175",
     "title": "PLA+ Silk - Lagon",
-    "updated_at": 1796056527401
+    "updated_at": 1796223933197
   },
   {
     "RFID_Data": {
@@ -30870,7 +30926,7 @@
       "type": "mono"
     },
     "id": 3745595365,
-    "img_src": "https://cdn.tigertag.io/img?id=3745595365&v=1796132091",
+    "img_src": "https://cdn.tigertag.io/img?id=3745595365&v=1796226971",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -30881,7 +30937,7 @@
     "series": "PCTG",
     "sku": "PCTG-ORANGE",
     "title": "PCTG - Orange",
-    "updated_at": 1796132087441
+    "updated_at": 1796226967550
   },
   {
     "RFID_Data": {
@@ -30949,12 +31005,12 @@
       "color_g": 28,
       "color_r": 28,
       "data1": 56,
-      "data2": 190,
-      "data3": 240,
+      "data2": 200,
+      "data3": 230,
       "data4": 60,
       "data5": 8,
-      "data6": 45,
-      "data7": 55,
+      "data6": 80,
+      "data7": 80,
       "id_aspect1": 238,
       "id_aspect2": null,
       "id_brand": 23181,
@@ -30999,7 +31055,7 @@
     "series": "PLA+ Carbone",
     "sku": "F-PLACARBO500175-8K",
     "title": "PLA+ Carbone - Carbone",
-    "updated_at": 1796142339630
+    "updated_at": 1796284871331
   },
   {
     "RFID_Data": {
@@ -31033,13 +31089,19 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": null,
+      "ral": "RAL 1003",
       "ral_delta_e": null,
-      "ral_source": null,
-      "ral_source_url": null,
-      "ral_source_urls": [],
-      "ral_sources": [],
-      "rals": [],
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/pla-format-8kg/2926-976-pla-jaune-securite-ral-1003-3d-filament-arianeplast-8kg.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/pla-format-8kg/2926-976-pla-jaune-securite-ral-1003-3d-filament-arianeplast-8kg.html"
+      ],
+      "ral_sources": [
+        "brand"
+      ],
+      "rals": [
+        "RAL 1003"
+      ],
       "type": "mono"
     },
     "id": 3758613255,
@@ -31054,7 +31116,7 @@
     "series": "INGEO 4043D",
     "sku": "B21H1-21M-21B1-8K",
     "title": "INGEO 4043D - Jaune Sécurité RAL 1003",
-    "updated_at": 1796204143899
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -31212,7 +31274,7 @@
       "type": "mono"
     },
     "id": 3773859062,
-    "img_src": "https://cdn.tigertag.io/img?id=3773859062&v=1796130535",
+    "img_src": "https://cdn.tigertag.io/img?id=3773859062&v=1796228054",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -31223,7 +31285,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85ATR500175",
     "title": "TPU 85A - Translucide",
-    "updated_at": 1796130530896
+    "updated_at": 1796228050094
   },
   {
     "RFID_Data": {
@@ -31326,7 +31388,7 @@
       "type": "mono"
     },
     "id": 3789573902,
-    "img_src": "https://cdn.tigertag.io/img?id=3789573902&v=1796118244",
+    "img_src": "https://cdn.tigertag.io/img?id=3789573902&v=1796226616",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -31337,7 +31399,7 @@
     "series": "PLA+ Métallisé",
     "sku": "C13-14H1-13-14M-13-14B1",
     "title": "PLA+ Métallisé - Noir",
-    "updated_at": 1796118240830
+    "updated_at": 1796226612828
   },
   {
     "RFID_Data": {
@@ -31381,7 +31443,7 @@
       "type": "mono"
     },
     "id": 3792670175,
-    "img_src": "https://cdn.tigertag.io/img?id=3792670175&v=1796119611",
+    "img_src": "https://cdn.tigertag.io/img?id=3792670175&v=1796234115",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -31392,7 +31454,7 @@
     "series": "PETG Métallisé",
     "sku": "REFPETGALUMET",
     "title": "PETG Métallisé - Aluminium Metallise",
-    "updated_at": 1796119606531
+    "updated_at": 1796234111218
   },
   {
     "RFID_Data": {
@@ -31491,7 +31553,7 @@
       "type": "mono"
     },
     "id": 3822140358,
-    "img_src": "https://cdn.tigertag.io/img?id=3822140358&v=1796130422",
+    "img_src": "https://cdn.tigertag.io/img?id=3822140358&v=1796228081",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -31502,7 +31564,7 @@
     "series": "TPU 85A",
     "sku": "3760349160106",
     "title": "TPU 85A - Rouge",
-    "updated_at": 1796130418447
+    "updated_at": 1796228078039
   },
   {
     "RFID_Data": {
@@ -31546,7 +31608,7 @@
       "type": "mono"
     },
     "id": 3828441742,
-    "img_src": "https://cdn.tigertag.io/img?id=3828441742&v=1796133455",
+    "img_src": "https://cdn.tigertag.io/img?id=3828441742&v=1796224344",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -31557,7 +31619,7 @@
     "series": "ASA",
     "sku": "3770006552793",
     "title": "ASA - Blanc",
-    "updated_at": 1796133452094
+    "updated_at": 1796224340485
   },
   {
     "RFID_Data": {
@@ -31592,12 +31654,14 @@
       "pantone": null,
       "pantones": [],
       "ral": "RAL 3020",
-      "ral_delta_e": 0,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/3d-filament-petg/455-257-petg-rouge-securite-ral-3020-3d-filament-arianeplast-fabrique-en-france.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/3d-filament-petg/455-257-petg-rouge-securite-ral-3020-3d-filament-arianeplast-fabrique-en-france.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
         "RAL 3020"
@@ -31616,7 +31680,7 @@
     "series": "PETG",
     "sku": "3760276362420",
     "title": "PETG - Rouge Securite RAL3020",
-    "updated_at": 1796140797669
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -31708,12 +31772,12 @@
         "#0055A4"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5017",
       "ral_delta_e": 2.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -31723,7 +31787,7 @@
       "type": "mono"
     },
     "id": 3867930368,
-    "img_src": "https://cdn.tigertag.io/img?id=3867930368&v=1&timestamp=1790867236429",
+    "img_src": "https://cdn.tigertag.io/img?id=3867930368&v=1796227692",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -31734,7 +31798,7 @@
     "series": "INGEO 4043D",
     "sku": "A15H1-15M-15B1-23K",
     "title": "INGEO 4043D - Bleu France",
-    "updated_at": 1790867241142
+    "updated_at": 1796227688726
   },
   {
     "RFID_Data": {
@@ -31794,9 +31858,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 128,
-      "color_g": 128,
-      "color_r": 128,
+      "color_b": 49,
+      "color_g": 46,
+      "color_r": 44,
       "data1": 56,
       "data2": 200,
       "data3": 250,
@@ -31816,15 +31880,15 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#808080",
+    "color": "#2C2E31",
     "color_info": {
       "colors": [
-        "#808080"
+        "#2C2E31"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 7037",
-      "ral_delta_e": 2,
+      "ral": "RAL 9004",
+      "ral_delta_e": 0.9,
       "ral_source": "auto",
       "ral_source_url": null,
       "ral_source_urls": [],
@@ -31832,12 +31896,12 @@
         "auto"
       ],
       "rals": [
-        "RAL 7037"
+        "RAL 9004"
       ],
       "type": "mono"
     },
     "id": 3917730515,
-    "img_src": "https://cdn.tigertag.io/img?id=3917730515&v=1796142960",
+    "img_src": "https://cdn.tigertag.io/img?id=3917730515&v=1796224981",
     "info1": false,
     "info2": true,
     "info3": false,
@@ -31848,7 +31912,7 @@
     "series": "TPU Recyclé",
     "sku": "F-TPURECY",
     "title": "TPU Recyclé - Gris",
-    "updated_at": 1796142956732
+    "updated_at": 1796283830648
   },
   {
     "RFID_Data": {
@@ -32065,7 +32129,7 @@
       "type": "mono"
     },
     "id": 3943612256,
-    "img_src": "https://cdn.tigertag.io/img?id=3943612256&v=1796130651",
+    "img_src": "https://cdn.tigertag.io/img?id=3943612256&v=1796228106",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -32076,7 +32140,7 @@
     "series": "TPU 85A",
     "sku": "3760349160120",
     "title": "TPU 85A - Violet",
-    "updated_at": 1796130646507
+    "updated_at": 1796228102240
   },
   {
     "RFID_Data": {
@@ -32175,7 +32239,7 @@
       "type": "mono"
     },
     "id": 3956571769,
-    "img_src": "https://cdn.tigertag.io/img?id=3956571769&v=1796200892",
+    "img_src": "https://cdn.tigertag.io/img?id=3956571769&v=1796226173",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -32186,7 +32250,7 @@
     "series": "INGEO 4043D",
     "sku": "A12H1-12M-12B1",
     "title": "INGEO 4043D - Ciel",
-    "updated_at": 1796200888762
+    "updated_at": 1796226170244
   },
   {
     "RFID_Data": {
@@ -32478,9 +32542,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 128,
-      "color_g": 128,
-      "color_r": 128,
+      "color_b": 41,
+      "color_g": 41,
+      "color_r": 40,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -32500,14 +32564,14 @@
     "aspect2": null,
     "barcode": "3760276362369",
     "brand": "ArianePlast",
-    "color": "#808080",
+    "color": "#282929",
     "color_info": {
       "colors": [
-        "#808080"
+        "#282929"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 7037",
+      "ral": "RAL 9017",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
@@ -32516,7 +32580,7 @@
         "auto"
       ],
       "rals": [
-        "RAL 7037"
+        "RAL 9017"
       ],
       "type": "mono"
     },
@@ -32532,7 +32596,7 @@
     "series": "PLA Recyclé",
     "sku": "3760276362369",
     "title": "PLA Recyclé - Gris",
-    "updated_at": 1796219280182
+    "updated_at": 1796283830648
   },
   {
     "RFID_Data": {
@@ -32580,7 +32644,7 @@
       "type": "mono"
     },
     "id": 4027482812,
-    "img_src": "https://cdn.tigertag.io/img?id=4027482812&v=1796132413",
+    "img_src": "https://cdn.tigertag.io/img?id=4027482812&v=1796226993",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -32591,7 +32655,7 @@
     "series": "PCTG",
     "sku": "D25H1-25M-25B1",
     "title": "PCTG - Vert",
-    "updated_at": 1796132409628
+    "updated_at": 1796226988847
   },
   {
     "RFID_Data": {
@@ -32680,21 +32744,23 @@
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 2002",
-      "ral_delta_e": 2.5,
-      "ral_source": "auto",
-      "ral_source_url": null,
-      "ral_source_urls": [],
+      "ral": "RAL 3020",
+      "ral_delta_e": null,
+      "ral_source": "brand",
+      "ral_source_url": "https://www.arianeplast.com/fr/pla-format-1-kg/219-127-pla-rouge-ral-3020-arianeplast-1kg-fabrique-en-france-.html",
+      "ral_source_urls": [
+        "https://www.arianeplast.com/fr/pla-format-1-kg/219-127-pla-rouge-ral-3020-arianeplast-1kg-fabrique-en-france-.html"
+      ],
       "ral_sources": [
-        "auto"
+        "brand"
       ],
       "rals": [
-        "RAL 2002"
+        "RAL 3020"
       ],
       "type": "mono"
     },
     "id": 4035396174,
-    "img_src": "https://cdn.tigertag.io/img?id=4035396174&v=1796215227",
+    "img_src": "https://cdn.tigertag.io/img?id=4035396174&v=1796226195",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -32705,7 +32771,7 @@
     "series": "INGEO 4043D",
     "sku": "B18H1-18M-18B1",
     "title": "INGEO 4043D - Rouge RAL 3020",
-    "updated_at": 1796215222828
+    "updated_at": 1796284508479
   },
   {
     "RFID_Data": {
@@ -32863,7 +32929,7 @@
       "type": "mono"
     },
     "id": 4050064472,
-    "img_src": "https://cdn.tigertag.io/img?id=4050064472&v=1796142578",
+    "img_src": "https://cdn.tigertag.io/img?id=4050064472&v=1796225005",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -32874,7 +32940,7 @@
     "series": "PA6",
     "sku": "FPA6660noir175",
     "title": "PA6 - Noir",
-    "updated_at": 1796142574245
+    "updated_at": 1796225001308
   },
   {
     "RFID_Data": {
@@ -32922,7 +32988,7 @@
       "type": "mono"
     },
     "id": 4051500159,
-    "img_src": "https://cdn.tigertag.io/img?id=4051500159&v=1796215643",
+    "img_src": "https://cdn.tigertag.io/img?id=4051500159&v=1796226218",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -32933,7 +32999,7 @@
     "series": "INGEO 4043D",
     "sku": "A23H1-23M-23B1",
     "title": "INGEO 4043D - Vert",
-    "updated_at": 1796215638735
+    "updated_at": 1796226214574
   },
   {
     "RFID_Data": {
@@ -33095,7 +33161,7 @@
       "type": "mono"
     },
     "id": 4063725232,
-    "img_src": "https://cdn.tigertag.io/img?id=4063725232&v=1796124771",
+    "img_src": "https://cdn.tigertag.io/img?id=4063725232&v=1796228521",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -33106,7 +33172,7 @@
     "series": "TPU 95A",
     "sku": "G27-TPU95AORG05",
     "title": "TPU 95A - Orange",
-    "updated_at": 1796124768114
+    "updated_at": 1796228517423
   },
   {
     "RFID_Data": {
@@ -33150,7 +33216,7 @@
       "type": "mono"
     },
     "id": 4071869025,
-    "img_src": "https://cdn.tigertag.io/img?id=4071869025&v=1796130046",
+    "img_src": "https://cdn.tigertag.io/img?id=4071869025&v=1796228129",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -33161,7 +33227,7 @@
     "series": "TPU 85A",
     "sku": "3760349160090",
     "title": "TPU 85A - Bleu",
-    "updated_at": 1796130042446
+    "updated_at": 1796228125109
   },
   {
     "RFID_Data": {
@@ -33378,7 +33444,7 @@
       "type": "mono"
     },
     "id": 4099362621,
-    "img_src": "https://cdn.tigertag.io/img?id=4099362621&v=1796124298",
+    "img_src": "https://cdn.tigertag.io/img?id=4099362621&v=1796228547",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -33389,7 +33455,7 @@
     "series": "TPU 95A",
     "sku": "G19-TPU95ABLEU05",
     "title": "TPU 95A - Bleu",
-    "updated_at": 1796124294483
+    "updated_at": 1796228543244
   },
   {
     "RFID_Data": {
@@ -33543,7 +33609,7 @@
       "type": "mono"
     },
     "id": 4134291344,
-    "img_src": "https://cdn.tigertag.io/img?id=4134291344&v=1796124886",
+    "img_src": "https://cdn.tigertag.io/img?id=4134291344&v=1796228573",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -33554,7 +33620,7 @@
     "series": "TPU 95A",
     "sku": "A-TPU95RFUN500",
     "title": "TPU 95A - Rose Funky",
-    "updated_at": 1796124882438
+    "updated_at": 1796228568851
   },
   {
     "RFID_Data": {
@@ -33602,7 +33668,7 @@
       "type": "mono"
     },
     "id": 4140305702,
-    "img_src": "https://cdn.tigertag.io/img?id=4140305702&v=1796130347",
+    "img_src": "https://cdn.tigertag.io/img?id=4140305702&v=1796228152",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -33613,7 +33679,7 @@
     "series": "TPU 85A",
     "sku": "FTPU85ANOIR500175",
     "title": "TPU 85A - Noir",
-    "updated_at": 1796130343618
+    "updated_at": 1796228148364
   },
   {
     "RFID_Data": {
@@ -33661,7 +33727,7 @@
       "type": "mono"
     },
     "id": 4141188291,
-    "img_src": "https://cdn.tigertag.io/img?id=4141188291&v=1796198382",
+    "img_src": "https://cdn.tigertag.io/img?id=4141188291&v=1796225024",
     "info1": true,
     "info2": true,
     "info3": false,
@@ -33672,7 +33738,7 @@
     "series": "PETG Recyclé",
     "sku": "REFPETGRECYGRIS",
     "title": "PETG Recyclé - Gris",
-    "updated_at": 1796198379062
+    "updated_at": 1796225020303
   },
   {
     "RFID_Data": {
@@ -33826,7 +33892,7 @@
       "type": "mono"
     },
     "id": 4190348015,
-    "img_src": "https://cdn.tigertag.io/img?id=4190348015&v=1796199781",
+    "img_src": "https://cdn.tigertag.io/img?id=4190348015&v=1796226263",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -33837,7 +33903,7 @@
     "series": "INGEO 4043D",
     "sku": "A29H1-29M-29B1-23K",
     "title": "INGEO 4043D - Blanc Nacre",
-    "updated_at": 1796199777724
+    "updated_at": 1796226259587
   },
   {
     "RFID_Data": {
@@ -34290,9 +34356,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 163,
-      "color_g": 86,
-      "color_r": 0,
+      "color_b": 174,
+      "color_g": 125,
+      "color_r": 10,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -34312,24 +34378,20 @@
     "aspect2": null,
     "barcode": "3760276363847",
     "brand": "ArianePlast",
-    "color": "#0056A3",
+    "color": "#0A7DAE",
     "color_info": {
       "colors": [
-        "#0056A3"
+        "#0A7DAE"
       ],
       "pantone": null,
       "pantones": [],
-      "ral": "RAL 5017",
-      "ral_delta_e": 2.9,
-      "ral_source": "auto",
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
       "ral_source_url": null,
       "ral_source_urls": [],
-      "ral_sources": [
-        "auto"
-      ],
-      "rals": [
-        "RAL 5017"
-      ],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4239852903,
@@ -34344,7 +34406,7 @@
     "series": "PLA Eco",
     "sku": "F-ECOPLABLEU",
     "title": "PLA Eco - Bleu",
-    "updated_at": 1796132777299
+    "updated_at": 1796284151532
   },
   {
     "RFID_Data": {
@@ -34553,7 +34615,7 @@
       "type": "mono"
     },
     "id": 4259182298,
-    "img_src": "https://cdn.tigertag.io/img?id=4259182298&v=1796124480",
+    "img_src": "https://cdn.tigertag.io/img?id=4259182298&v=1796228600",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -34564,7 +34626,7 @@
     "series": "TPU 95A",
     "sku": "G24-TPU95AGRICL05",
     "title": "TPU 95A - Gris Clair",
-    "updated_at": 1796124476195
+    "updated_at": 1796228596238
   },
   {
     "RFID_Data": {
@@ -34671,7 +34733,7 @@
       "type": "mono"
     },
     "id": 4272901266,
-    "img_src": "https://cdn.tigertag.io/img?id=4272901266&v=1796124712",
+    "img_src": "https://cdn.tigertag.io/img?id=4272901266&v=1796228629",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -34682,7 +34744,7 @@
     "series": "TPU 95A",
     "sku": "G29-TPU95ANOIR05",
     "title": "TPU 95A - Noir",
-    "updated_at": 1796124708689
+    "updated_at": 1796228626038
   },
   {
     "RFID_Data": {
@@ -34730,7 +34792,7 @@
       "type": "mono"
     },
     "id": 4273067436,
-    "img_src": "https://cdn.tigertag.io/img?id=4273067436&v=1796130385",
+    "img_src": "https://cdn.tigertag.io/img?id=4273067436&v=1796228177",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -34741,7 +34803,7 @@
     "series": "TPU 85A",
     "sku": "G14-TPU85AORG05",
     "title": "TPU 85A - Orange",
-    "updated_at": 1796130381431
+    "updated_at": 1796228173437
   },
   {
     "RFID_Data": {
@@ -34988,18 +35050,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "ArianePlast",
-    "color": "#808080FF",
+    "color": "#808080",
     "color_info": {
       "colors": [
-        "#808080FF"
+        "#808080"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7037",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -35009,7 +35071,7 @@
       "type": "mono"
     },
     "id": 4287018438,
-    "img_src": "https://cdn.tigertag.io/img?id=4287018438&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=4287018438&v=1796227716",
     "info1": true,
     "info2": false,
     "info3": false,
@@ -35020,7 +35082,7 @@
     "series": "INGEO 4043D",
     "sku": "PLAchangecolor",
     "title": "INGEO 4043D - Change Color",
-    "updated_at": 1790954110521
+    "updated_at": 1796227711965
   },
   {
     "RFID_Data": {

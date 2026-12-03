@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "8bcd3fbf2a19ba110aebc2c5ddb5ffe634c745ff9775c7c5fd79e8703644f12b",
-  "products": 28064,
+  "sourceSha256": "064b55168e8616c625e63031a8bfc1b1e346ad40e3e1ad67b6e7b777fdb953a0",
+  "products": 28250,
   "unassigned": 3,
   "brands": [
     {
@@ -162,8 +162,8 @@
       "brand": "ArianePlast",
       "file": "id_arianeplast.json",
       "entries": 622,
-      "bytes": 788463,
-      "sha256": "19706e1fd74e5cb0c68e8648cad1ade9c9b2f845b87ae894eddabef5a7c1bab4"
+      "bytes": 793535,
+      "sha256": "7903f85ce2aa2cf829a7f43fe02b77df0987984e1705c6d103657a02d689b790"
     },
     {
       "id_brand": 45678,
@@ -500,6 +500,14 @@
       "entries": 459,
       "bytes": 583587,
       "sha256": "1c4ab30aa27b954c1ac66a2adabb20f5f7e6f4bba94445564c40dc77f286d538"
+    },
+    {
+      "id_brand": 62754,
+      "brand": "Fusion Filament",
+      "file": "id_fusion_filament.json",
+      "entries": 185,
+      "bytes": 234702,
+      "sha256": "5a86041adedff28d4eb6739512cddca688773333794428515574bcae7ae73edf"
     },
     {
       "id_brand": 50311,
@@ -881,9 +889,9 @@
       "id_brand": 19961,
       "brand": "Rosa3D",
       "file": "id_rosa3d.json",
-      "entries": 559,
-      "bytes": 720740,
-      "sha256": "c6f0eaa456b567cecb6af1f9d796dd9f60963043ebe1acd2f86eaffa12cf0846"
+      "entries": 560,
+      "bytes": 722017,
+      "sha256": "51f4c1489179c66bd3a46f5cecbc67e9f4b5c5604e753e8b78846593692b1fa7"
     },
     {
       "id_brand": 1068,
