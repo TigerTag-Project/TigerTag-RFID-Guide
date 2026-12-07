@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "02ee8734e51e25e8287545213d9ec3d1a4bffeb117e8b6bdbf507d06388a22c5",
-  "products": 28253,
+  "sourceSha256": "284058c35bd6b5258b6480238e055793c052b64b9fb712979c368737656041dd",
+  "products": 28463,
   "unassigned": 3,
   "brands": [
     {
@@ -454,6 +454,14 @@
       "sha256": "9a01b606f23a6d462fa2a21af23542f4aa0037d2ac808312c827f53dcb578b5e"
     },
     {
+      "id_brand": 5942,
+      "brand": "Filamix",
+      "file": "id_filamix.json",
+      "entries": 210,
+      "bytes": 262468,
+      "sha256": "7ad3134dbc2f618e66ad2086d598d575697df5dea59cf133b884a0b9dd123c0b"
+    },
+    {
       "id_brand": 4700,
       "brand": "Filforme",
       "file": "id_filforme.json",
@@ -891,7 +899,7 @@
       "file": "id_rosa3d.json",
       "entries": 560,
       "bytes": 722017,
-      "sha256": "51f4c1489179c66bd3a46f5cecbc67e9f4b5c5604e753e8b78846593692b1fa7"
+      "sha256": "b54ceadfbf30148636096331190d2e265e53f8df028f525d45afadf8460569ce"
     },
     {
       "id_brand": 1068,
