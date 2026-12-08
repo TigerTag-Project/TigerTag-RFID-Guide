@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "4373beda276f5d05bd124eef3de9073c3d6d27bc686f347aed327e98cdfe0cdb",
-  "products": 28463,
+  "sourceSha256": "32bd8f4ff17a6f96775817428cfe021d5d8cdd117267fea6361dd5865ee35ba7",
+  "products": 29095,
   "unassigned": 3,
   "brands": [
     {
@@ -20,6 +20,14 @@
       "entries": 162,
       "bytes": 206881,
       "sha256": "02a377d0ae4ddcbb500f8a021812918838493102c9f411ef21fdca853c61a684"
+    },
+    {
+      "id_brand": 11429,
+      "brand": "3D4Makers",
+      "file": "id_3d4makers.json",
+      "entries": 190,
+      "bytes": 238417,
+      "sha256": "54a5b3f598d5851b959d906214e6af0b8d544d1149f0e7bb71791d45ca4fa401"
     },
     {
       "id_brand": 39851,
@@ -458,8 +466,8 @@
       "brand": "Filamix",
       "file": "id_filamix.json",
       "entries": 210,
-      "bytes": 262468,
-      "sha256": "7ad3134dbc2f618e66ad2086d598d575697df5dea59cf133b884a0b9dd123c0b"
+      "bytes": 262627,
+      "sha256": "f9c86567a507311743ec77990067a9aa77e71b94a3470afdaf165bd53c28fe10"
     },
     {
       "id_brand": 4700,
@@ -540,6 +548,14 @@
       "entries": 42,
       "bytes": 54070,
       "sha256": "2692a258def0e75bbc9c76fbd7fdb8766e179e193bd3da9032eead8240ccfbd0"
+    },
+    {
+      "id_brand": 9394,
+      "brand": "Gizmo Dorks",
+      "file": "id_gizmo_dorks.json",
+      "entries": 375,
+      "bytes": 488157,
+      "sha256": "4795210b4870e65ec513eb6a51fce529744c39a4c643fa572d95611604d637e2"
     },
     {
       "id_brand": 13061,
@@ -764,6 +780,14 @@
       "entries": 127,
       "bytes": 159727,
       "sha256": "7e216e31a57d22ffb021e9e12e6c8f6df6b9c0bd09fa4b21c101c4de2ee59151"
+    },
+    {
+      "id_brand": 8586,
+      "brand": "NinjaTek",
+      "file": "id_ninjatek.json",
+      "entries": 67,
+      "bytes": 83680,
+      "sha256": "ac3f30d66f018c0fd666528fc19b0102cf4cd9bbbf55b496b3965e8f8730f9c3"
     },
     {
       "id_brand": 35857,
