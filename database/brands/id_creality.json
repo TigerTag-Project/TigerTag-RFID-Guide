@@ -175,6 +175,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#000000FF",
+    "color_info": {
+      "colors": [
+        "#000000FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 147743662,
+    "img_src": "https://cdn.tigertag.io/img?id=147743662&v=1796831713",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Black Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010739",
+    "title": "Hyper PLA RFID - Black Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 204,
       "color_g": 204,
       "color_r": 204,
@@ -285,6 +340,116 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 3,
+      "color_g": 201,
+      "color_r": 102,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#66C903",
+    "color_info": {
+      "colors": [
+        "#66C903"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 204000706,
+    "img_src": "https://cdn.tigertag.io/img?id=204000706&v=1796832353",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Green Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010727",
+    "title": "Hyper PLA RFID - Green Detachable Spool",
+    "updated_at": 1796832349381
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 179,
+      "color_g": 179,
+      "color_r": 179,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#B3B3B3",
+    "color_info": {
+      "colors": [
+        "#B3B3B3"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 204544934,
+    "img_src": "https://cdn.tigertag.io/img?id=204544934&v=1796832135",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Grey Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010717",
+    "title": "Hyper PLA RFID - Grey Detachable Spool",
+    "updated_at": 1796832131182
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 255,
       "color_g": 71,
       "color_r": 26,
@@ -368,18 +533,18 @@
         "#FFC0CB"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 211507695,
-    "img_src": "https://cdn.tigertag.io/img?id=211507695&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=211507695&v=1796831131",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -390,7 +555,7 @@
     "series": "CR-PETG",
     "sku": "3301030048",
     "title": "CR-PETG - Rose",
-    "updated_at": 1792794997396
+    "updated_at": 1796831127491
   },
   {
     "RFID_Data": {
@@ -615,6 +780,116 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 118,
+      "color_g": 185,
+      "color_r": 244,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#F4B976",
+    "color_info": {
+      "colors": [
+        "#F4B976"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 273957502,
+    "img_src": "https://cdn.tigertag.io/img?id=273957502&v=1796832208",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Peach Fuzz Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010720",
+    "title": "Hyper PLA RFID - Peach Fuzz Detachable Spool",
+    "updated_at": 1796832204086
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 204,
+      "color_g": 216,
+      "color_r": 142,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#8ED8CCFF",
+    "color_info": {
+      "colors": [
+        "#8ED8CCFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 277905000,
+    "img_src": "https://cdn.tigertag.io/img?id=277905000&v=1796831780",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Light Blue Green Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010738",
+    "title": "Hyper PLA RFID - Light Blue Green Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 171,
       "color_g": 163,
       "color_r": 160,
@@ -784,6 +1059,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 181,
+      "color_g": 79,
+      "color_r": 122,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#7A4FB5FF",
+    "color_info": {
+      "colors": [
+        "#7A4FB5FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 311575609,
+    "img_src": "https://cdn.tigertag.io/img?id=311575609&v=1796831784",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Purple Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010749",
+    "title": "Hyper PLA RFID - Purple Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 217,
       "color_g": 217,
       "color_r": 217,
@@ -922,18 +1252,18 @@
         "#8B4513"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 375115093,
-    "img_src": "https://cdn.tigertag.io/img?id=375115093&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=375115093&v=1796830577",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -944,7 +1274,7 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010571",
     "title": "Hyper PLA Starry - Brun stellaire",
-    "updated_at": 1792795079515
+    "updated_at": 1796830572584
   },
   {
     "RFID_Data": {
@@ -1114,6 +1444,179 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 32,
+      "color_g": 177,
+      "color_r": 242,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#F2B120",
+    "color_info": {
+      "colors": [
+        "#F2B120"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": "RAL 1023",
+      "ral_delta_e": 1.8,
+      "ral_source": "auto",
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 1023"
+      ],
+      "type": "mono"
+    },
+    "id": 474140583,
+    "img_src": "https://cdn.tigertag.io/img?id=474140583&v=1796832256",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Goldfish Yellow Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010722",
+    "title": "Hyper PLA RFID - Goldfish Yellow Detachable Spool",
+    "updated_at": 1796832252047
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 79,
+      "color_g": 107,
+      "color_r": 31,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#1F6B4F",
+    "color_info": {
+      "colors": [
+        "#1F6B4F"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": "RAL 6016",
+      "ral_delta_e": 2.3,
+      "ral_source": "auto",
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 6016"
+      ],
+      "type": "mono"
+    },
+    "id": 494295997,
+    "img_src": null,
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Mountain Green Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010723",
+    "title": "Hyper PLA RFID - Mountain Green Detachable Spool",
+    "updated_at": 1796832262430
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 200,
+      "color_g": 181,
+      "color_r": 245,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#F5B5C8FF",
+    "color_info": {
+      "colors": [
+        "#F5B5C8FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 506925604,
+    "img_src": "https://cdn.tigertag.io/img?id=506925604&v=1796831776",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Strawberry Milk Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010736",
+    "title": "Hyper PLA RFID - Strawberry Milk Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 194,
       "color_g": 128,
       "color_r": 135,
@@ -1197,18 +1700,18 @@
         "#FFC0CB"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 549599525,
-    "img_src": "https://cdn.tigertag.io/img?id=549599525&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=549599525&v=1796830627",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1219,7 +1722,7 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010570",
     "title": "Hyper PLA Starry - Rose stellaire",
-    "updated_at": 1792795087404
+    "updated_at": 1796830623123
   },
   {
     "RFID_Data": {
@@ -1267,7 +1770,7 @@
       "type": "mono"
     },
     "id": 569269246,
-    "img_src": "https://cdn.tigertag.io/img?id=569269246&v=1796486950",
+    "img_src": "https://cdn.tigertag.io/img?id=569269246&v=1796831378",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1278,7 +1781,7 @@
     "series": "Ender PLA+",
     "sku": "3301010307",
     "title": "Ender PLA+ - Orange",
-    "updated_at": 1796486946746
+    "updated_at": 1796831374163
   },
   {
     "RFID_Data": {
@@ -1617,6 +2120,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 186,
+      "color_g": 50,
+      "color_r": 236,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#EC32BAFF",
+    "color_info": {
+      "colors": [
+        "#EC32BAFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 685940899,
+    "img_src": "https://cdn.tigertag.io/img?id=685940899&v=1796833443",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Viva Magenta Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010729",
+    "title": "Hyper PLA RFID - Viva Magenta Detachable Spool",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 0,
       "color_g": 247,
       "color_r": 255,
@@ -1727,6 +2285,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 166,
+      "color_g": 143,
+      "color_r": 238,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#EE8FA6",
+    "color_info": {
+      "colors": [
+        "#EE8FA6"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 777340345,
+    "img_src": "https://cdn.tigertag.io/img?id=777340345&v=1796832317",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Orchid Powder Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010725",
+    "title": "Hyper PLA RFID - Orchid Powder Detachable Spool",
+    "updated_at": 1796832312959
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 55,
       "color_g": 78,
       "color_r": 111,
@@ -1755,12 +2368,12 @@
         "#6F4E37"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8007",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1770,7 +2383,7 @@
       "type": "mono"
     },
     "id": 780690848,
-    "img_src": "https://cdn.tigertag.io/img?id=780690848&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=780690848&v=1796830653",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1781,7 +2394,7 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010568",
     "title": "Hyper PLA Starry - Moka stellaire",
-    "updated_at": 1792795085589
+    "updated_at": 1796830649559
   },
   {
     "RFID_Data": {
@@ -2073,6 +2686,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 221,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFDD00FF",
+    "color_info": {
+      "colors": [
+        "#FFDD00FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 848071743,
+    "img_src": "https://cdn.tigertag.io/img?id=848071743&v=1796831767",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Yellow Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010748",
+    "title": "Hyper PLA RFID - Yellow Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 128,
       "color_g": 128,
       "color_r": 128,
@@ -2215,18 +2883,18 @@
         "#8A2BE2"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 944940363,
-    "img_src": "https://cdn.tigertag.io/img?id=944940363&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=944940363&v=1796831156",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2237,7 +2905,7 @@
     "series": "CR-PETG",
     "sku": "3301030045",
     "title": "CR-PETG - Violet",
-    "updated_at": 1792795010502
+    "updated_at": 1796831152683
   },
   {
     "RFID_Data": {
@@ -2348,6 +3016,116 @@
     "sku": "3301010541",
     "title": "Hyper Luminous PLA RFID - Green",
     "updated_at": 1788323059462
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 224,
+      "color_g": 155,
+      "color_r": 169,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#A99BE0FF",
+    "color_info": {
+      "colors": [
+        "#A99BE0FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1025179059,
+    "img_src": "https://cdn.tigertag.io/img?id=1025179059&v=1796831771",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Violet Tulip Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010746",
+    "title": "Hyper PLA RFID - Violet Tulip Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 138,
+      "color_g": 192,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFC08AFF",
+    "color_info": {
+      "colors": [
+        "#FFC08AFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1032291241,
+    "img_src": "https://cdn.tigertag.io/img?id=1032291241&v=1796831738",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Apricot Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010745",
+    "title": "Hyper PLA RFID - Apricot Refill",
+    "updated_at": null
   },
   {
     "RFID_Data": {
@@ -2494,18 +3272,18 @@
         "#FFC0CB"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "multi"
     },
     "id": 1152347897,
-    "img_src": "https://cdn.tigertag.io/img?id=1152347897&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=1152347897&v=1796830945",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2516,7 +3294,117 @@
     "series": "Soleyin PLA Matte",
     "sku": "3301010515",
     "title": "Soleyin PLA Matte - Fluorite (Bleu-Rose Mélangé)",
-    "updated_at": 1792798094805
+    "updated_at": 1796830940971
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FF0000",
+    "color_info": {
+      "colors": [
+        "#FF0000"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 1285705319,
+    "img_src": "https://cdn.tigertag.io/img?id=1285705319&v=1796832035",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Red Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010712",
+    "title": "Hyper PLA RFID - Red Detachable Spool",
+    "updated_at": 1796832030737
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 255,
+      "color_g": 255,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFFFFF",
+    "color_info": {
+      "colors": [
+        "#FFFFFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 1296633125,
+    "img_src": "https://cdn.tigertag.io/img?id=1296633125&v=1796832109",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "White Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010714",
+    "title": "Hyper PLA RFID - White Detachable Spool",
+    "updated_at": 1796832105499
   },
   {
     "RFID_Data": {
@@ -2572,6 +3460,61 @@
     "sku": "3301010570",
     "title": "Hyper PLA RFID Stardust - Pink",
     "updated_at": 1788323059462
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 0,
+      "color_g": 221,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFDD00",
+    "color_info": {
+      "colors": [
+        "#FFDD00"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 1331501315,
+    "img_src": "https://cdn.tigertag.io/img?id=1331501315&v=1796832378",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Yellow Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010728",
+    "title": "Hyper PLA RFID - Yellow Detachable Spool",
+    "updated_at": 1796832373606
   },
   {
     "RFID_Data": {
@@ -2670,7 +3613,7 @@
       "type": "mono"
     },
     "id": 1373071323,
-    "img_src": "https://cdn.tigertag.io/img?id=1373071323&v=1796486971",
+    "img_src": "https://cdn.tigertag.io/img?id=1373071323&v=1796831390",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2681,7 +3624,7 @@
     "series": "Ender PLA+",
     "sku": "3301010310",
     "title": "Ender PLA+ - Bleu",
-    "updated_at": 1796486967957
+    "updated_at": 1796831387352
   },
   {
     "RFID_Data": {
@@ -2714,18 +3657,18 @@
         "#008000"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1387324288,
-    "img_src": "https://cdn.tigertag.io/img?id=1387324288&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=1387324288&v=1796831267",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2736,7 +3679,7 @@
     "series": "CR-PETG",
     "sku": "3301030046",
     "title": "CR-PETG - Vert",
-    "updated_at": 1794490742008
+    "updated_at": 1796831263995
   },
   {
     "RFID_Data": {
@@ -2784,7 +3727,7 @@
       "type": "mono"
     },
     "id": 1402388044,
-    "img_src": "https://cdn.tigertag.io/img?id=1402388044&v=1796486954",
+    "img_src": "https://cdn.tigertag.io/img?id=1402388044&v=1796831348",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2795,7 +3738,7 @@
     "series": "Ender PLA+",
     "sku": "3301010308",
     "title": "Ender PLA+ - Gris",
-    "updated_at": 1796486950549
+    "updated_at": 1796831343700
   },
   {
     "RFID_Data": {
@@ -2828,18 +3771,18 @@
         "#00BFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1412831534,
-    "img_src": "https://cdn.tigertag.io/img?id=1412831534&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=1412831534&v=1796831206",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2850,7 +3793,7 @@
     "series": "CR-PETG",
     "sku": "3301030036",
     "title": "CR-PETG - Bleu digital",
-    "updated_at": 1794490742008
+    "updated_at": 1796831202738
   },
   {
     "RFID_Data": {
@@ -2965,6 +3908,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 239,
+      "color_g": 97,
+      "color_r": 128,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#8061EFFF",
+    "color_info": {
+      "colors": [
+        "#8061EFFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1442080333,
+    "img_src": "https://cdn.tigertag.io/img?id=1442080333&v=1796831725",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Very Peri Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010737",
+    "title": "Hyper PLA RFID - Very Peri Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 0,
       "color_g": 0,
       "color_r": 0,
@@ -3056,18 +4054,18 @@
         "#0000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "multi"
     },
     "id": 1460547004,
-    "img_src": "https://cdn.tigertag.io/img?id=1460547004&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=1460547004&v=1796830965",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3078,7 +4076,7 @@
     "series": "Soleyin PLA Matte",
     "sku": "3301010516",
     "title": "Soleyin PLA Matte - Rhodonite (Violet-Bleu Mélangé)",
-    "updated_at": 1792798241164
+    "updated_at": 1796830961902
   },
   {
     "RFID_Data": {
@@ -3480,6 +4478,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FF0000FF",
+    "color_info": {
+      "colors": [
+        "#FF0000FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1682610317,
+    "img_src": "https://cdn.tigertag.io/img?id=1682610317&v=1796831709",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Red Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010747",
+    "title": "Hyper PLA RFID - Red Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 54,
       "color_g": 125,
       "color_r": 253,
@@ -3567,18 +4620,18 @@
         "#008000"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1714858712,
-    "img_src": "https://cdn.tigertag.io/img?id=1714858712&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=1714858712&v=1796830691",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3589,7 +4642,7 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010567",
     "title": "Hyper PLA Starry - Vert stellaire",
-    "updated_at": 1792795090885
+    "updated_at": 1796830686951
   },
   {
     "RFID_Data": {
@@ -3633,7 +4686,7 @@
       "type": "mono"
     },
     "id": 1747163217,
-    "img_src": "https://cdn.tigertag.io/img?id=1747163217&v=1796486964",
+    "img_src": "https://cdn.tigertag.io/img?id=1747163217&v=1796831361",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3644,7 +4697,7 @@
     "series": "Ender PLA+",
     "sku": "3301010309",
     "title": "Ender PLA+ - Rouge",
-    "updated_at": 1796486960757
+    "updated_at": 1796831358241
   },
   {
     "RFID_Data": {
@@ -3677,18 +4730,18 @@
         "#0000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1751584634,
-    "img_src": "https://cdn.tigertag.io/img?id=1751584634&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=1751584634&v=1796831190",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3699,7 +4752,7 @@
     "series": "CR-PETG",
     "sku": "3301030032",
     "title": "CR-PETG - Bleu",
-    "updated_at": 1792794967817
+    "updated_at": 1796831186807
   },
   {
     "RFID_Data": {
@@ -3869,6 +4922,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 118,
+      "color_g": 185,
+      "color_r": 244,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#F4B976FF",
+    "color_info": {
+      "colors": [
+        "#F4B976FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1829449592,
+    "img_src": "https://cdn.tigertag.io/img?id=1829449592&v=1796831733",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Peach Fuzz Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010735",
+    "title": "Hyper PLA RFID - Peach Fuzz Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 195,
       "color_g": 192,
       "color_r": 198,
@@ -4030,6 +5138,61 @@
     "sku": "3301060043",
     "title": "Hyper PETG-CF - Wood Green",
     "updated_at": 1796486986390
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 0,
+      "color_g": 234,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFEA00FF",
+    "color_info": {
+      "colors": [
+        "#FFEA00FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1942205475,
+    "img_src": "https://cdn.tigertag.io/img?id=1942205475&v=1796831751",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Gold Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010734",
+    "title": "Hyper PLA RFID - Gold Refill",
+    "updated_at": null
   },
   {
     "RFID_Data": {
@@ -4290,18 +5453,18 @@
         "#FF0000"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2049335237,
-    "img_src": "https://cdn.tigertag.io/img?id=2049335237&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=2049335237&v=1796831107",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -4312,7 +5475,7 @@
     "series": "CR-PETG",
     "sku": "3301030038",
     "title": "CR-PETG - Rouge",
-    "updated_at": 1794490742008
+    "updated_at": 1796831102865
   },
   {
     "RFID_Data": {
@@ -4660,6 +5823,61 @@
     "RFID_Data": {
       "color_a": 255,
       "color_b": 0,
+      "color_g": 162,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFA200FF",
+    "color_info": {
+      "colors": [
+        "#FFA200FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2228198102,
+    "img_src": "https://cdn.tigertag.io/img?id=2228198102&v=1796831729",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Orange Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010743",
+    "title": "Hyper PLA RFID - Orange Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 0,
       "color_g": 221,
       "color_r": 255,
       "data1": 56,
@@ -4801,12 +6019,12 @@
         "#000000"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4816,7 +6034,7 @@
       "type": "mono"
     },
     "id": 2266767194,
-    "img_src": "https://cdn.tigertag.io/img?id=2266767194&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=2266767194&v=1796830902",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -4827,7 +6045,7 @@
     "series": "Soleyin PLA Matte",
     "sku": "3301010513",
     "title": "Soleyin PLA Matte - Noir",
-    "updated_at": 1794490742008
+    "updated_at": 1796830898855
   },
   {
     "RFID_Data": {
@@ -4915,12 +6133,12 @@
         "#FFA500"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1003",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4930,7 +6148,7 @@
       "type": "mono"
     },
     "id": 2277816162,
-    "img_src": "https://cdn.tigertag.io/img?id=2277816162&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=2277816162&v=1796830710",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -4941,7 +6159,7 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010572",
     "title": "Hyper PLA Starry - Orange stellaire",
-    "updated_at": 1792795086749
+    "updated_at": 1796830707097
   },
   {
     "RFID_Data": {
@@ -5001,6 +6219,61 @@
     "sku": "3301040040",
     "title": "CR-TPU - Black",
     "updated_at": 1788376742404
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 168,
+      "color_g": 63,
+      "color_r": 91,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#5B3FA8FF",
+    "color_info": {
+      "colors": [
+        "#5B3FA8FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2312226467,
+    "img_src": "https://cdn.tigertag.io/img?id=2312226467&v=1796833448",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Purple Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010732",
+    "title": "Hyper PLA RFID - Purple Detachable Spool",
+    "updated_at": null
   },
   {
     "RFID_Data": {
@@ -5111,6 +6384,124 @@
     "sku": "3301010468",
     "title": "Hyper PLA RFID - Green",
     "updated_at": 1794490742008
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 0,
+      "color_g": 162,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFA200",
+    "color_info": {
+      "colors": [
+        "#FFA200"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": "RAL 1028",
+      "ral_delta_e": 2.5,
+      "ral_source": "auto",
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 1028"
+      ],
+      "type": "mono"
+    },
+    "id": 2378502726,
+    "img_src": "https://cdn.tigertag.io/img?id=2378502726&v=1796832182",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Orange Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010719",
+    "title": "Hyper PLA RFID - Orange Detachable Spool",
+    "updated_at": 1796832178907
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#000000",
+    "color_info": {
+      "colors": [
+        "#000000"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": "RAL 9005",
+      "ral_delta_e": 2.1,
+      "ral_source": "auto",
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 9005"
+      ],
+      "type": "mono"
+    },
+    "id": 2475669122,
+    "img_src": "https://cdn.tigertag.io/img?id=2475669122&v=1796832070",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Black Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010713",
+    "title": "Hyper PLA RFID - Black Detachable Spool",
+    "updated_at": 1796832065778
   },
   {
     "RFID_Data": {
@@ -5386,7 +6777,7 @@
       "type": "mono"
     },
     "id": 2572490821,
-    "img_src": "https://cdn.tigertag.io/img?id=2572490821&v=1796486943",
+    "img_src": "https://cdn.tigertag.io/img?id=2572490821&v=1796831298",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -5397,7 +6788,7 @@
     "series": "Ender PLA+",
     "sku": "3301010306",
     "title": "Ender PLA+ - Noir",
-    "updated_at": 1796486940056
+    "updated_at": 1796831294975
   },
   {
     "RFID_Data": {
@@ -5544,12 +6935,12 @@
         "#808080"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7037",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5559,7 +6950,7 @@
       "type": "mono"
     },
     "id": 2630772938,
-    "img_src": "https://cdn.tigertag.io/img?id=2630772938&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=2630772938&v=1796830732",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -5570,7 +6961,62 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010569",
     "title": "Hyper PLA Starry - Gris stellaire",
-    "updated_at": 1792795080497
+    "updated_at": 1796830727646
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 255,
+      "color_g": 123,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#007BFF",
+    "color_info": {
+      "colors": [
+        "#007BFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2654408873,
+    "img_src": "https://cdn.tigertag.io/img?id=2654408873&v=1796831983",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Blue Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010711",
+    "title": "Hyper PLA RFID - Blue Detachable Spool",
+    "updated_at": 1796831979553
   },
   {
     "RFID_Data": {
@@ -5717,18 +7163,18 @@
         "#FFFFFF33"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2701045620,
-    "img_src": "https://cdn.tigertag.io/img?id=2701045620&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=2701045620&v=1796831282",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -5739,7 +7185,7 @@
     "series": "CR-PETG",
     "sku": "3301030037",
     "title": "CR-PETG - Transparent",
-    "updated_at": 1794490742008
+    "updated_at": 1796831278591
   },
   {
     "RFID_Data": {
@@ -5795,6 +7241,61 @@
     "sku": "3301030072",
     "title": "Hyper PETG - Red",
     "updated_at": 1788323782281
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 239,
+      "color_g": 97,
+      "color_r": 128,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#8061EF",
+    "color_info": {
+      "colors": [
+        "#8061EF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2727677895,
+    "img_src": "https://cdn.tigertag.io/img?id=2727677895&v=1796832159",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Very Peri Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010718",
+    "title": "Hyper PLA RFID - Very Peri Detachable Spool",
+    "updated_at": 1796832155291
   },
   {
     "RFID_Data": {
@@ -5964,6 +7465,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 200,
+      "color_g": 86,
+      "color_r": 30,
+      "data1": 56,
+      "data2": 190,
+      "data3": 230,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": "6977905749317",
+    "brand": "Creality",
+    "color": "#1E56C8FF",
+    "color_info": {
+      "colors": [
+        "#1E56C8FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2800283924,
+    "img_src": null,
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Starlit Indigo",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301011011",
+    "title": "Hyper PLA RFID - Starlit Indigo",
+    "updated_at": 1796829295759
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 245,
       "color_g": 245,
       "color_r": 245,
@@ -6102,12 +7658,12 @@
         "#FFA500"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1003",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6117,7 +7673,7 @@
       "type": "mono"
     },
     "id": 2840661855,
-    "img_src": "https://cdn.tigertag.io/img?id=2840661855&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=2840661855&v=1796831236",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6128,7 +7684,7 @@
     "series": "CR-PETG",
     "sku": "3301030047",
     "title": "CR-PETG - Orange",
-    "updated_at": 1794490742008
+    "updated_at": 1796831232640
   },
   {
     "RFID_Data": {
@@ -6188,6 +7744,61 @@
     "sku": "",
     "title": "CR-PLA - Black",
     "updated_at": 1788323196685
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 79,
+      "color_g": 107,
+      "color_r": 31,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#1F6B4FFF",
+    "color_info": {
+      "colors": [
+        "#1F6B4FFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2894587583,
+    "img_src": "https://cdn.tigertag.io/img?id=2894587583&v=1796831746",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Mountain Green Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010751",
+    "title": "Hyper PLA RFID - Mountain Green Refill",
+    "updated_at": null
   },
   {
     "RFID_Data": {
@@ -6569,7 +8180,7 @@
       "type": "mono"
     },
     "id": 3067073570,
-    "img_src": "https://cdn.tigertag.io/img?id=3067073570&v=1796486947",
+    "img_src": "https://cdn.tigertag.io/img?id=3067073570&v=1796831407",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6580,7 +8191,7 @@
     "series": "Ender PLA+",
     "sku": "3301010311",
     "title": "Ender PLA+ - Vert Jade",
-    "updated_at": 1796486943343
+    "updated_at": 1796831402843
   },
   {
     "RFID_Data": {
@@ -6782,12 +8393,12 @@
         "#808080"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7037",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6797,7 +8408,7 @@
       "type": "mono"
     },
     "id": 3109711349,
-    "img_src": "https://cdn.tigertag.io/img?id=3109711349&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3109711349&v=1796831082",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -6808,7 +8419,7 @@
     "series": "CR-PETG",
     "sku": "3301030039",
     "title": "CR-PETG - Gris",
-    "updated_at": 1794490742008
+    "updated_at": 1796831078868
   },
   {
     "RFID_Data": {
@@ -6872,6 +8483,116 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 255,
+      "color_g": 123,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#007BFFFF",
+    "color_info": {
+      "colors": [
+        "#007BFFFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3122557566,
+    "img_src": "https://cdn.tigertag.io/img?id=3122557566&v=1796831705",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Blue Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010742",
+    "title": "Hyper PLA RFID - Blue Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 179,
+      "color_g": 179,
+      "color_r": 179,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#B3B3B3FF",
+    "color_info": {
+      "colors": [
+        "#B3B3B3FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3127149302,
+    "img_src": "https://cdn.tigertag.io/img?id=3127149302&v=1796831720",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Grey Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010750",
+    "title": "Hyper PLA RFID - Grey Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 122,
       "color_g": 109,
       "color_r": 241,
@@ -6923,6 +8644,61 @@
     "sku": "",
     "title": "Soleyin Ultra PLA - Strawberry Milk",
     "updated_at": 1788323196685
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 27,
+      "color_g": 122,
+      "color_r": 177,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#B17A1B",
+    "color_info": {
+      "colors": [
+        "#B17A1B"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3268705797,
+    "img_src": null,
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Brown Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010726",
+    "title": "Hyper PLA RFID - Brown Detachable Spool",
+    "updated_at": 1796832323730
   },
   {
     "RFID_Data": {
@@ -7132,18 +8908,18 @@
         "#FFC0CB"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "multi"
     },
     "id": 3317013419,
-    "img_src": "https://cdn.tigertag.io/img?id=3317013419&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3317013419&v=1796830923",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7154,7 +8930,7 @@
     "series": "Soleyin PLA Matte",
     "sku": "3301010514",
     "title": "Soleyin PLA Matte - Pierre de Lune (Vert-Rose Mélangé)",
-    "updated_at": 1792799705803
+    "updated_at": 1796830919544
   },
   {
     "RFID_Data": {
@@ -7187,18 +8963,18 @@
         "#FFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3318284425,
-    "img_src": "https://cdn.tigertag.io/img?id=3318284425&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3318284425&v=1796830878",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7209,7 +8985,7 @@
     "series": "Soleyin PLA Matte",
     "sku": "3301010512",
     "title": "Soleyin PLA Matte - Blanc",
-    "updated_at": 1792795093169
+    "updated_at": 1796830875569
   },
   {
     "RFID_Data": {
@@ -7387,6 +9163,116 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 166,
+      "color_g": 143,
+      "color_r": 238,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#EE8FA6FF",
+    "color_info": {
+      "colors": [
+        "#EE8FA6FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3379018795,
+    "img_src": "https://cdn.tigertag.io/img?id=3379018795&v=1796831755",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Orchid Powder Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010744",
+    "title": "Hyper PLA RFID - Orchid Powder Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 255,
+      "color_g": 255,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFFFFFFF",
+    "color_info": {
+      "colors": [
+        "#FFFFFFFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3387413834,
+    "img_src": "https://cdn.tigertag.io/img?id=3387413834&v=1796831717",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "White Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010733",
+    "title": "Hyper PLA RFID - White Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 102,
       "color_g": 108,
       "color_r": 127,
@@ -7438,6 +9324,61 @@
     "sku": "3301060019",
     "title": "Hyper PLA-CF - Ochre",
     "updated_at": 1796487020264
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 32,
+      "color_g": 177,
+      "color_r": 242,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#F2B120FF",
+    "color_info": {
+      "colors": [
+        "#F2B120FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3467946811,
+    "img_src": "https://cdn.tigertag.io/img?id=3467946811&v=1796831742",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Goldfish Yellow Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010740",
+    "title": "Hyper PLA RFID - Goldfish Yellow Refill",
+    "updated_at": null
   },
   {
     "RFID_Data": {
@@ -7552,6 +9493,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 3,
+      "color_g": 201,
+      "color_r": 102,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#66C903FF",
+    "color_info": {
+      "colors": [
+        "#66C903FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3594192327,
+    "img_src": "https://cdn.tigertag.io/img?id=3594192327&v=1796831763",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Green Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010741",
+    "title": "Hyper PLA RFID - Green Refill",
+    "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 226,
       "color_g": 43,
       "color_r": 138,
@@ -7580,18 +9576,18 @@
         "#8A2BE2"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3613073682,
-    "img_src": "https://cdn.tigertag.io/img?id=3613073682&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3613073682&v=1796830793",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7602,7 +9598,7 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010575",
     "title": "Hyper PLA Starry - Violet stellaire",
-    "updated_at": 1792795093107
+    "updated_at": 1796830790327
   },
   {
     "RFID_Data": {
@@ -7749,18 +9745,18 @@
         "#FFFF00"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3655107831,
-    "img_src": "https://cdn.tigertag.io/img?id=3655107831&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3655107831&v=1796831220",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7771,7 +9767,62 @@
     "series": "CR-PETG",
     "sku": "3301030033",
     "title": "CR-PETG - Jaune",
-    "updated_at": 1794490742008
+    "updated_at": 1796831217285
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 224,
+      "color_g": 155,
+      "color_r": 169,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#A99BE0",
+    "color_info": {
+      "colors": [
+        "#A99BE0"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3670851890,
+    "img_src": "https://cdn.tigertag.io/img?id=3670851890&v=1796832405",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Violet Tulip Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010730",
+    "title": "Hyper PLA RFID - Violet Tulip Detachable Spool",
+    "updated_at": 1796832401390
   },
   {
     "RFID_Data": {
@@ -7827,6 +9878,61 @@
     "sku": "6980177085410",
     "title": "Soleyin PLA+ - Yellow",
     "updated_at": null
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 138,
+      "color_g": 192,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFC08A",
+    "color_info": {
+      "colors": [
+        "#FFC08A"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3747181188,
+    "img_src": "https://cdn.tigertag.io/img?id=3747181188&v=1796832231",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Apricot Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010721",
+    "title": "Hyper PLA RFID - Apricot Detachable Spool",
+    "updated_at": 1796832227545
   },
   {
     "RFID_Data": {
@@ -7969,12 +10075,12 @@
         "#000000"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7984,7 +10090,7 @@
       "type": "mono"
     },
     "id": 3829456791,
-    "img_src": "https://cdn.tigertag.io/img?id=3829456791&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3829456791&v=1796831039",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -7995,7 +10101,7 @@
     "series": "CR-PETG",
     "sku": "3301030035",
     "title": "CR-PETG - Noir",
-    "updated_at": 1794490742008
+    "updated_at": 1796831035785
   },
   {
     "RFID_Data": {
@@ -8043,7 +10149,7 @@
       "type": "mono"
     },
     "id": 3832524634,
-    "img_src": "https://cdn.tigertag.io/img?id=3832524634&v=1796486958",
+    "img_src": "https://cdn.tigertag.io/img?id=3832524634&v=1796831446",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8054,7 +10160,7 @@
     "series": "Ender PLA+",
     "sku": "3301010312",
     "title": "Ender PLA+ - Beige",
-    "updated_at": 1796486953970
+    "updated_at": 1796831442078
   },
   {
     "RFID_Data": {
@@ -8087,18 +10193,18 @@
         "#FFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3895091217,
-    "img_src": "https://cdn.tigertag.io/img?id=3895091217&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=3895091217&v=1796831061",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8109,7 +10215,7 @@
     "series": "CR-PETG",
     "sku": "3301030034",
     "title": "CR-PETG - Blanc",
-    "updated_at": 1792794839291
+    "updated_at": 1796831057755
   },
   {
     "RFID_Data": {
@@ -8322,7 +10428,7 @@
       "type": "mono"
     },
     "id": 4012044121,
-    "img_src": "https://cdn.tigertag.io/img?id=4012044121&v=1796486968",
+    "img_src": "https://cdn.tigertag.io/img?id=4012044121&v=1796831312",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8333,7 +10439,7 @@
     "series": "Ender PLA+",
     "sku": "3301010305",
     "title": "Ender PLA+ - Blanc",
-    "updated_at": 1796486964578
+    "updated_at": 1796831308705
   },
   {
     "RFID_Data": {
@@ -8452,6 +10558,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 234,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#FFEA00",
+    "color_info": {
+      "colors": [
+        "#FFEA00"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 4018528732,
+    "img_src": "https://cdn.tigertag.io/img?id=4018528732&v=1796832294",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Gold Detachable Spool",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010724",
+    "title": "Hyper PLA RFID - Gold Detachable Spool",
+    "updated_at": 1796832290007
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 128,
       "color_g": 128,
       "color_r": 128,
@@ -8480,12 +10641,12 @@
         "#808080"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7037",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8495,7 +10656,7 @@
       "type": "mono"
     },
     "id": 4020475358,
-    "img_src": "https://cdn.tigertag.io/img?id=4020475358&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=4020475358&v=1796831018",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8506,7 +10667,7 @@
     "series": "Soleyin PLA Matte",
     "sku": "3301010517",
     "title": "Soleyin PLA Matte - Gris",
-    "updated_at": 1792795098985
+    "updated_at": 1796831014577
   },
   {
     "RFID_Data": {
@@ -8613,7 +10774,7 @@
       "type": "multi"
     },
     "id": 4057203815,
-    "img_src": "https://cdn.tigertag.io/img?id=4057203815&v=1796486976",
+    "img_src": "https://cdn.tigertag.io/img?id=4057203815&v=1796831460",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8624,7 +10785,7 @@
     "series": "Ender PLA+",
     "sku": "3301010314",
     "title": "Ender PLA+ - Multicolore",
-    "updated_at": 1796486971392
+    "updated_at": 1796831456968
   },
   {
     "RFID_Data": {
@@ -8712,18 +10873,18 @@
         "#FFFF00"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4090464451,
-    "img_src": "https://cdn.tigertag.io/img?id=4090464451&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=4090464451&v=1796830814",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8734,7 +10895,7 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010573",
     "title": "Hyper PLA Starry - Jaune stellaire",
-    "updated_at": 1792795082367
+    "updated_at": 1796830810654
   },
   {
     "RFID_Data": {
@@ -8947,7 +11108,7 @@
       "type": "mono"
     },
     "id": 4132374503,
-    "img_src": "https://cdn.tigertag.io/img?id=4132374503&v=1796486960",
+    "img_src": "https://cdn.tigertag.io/img?id=4132374503&v=1796831432",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -8958,7 +11119,7 @@
     "series": "Ender PLA+",
     "sku": "3301010313",
     "title": "Ender PLA+ - Vert Pomme",
-    "updated_at": 1796486957201
+    "updated_at": 1796831428460
   },
   {
     "RFID_Data": {
@@ -9160,18 +11321,18 @@
         "#0000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4193857818,
-    "img_src": "https://cdn.tigertag.io/img?id=4193857818&v=1",
+    "img_src": "https://cdn.tigertag.io/img?id=4193857818&v=1796830838",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -9182,7 +11343,62 @@
     "series": "Hyper PLA Starry",
     "sku": "3301010574",
     "title": "Hyper PLA Starry - Bleu stellaire",
-    "updated_at": 1792795076280
+    "updated_at": 1796830834155
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 27,
+      "color_g": 122,
+      "color_r": 177,
+      "data1": 56,
+      "data2": 190,
+      "data3": 240,
+      "data4": 55,
+      "data5": 6,
+      "data6": 25,
+      "data7": 45,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 26956,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "Creality",
+    "color": "#B17A1BFF",
+    "color_info": {
+      "colors": [
+        "#B17A1BFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 4212191362,
+    "img_src": "https://cdn.tigertag.io/img?id=4212191362&v=1796831759",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Brown Refill",
+    "product_type": "Filament",
+    "series": "Hyper PLA RFID",
+    "sku": "3301010752",
+    "title": "Hyper PLA RFID - Brown Refill",
+    "updated_at": null
   },
   {
     "RFID_Data": {

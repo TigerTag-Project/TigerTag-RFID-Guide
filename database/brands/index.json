@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "fdb17d263b7bb82d2ca2ea804874bbf912c78f06983badeeac0261f23870278d",
-  "products": 29099,
+  "sourceSha256": "2462b47ec9aa8770207615401548b870cb1707242a72607d6836951380f3fab9",
+  "products": 30035,
   "unassigned": 3,
   "brands": [
     {
@@ -26,8 +26,8 @@
       "brand": "3D4Makers",
       "file": "id_3d4makers.json",
       "entries": 194,
-      "bytes": 253720,
-      "sha256": "e5f49172c54e53ef861109da27042a3b1210e744ca4887c33e42bb3369d80073"
+      "bytes": 253840,
+      "sha256": "807ebd0da7d4dfde278e4b3dbd573e138289e4e757f8d032838074eea73aca21"
     },
     {
       "id_brand": 39851,
@@ -238,6 +238,14 @@
       "sha256": "a2ad5fd71117a3867bd9edae887b15f598d3aa53b04da1144d75238c7409e2d7"
     },
     {
+      "id_brand": 58351,
+      "brand": "CCTREE",
+      "file": "id_cctree.json",
+      "entries": 112,
+      "bytes": 137778,
+      "sha256": "a2d86ff8279aa695c44331f43fe06b2244abfc90bba9db10286f57dd2e6ea38e"
+    },
+    {
       "id_brand": 56789,
       "brand": "Coex 3D",
       "file": "id_coex_3d.json",
@@ -289,9 +297,9 @@
       "id_brand": 26956,
       "brand": "Creality",
       "file": "id_creality.json",
-      "entries": 164,
-      "bytes": 207207,
-      "sha256": "2c900817e3d6083e18d2b1b8c9d85527ae3e6ddbf842abc5bee9956a4af23773"
+      "entries": 204,
+      "bytes": 257992,
+      "sha256": "659fc83835b6ea790f6db3a88f07e321c48a2dff835b9041cbd6aa1af37b638c"
     },
     {
       "id_brand": 43431,
@@ -324,6 +332,14 @@
       "entries": 72,
       "bytes": 93092,
       "sha256": "f517a769c2229fd291d7d19838397445406dcd131117f781cde3a50f5b007315"
+    },
+    {
+      "id_brand": 8921,
+      "brand": "Duramic 3D",
+      "file": "id_duramic_3d.json",
+      "entries": 118,
+      "bytes": 146677,
+      "sha256": "86a2614662129e10c3773190208eafe23ff5f8570e13bc8f60dd03e4b0459d0b"
     },
     {
       "id_brand": 34597,
@@ -462,6 +478,14 @@
       "sha256": "9a01b606f23a6d462fa2a21af23542f4aa0037d2ac808312c827f53dcb578b5e"
     },
     {
+      "id_brand": 11379,
+      "brand": "Filaments.ca",
+      "file": "id_filaments_ca.json",
+      "entries": 10,
+      "bytes": 12283,
+      "sha256": "e75b73e87779233c0a62a51b431c59edef604704f91d0a6980948dd083085c29"
+    },
+    {
       "id_brand": 5942,
       "brand": "Filamix",
       "file": "id_filamix.json",
@@ -566,6 +590,14 @@
       "sha256": "4ccef9e4f9ac6c8f347cb76d13444bd620cc463c48ca6efa3fa977f029879a97"
     },
     {
+      "id_brand": 39002,
+      "brand": "GreenGate3D",
+      "file": "id_greengate3d.json",
+      "entries": 60,
+      "bytes": 73070,
+      "sha256": "29aa13232701ac9d86998eff662c431471c748df96d7b81f0b56fa5c2dff426a"
+    },
+    {
       "id_brand": 8303,
       "brand": "GST3D",
       "file": "id_gst3d.json",
@@ -604,6 +636,14 @@
       "entries": 59,
       "bytes": 76427,
       "sha256": "62c3b16055d97d9b6ff962a77a662ca8cef41b69fe37aec76ce9e1c3493886fa"
+    },
+    {
+      "id_brand": 58231,
+      "brand": "IC3D",
+      "file": "id_ic3d.json",
+      "entries": 153,
+      "bytes": 193269,
+      "sha256": "52ad7f7988a19d1b3b2d8469b45f5dc5056126cd6ae1e54224393f080d10cc53"
     },
     {
       "id_brand": 50266,
@@ -876,6 +916,14 @@
       "entries": 128,
       "bytes": 160111,
       "sha256": "d231405514f637b017f8014dc6c5873403d06bfcc3343f888878bd72f43ab3a3"
+    },
+    {
+      "id_brand": 34567,
+      "brand": "Push Plastic",
+      "file": "id_push_plastic.json",
+      "entries": 443,
+      "bytes": 554815,
+      "sha256": "b8664d0b36f99d3dbe8a6db4a9c8d57728ac0f0f09816f656cee703f9423e1f3"
     },
     {
       "id_brand": 4011,
