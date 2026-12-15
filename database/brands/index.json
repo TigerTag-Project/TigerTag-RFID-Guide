@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "199ebe9ab7c68ca5fe91202c7099b4f764f3529a2f24cfa35031c79c858419ad",
-  "products": 30036,
+  "sourceSha256": "08c3c363db20cb748d0c2d0656418df6a16794c559bff07c6e2c097ff9292b78",
+  "products": 30928,
   "unassigned": 3,
   "brands": [
     {
@@ -78,6 +78,14 @@
       "sha256": "53b38e0384e1e7005c7b9dc0ce9ebee8b4ae3416c5b727b37940d5bff0df7aa5"
     },
     {
+      "id_brand": 21569,
+      "brand": "3Dmensionals",
+      "file": "id_3dmensionals.json",
+      "entries": 27,
+      "bytes": 33740,
+      "sha256": "8bd12b83775ae73e47e5c2bacfff2cb825cc2b9093e0797afc2b3219be00f71d"
+    },
+    {
       "id_brand": 19868,
       "brand": "3DPower",
       "file": "id_3dpower.json",
@@ -137,9 +145,9 @@
       "id_brand": 62436,
       "brand": "Ambrosia",
       "file": "id_ambrosia.json",
-      "entries": 176,
-      "bytes": 221300,
-      "sha256": "a7655a1bb7992e9eb433a36283c8c2f9d780fe2fe6311d678ff40e31ddd33c8b"
+      "entries": 184,
+      "bytes": 230716,
+      "sha256": "f63390458c3ee9bb8bfb6bce09183219297761d7186d7f9e03c6217b7c0ce81f"
     },
     {
       "id_brand": 3308,
@@ -726,6 +734,14 @@
       "sha256": "396c658eadafe21b416fd448ec9b36f771d4a7a8b1e2d853f94339a7dde0f26d"
     },
     {
+      "id_brand": 27793,
+      "brand": "Justmaker",
+      "file": "id_justmaker.json",
+      "entries": 17,
+      "bytes": 21514,
+      "sha256": "804a2b868ecce52b6a5e281a010411947f804997ad77b7f29a309e9e97970ccc"
+    },
+    {
       "id_brand": 54112,
       "brand": "Kexcelled",
       "file": "id_kexcelled.json",
@@ -814,12 +830,28 @@
       "sha256": "02c325d2c866d7e5cb5642a9094c2205b2f330a14bd5a20e10f245f6cce08f60"
     },
     {
+      "id_brand": 45233,
+      "brand": "NEXAFORGE",
+      "file": "id_nexaforge.json",
+      "entries": 658,
+      "bytes": 831028,
+      "sha256": "e2052980b84afd1f549005c983286841f4001d12c1f651578537c4eac4a207ab"
+    },
+    {
       "id_brand": 6112,
       "brand": "NextShapes",
       "file": "id_nextshapes.json",
       "entries": 127,
       "bytes": 159727,
       "sha256": "7e216e31a57d22ffb021e9e12e6c8f6df6b9c0bd09fa4b21c101c4de2ee59151"
+    },
+    {
+      "id_brand": 35517,
+      "brand": "NFIL3D",
+      "file": "id_nfil3d.json",
+      "entries": 127,
+      "bytes": 162573,
+      "sha256": "b042bf8bfbafc34fd9d97a21cfea310995714b1465bf337eee600511847c82c5"
     },
     {
       "id_brand": 8586,
@@ -1089,9 +1121,9 @@
       "id_brand": 51857,
       "brand": "Sunlu",
       "file": "id_sunlu.json",
-      "entries": 580,
-      "bytes": 732523,
-      "sha256": "ed824da51e241216d5b2677349ab6d7d705a37afb866f33926a84c536936d145"
+      "entries": 581,
+      "bytes": 733821,
+      "sha256": "e7f26a0af39acf02d54fb60adb1b134acbac4ec7791ff4586f3872488cb56f65"
     },
     {
       "id_brand": 52300,
@@ -1204,6 +1236,14 @@
       "entries": 25,
       "bytes": 31431,
       "sha256": "38319b698c93c55d1bc4962f9edd1e58c32179d3d382638a41952992e497c8ba"
+    },
+    {
+      "id_brand": 59210,
+      "brand": "YourDroid",
+      "file": "id_yourdroid.json",
+      "entries": 54,
+      "bytes": 67388,
+      "sha256": "bdefb13d504c9904a70a592f1933aac5b4759c0f83c3a2599e3249a5b9bc4d9f"
     },
     {
       "id_brand": 52757,
