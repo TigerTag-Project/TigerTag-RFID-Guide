@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "08c3c363db20cb748d0c2d0656418df6a16794c559bff07c6e2c097ff9292b78",
-  "products": 30928,
+  "sourceSha256": "7600ab3f7f11fc91d6acc94309910604b94259c65d647b691c950bc0bdf523f3",
+  "products": 31257,
   "unassigned": 3,
   "brands": [
     {
@@ -244,6 +244,14 @@
       "entries": 187,
       "bytes": 242324,
       "sha256": "a2ad5fd71117a3867bd9edae887b15f598d3aa53b04da1144d75238c7409e2d7"
+    },
+    {
+      "id_brand": 19265,
+      "brand": "CC3D",
+      "file": "id_cc3d.json",
+      "entries": 310,
+      "bytes": 383991,
+      "sha256": "37b8c64973c6e360c14b861f32c37ee3109dd79b2020cc6c6ce36f31a83b9472"
     },
     {
       "id_brand": 58351,
@@ -1041,9 +1049,9 @@
       "id_brand": 65178,
       "brand": "Smart3DPT",
       "file": "id_smart3dpt.json",
-      "entries": 61,
-      "bytes": 76383,
-      "sha256": "56d2c64fb1f1e99019680fc8bf86e8ed1db1672afd958e3f0eede489db4e5d67"
+      "entries": 80,
+      "bytes": 99963,
+      "sha256": "7814dbefce4367c2da511cef543bc57c040c2b47aaaae962ac25545bcb3eb3c4"
     },
     {
       "id_brand": 62276,
