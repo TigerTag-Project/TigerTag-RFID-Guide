@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "3b67ebfc8ef07b9817c9909f7196c752b52f9628f28ca2713111b7db022c283d",
-  "products": 31257,
+  "sourceSha256": "c9a8056ec25944c9382ba9e2b70b42214b84b5c64e39760f5240012d66f724a7",
+  "products": 31286,
   "unassigned": 3,
   "brands": [
     {
@@ -314,8 +314,8 @@
       "brand": "Creality",
       "file": "id_creality.json",
       "entries": 204,
-      "bytes": 257992,
-      "sha256": "659fc83835b6ea790f6db3a88f07e321c48a2dff835b9041cbd6aa1af37b638c"
+      "bytes": 257852,
+      "sha256": "75d3e80cdd225fa3d5caec5e536153dda35e819a1de1edc09b0e3ee9f1d12912"
     },
     {
       "id_brand": 43431,
@@ -828,6 +828,14 @@
       "entries": 491,
       "bytes": 616177,
       "sha256": "3b6a30a56b7aff072af5764673eb8ae06da05bf6574e8b03fd051d2e5c12ecb9"
+    },
+    {
+      "id_brand": 63438,
+      "brand": "MECPOW",
+      "file": "id_mecpow.json",
+      "entries": 29,
+      "bytes": 37940,
+      "sha256": "f5c072fde84721273f7a6897e0914cd7b34eac70c34c69a5d434e3d49acf0bc1"
     },
     {
       "id_brand": 55763,

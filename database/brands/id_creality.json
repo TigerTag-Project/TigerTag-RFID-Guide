@@ -197,35 +197,39 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#000000FF",
+    "color": "#000000",
     "color_info": {
       "colors": [
-        "#000000FF"
+        "#000000"
       ],
       "pantone": null,
-      "pantones": null,
-      "ral": null,
-      "ral_delta_e": null,
-      "ral_source": null,
+      "pantones": [],
+      "ral": "RAL 9005",
+      "ral_delta_e": 2.1,
+      "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 9005"
+      ],
       "type": "mono"
     },
     "id": 147743662,
-    "img_src": "https://cdn.tigertag.io/img?id=147743662&v=1796831713",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=147743662&v=1797509187",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Black Refill",
+    "name": "Black",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010739",
-    "title": "Hyper PLA RFID - Black Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Black",
+    "updated_at": 1797509183571
   },
   {
     "RFID_Data": {
@@ -857,35 +861,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#8ED8CCFF",
+    "color": "#8ED8CC",
     "color_info": {
       "colors": [
-        "#8ED8CCFF"
+        "#8ED8CC"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 277905000,
-    "img_src": "https://cdn.tigertag.io/img?id=277905000&v=1796831780",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=277905000&v=1797509213",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Light Blue Green Refill",
+    "name": "Light Blue Green",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010738",
-    "title": "Hyper PLA RFID - Light Blue Green Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Light Blue Green",
+    "updated_at": 1797509207011
   },
   {
     "RFID_Data": {
@@ -1081,35 +1085,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#7A4FB5FF",
+    "color": "#7A4FB5",
     "color_info": {
       "colors": [
-        "#7A4FB5FF"
+        "#7A4FB5"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 311575609,
-    "img_src": "https://cdn.tigertag.io/img?id=311575609&v=1796831784",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=311575609&v=1797509230",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Purple Refill",
+    "name": "Purple",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010749",
-    "title": "Hyper PLA RFID - Purple Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Purple",
+    "updated_at": 1797509226036
   },
   {
     "RFID_Data": {
@@ -1584,35 +1588,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#F5B5C8FF",
+    "color": "#F5B5C8",
     "color_info": {
       "colors": [
-        "#F5B5C8FF"
+        "#F5B5C8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 506925604,
-    "img_src": "https://cdn.tigertag.io/img?id=506925604&v=1796831776",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=506925604&v=1797509239",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Strawberry Milk Refill",
+    "name": "Strawberry Milk",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010736",
-    "title": "Hyper PLA RFID - Strawberry Milk Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Strawberry Milk",
+    "updated_at": 1797509235280
   },
   {
     "RFID_Data": {
@@ -2708,35 +2712,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#FFDD00FF",
+    "color": "#FFDD00",
     "color_info": {
       "colors": [
-        "#FFDD00FF"
+        "#FFDD00"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 848071743,
-    "img_src": "https://cdn.tigertag.io/img?id=848071743&v=1796831767",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=848071743&v=1797509264",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Yellow Refill",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010748",
-    "title": "Hyper PLA RFID - Yellow Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Yellow",
+    "updated_at": 1797509261563
   },
   {
     "RFID_Data": {
@@ -3042,35 +3046,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#A99BE0FF",
+    "color": "#A99BE0",
     "color_info": {
       "colors": [
-        "#A99BE0FF"
+        "#A99BE0"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1025179059,
-    "img_src": "https://cdn.tigertag.io/img?id=1025179059&v=1796831771",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=1025179059&v=1797509273",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Violet Tulip Refill",
+    "name": "Violet Tulip",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010746",
-    "title": "Hyper PLA RFID - Violet Tulip Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Violet Tulip",
+    "updated_at": 1797509270237
   },
   {
     "RFID_Data": {
@@ -3097,35 +3101,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#FFC08AFF",
+    "color": "#FFC08A",
     "color_info": {
       "colors": [
-        "#FFC08AFF"
+        "#FFC08A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1032291241,
-    "img_src": "https://cdn.tigertag.io/img?id=1032291241&v=1796831738",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=1032291241&v=1797509282",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Apricot Refill",
+    "name": "Apricot",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010745",
-    "title": "Hyper PLA RFID - Apricot Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Apricot",
+    "updated_at": 1797509279318
   },
   {
     "RFID_Data": {
@@ -3930,35 +3934,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#8061EFFF",
+    "color": "#8061EF",
     "color_info": {
       "colors": [
-        "#8061EFFF"
+        "#8061EF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1442080333,
-    "img_src": "https://cdn.tigertag.io/img?id=1442080333&v=1796831725",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=1442080333&v=1797509291",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Very Peri Refill",
+    "name": "Very Peri",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010737",
-    "title": "Hyper PLA RFID - Very Peri Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Very Peri",
+    "updated_at": 1797509288166
   },
   {
     "RFID_Data": {
@@ -4500,35 +4504,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#FF0000FF",
+    "color": "#FF0000",
     "color_info": {
       "colors": [
-        "#FF0000FF"
+        "#FF0000"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1682610317,
-    "img_src": "https://cdn.tigertag.io/img?id=1682610317&v=1796831709",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=1682610317&v=1797509324",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Red Refill",
+    "name": "Red",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010747",
-    "title": "Hyper PLA RFID - Red Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Red",
+    "updated_at": 1797509320692
   },
   {
     "RFID_Data": {
@@ -4944,35 +4948,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#F4B976FF",
+    "color": "#F4B976",
     "color_info": {
       "colors": [
-        "#F4B976FF"
+        "#F4B976"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1829449592,
-    "img_src": "https://cdn.tigertag.io/img?id=1829449592&v=1796831733",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=1829449592&v=1797509470",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Peach Fuzz Refill",
+    "name": "Peach Fuzz",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010735",
-    "title": "Hyper PLA RFID - Peach Fuzz Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Peach Fuzz",
+    "updated_at": 1797509466913
   },
   {
     "RFID_Data": {
@@ -5164,35 +5168,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#FFEA00FF",
+    "color": "#FFEA00",
     "color_info": {
       "colors": [
-        "#FFEA00FF"
+        "#FFEA00"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1942205475,
-    "img_src": "https://cdn.tigertag.io/img?id=1942205475&v=1796831751",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=1942205475&v=1797509485",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Gold Refill",
+    "name": "Gold",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010734",
-    "title": "Hyper PLA RFID - Gold Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Gold",
+    "updated_at": 1797509482305
   },
   {
     "RFID_Data": {
@@ -5844,35 +5848,39 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#FFA200FF",
+    "color": "#FFA200",
     "color_info": {
       "colors": [
-        "#FFA200FF"
+        "#FFA200"
       ],
       "pantone": null,
-      "pantones": null,
-      "ral": null,
-      "ral_delta_e": null,
-      "ral_source": null,
+      "pantones": [],
+      "ral": "RAL 1028",
+      "ral_delta_e": 2.5,
+      "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 1028"
+      ],
       "type": "mono"
     },
     "id": 2228198102,
-    "img_src": "https://cdn.tigertag.io/img?id=2228198102&v=1796831729",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=2228198102&v=1797509491",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Orange Refill",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010743",
-    "title": "Hyper PLA RFID - Orange Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Orange",
+    "updated_at": 1797509488102
   },
   {
     "RFID_Data": {
@@ -7770,35 +7778,39 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#1F6B4FFF",
+    "color": "#1F6B4F",
     "color_info": {
       "colors": [
-        "#1F6B4FFF"
+        "#1F6B4F"
       ],
       "pantone": null,
-      "pantones": null,
-      "ral": null,
-      "ral_delta_e": null,
-      "ral_source": null,
+      "pantones": [],
+      "ral": "RAL 6016",
+      "ral_delta_e": 2.3,
+      "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 6016"
+      ],
       "type": "mono"
     },
     "id": 2894587583,
-    "img_src": "https://cdn.tigertag.io/img?id=2894587583&v=1796831746",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=2894587583&v=1797509417",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Mountain Green Refill",
+    "name": "Mountain Green",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010751",
-    "title": "Hyper PLA RFID - Mountain Green Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Mountain Green",
+    "updated_at": 1797509412012
   },
   {
     "RFID_Data": {
@@ -8505,35 +8517,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#007BFFFF",
+    "color": "#007BFF",
     "color_info": {
       "colors": [
-        "#007BFFFF"
+        "#007BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3122557566,
-    "img_src": "https://cdn.tigertag.io/img?id=3122557566&v=1796831705",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=3122557566&v=1797509513",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Blue Refill",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010742",
-    "title": "Hyper PLA RFID - Blue Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Blue",
+    "updated_at": 1797509509574
   },
   {
     "RFID_Data": {
@@ -8560,35 +8572,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#B3B3B3FF",
+    "color": "#B3B3B3",
     "color_info": {
       "colors": [
-        "#B3B3B3FF"
+        "#B3B3B3"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3127149302,
-    "img_src": "https://cdn.tigertag.io/img?id=3127149302&v=1796831720",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=3127149302&v=1797509522",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Grey Refill",
+    "name": "Grey",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010750",
-    "title": "Hyper PLA RFID - Grey Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Grey",
+    "updated_at": 1797509518789
   },
   {
     "RFID_Data": {
@@ -9185,35 +9197,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#EE8FA6FF",
+    "color": "#EE8FA6",
     "color_info": {
       "colors": [
-        "#EE8FA6FF"
+        "#EE8FA6"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3379018795,
-    "img_src": "https://cdn.tigertag.io/img?id=3379018795&v=1796831755",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=3379018795&v=1797509545",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Orchid Powder Refill",
+    "name": "Orchid Powder",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010744",
-    "title": "Hyper PLA RFID - Orchid Powder Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Orchid Powder",
+    "updated_at": 1797509542200
   },
   {
     "RFID_Data": {
@@ -9240,35 +9252,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#FFFFFFFF",
+    "color": "#FFFFFF",
     "color_info": {
       "colors": [
-        "#FFFFFFFF"
+        "#FFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3387413834,
-    "img_src": "https://cdn.tigertag.io/img?id=3387413834&v=1796831717",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=3387413834&v=1797509555",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "White Refill",
+    "name": "White",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010733",
-    "title": "Hyper PLA RFID - White Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - White",
+    "updated_at": 1797509551919
   },
   {
     "RFID_Data": {
@@ -9350,35 +9362,39 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#F2B120FF",
+    "color": "#F2B120",
     "color_info": {
       "colors": [
-        "#F2B120FF"
+        "#F2B120"
       ],
       "pantone": null,
-      "pantones": null,
-      "ral": null,
-      "ral_delta_e": null,
-      "ral_source": null,
+      "pantones": [],
+      "ral": "RAL 1023",
+      "ral_delta_e": 1.8,
+      "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 1023"
+      ],
       "type": "mono"
     },
     "id": 3467946811,
-    "img_src": "https://cdn.tigertag.io/img?id=3467946811&v=1796831742",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=3467946811&v=1797509568",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Goldfish Yellow Refill",
+    "name": "Goldfish Yellow",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010740",
-    "title": "Hyper PLA RFID - Goldfish Yellow Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Goldfish Yellow",
+    "updated_at": 1797509565344
   },
   {
     "RFID_Data": {
@@ -9515,35 +9531,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#66C903FF",
+    "color": "#66C903",
     "color_info": {
       "colors": [
-        "#66C903FF"
+        "#66C903"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3594192327,
-    "img_src": "https://cdn.tigertag.io/img?id=3594192327&v=1796831763",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=3594192327&v=1797509591",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Green Refill",
+    "name": "Green",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010741",
-    "title": "Hyper PLA RFID - Green Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Green",
+    "updated_at": 1797509587844
   },
   {
     "RFID_Data": {
@@ -11370,35 +11386,35 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Creality",
-    "color": "#B17A1BFF",
+    "color": "#B17A1B",
     "color_info": {
       "colors": [
-        "#B17A1BFF"
+        "#B17A1B"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4212191362,
-    "img_src": "https://cdn.tigertag.io/img?id=4212191362&v=1796831759",
-    "info1": false,
+    "img_src": "https://cdn.tigertag.io/img?id=4212191362&v=1797509604",
+    "info1": true,
     "info2": false,
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Brown Refill",
+    "name": "Brown",
     "product_type": "Filament",
     "series": "Hyper PLA RFID",
     "sku": "3301010752",
-    "title": "Hyper PLA RFID - Brown Refill",
-    "updated_at": null
+    "title": "Hyper PLA RFID - Brown",
+    "updated_at": 1797509601020
   },
   {
     "RFID_Data": {
