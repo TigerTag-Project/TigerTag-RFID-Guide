@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "bdf8d0da9e567d2f8c2d08ee495be912dea65570c7a8c6749ab3cfe3638d3df0",
-  "products": 31294,
+  "sourceSha256": "db00f4a1d98525133ec66d609067c47695b1452835232ad0cf1510076d87b784",
+  "products": 31303,
   "unassigned": 3,
   "brands": [
     {
@@ -354,8 +354,8 @@
       "brand": "Duramic 3D",
       "file": "id_duramic_3d.json",
       "entries": 118,
-      "bytes": 146677,
-      "sha256": "86a2614662129e10c3773190208eafe23ff5f8570e13bc8f60dd03e4b0459d0b"
+      "bytes": 146441,
+      "sha256": "623c96e7d278f781cc41089e50fb2986c6e2a17ce0db83b7218c0960fc936743"
     },
     {
       "id_brand": 34597,
@@ -610,8 +610,8 @@
       "brand": "GreenGate3D",
       "file": "id_greengate3d.json",
       "entries": 60,
-      "bytes": 73070,
-      "sha256": "29aa13232701ac9d86998eff662c431471c748df96d7b81f0b56fa5c2dff426a"
+      "bytes": 72952,
+      "sha256": "176f0c02f612865c4ea2510decc4fb48462ba1eb9642ccb8355536b762206d0c"
     },
     {
       "id_brand": 8303,
@@ -1057,9 +1057,9 @@
       "id_brand": 65178,
       "brand": "Smart3DPT",
       "file": "id_smart3dpt.json",
-      "entries": 80,
-      "bytes": 99682,
-      "sha256": "1675d15418a045f9ad5dd9eb7675ab7e8c7a7fd7a7c55eb864ad8c8ea59f9c31"
+      "entries": 89,
+      "bytes": 110812,
+      "sha256": "df3a70c94eb803b818c6220c6593f7a097b4fd7b3c0c7a559fb0a3a1746aff24"
     },
     {
       "id_brand": 62276,
