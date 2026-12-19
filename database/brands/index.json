@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "db00f4a1d98525133ec66d609067c47695b1452835232ad0cf1510076d87b784",
-  "products": 31303,
+  "sourceSha256": "91ee61d8fea84ae9320300ec4566cd51f32e5762f6365bc847e73653628eb173",
+  "products": 31470,
   "unassigned": 3,
   "brands": [
     {
@@ -806,6 +806,14 @@
       "sha256": "72d05741dfac34b2dfe05affd72495a11f6244702af485c8291a0e722d1cc981"
     },
     {
+      "id_brand": 22997,
+      "brand": "Majkl3D",
+      "file": "id_majkl3d.json",
+      "entries": 30,
+      "bytes": 36130,
+      "sha256": "6f789900dc6b2ca2884d301aab9ebe7e231d45d1f1b80b2aafb69fb91a40434c"
+    },
+    {
       "id_brand": 41444,
       "brand": "Make Market",
       "file": "id_make_market.json",
@@ -1014,6 +1022,14 @@
       "sha256": "7ffebc78f0fbeadaf5d5eb87a86ba3d1d05c08ff0cfd5c3a50acff41d1124afd"
     },
     {
+      "id_brand": 1636,
+      "brand": "Reprapper",
+      "file": "id_reprapper.json",
+      "entries": 107,
+      "bytes": 138811,
+      "sha256": "e47d0f7ee2a37434aab4808698cee5e5a09097c9dc77aabee77a88ac22bb41aa"
+    },
+    {
       "id_brand": 19961,
       "brand": "Rosa3D",
       "file": "id_rosa3d.json",
@@ -1148,6 +1164,14 @@
       "entries": 64,
       "bytes": 79596,
       "sha256": "645d0b829ab7b419edaaca3f3ca390541d2372d45a8fd50834c2edaabbb27b45"
+    },
+    {
+      "id_brand": 64036,
+      "brand": "Synbotron",
+      "file": "id_synbotron.json",
+      "entries": 30,
+      "bytes": 37638,
+      "sha256": "7404efc62c2625f5807a8261630ac79a4cf72e52c05d3411998a1ee6b2de64c7"
     },
     {
       "id_brand": 28055,

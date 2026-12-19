@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-18T21:32:17Z",
+  "generatedAt": "2026-12-19T20:51:04Z",
   "files": {
     "id_aspect.json": {
       "sha256": "78fc872b93c105fa18aeecc0a94ab0790792ad1677f6ec6e59d786490fd518c0",
@@ -9,16 +9,16 @@
       "updatedAt": "2026-10-31T19:32:49Z"
     },
     "id_brand.json": {
-      "sha256": "629c3414a305e1b4b24aacdba4e38d83351f05191d319ff7847700faf79bb43c",
-      "bytes": 30438,
-      "entries": 195,
-      "updatedAt": "2026-12-15T13:40:29Z"
+      "sha256": "c08bf9ea7b16b1715cf313c91e24ffc8e65e1a229d9ec612a17840494382f7fe",
+      "bytes": 30973,
+      "entries": 200,
+      "updatedAt": "2026-12-19T20:51:04Z"
     },
     "id_catalog.json": {
-      "sha256": "db00f4a1d98525133ec66d609067c47695b1452835232ad0cf1510076d87b784",
-      "bytes": 39665987,
-      "entries": 31303,
-      "updatedAt": "2026-12-18T21:32:17Z"
+      "sha256": "91ee61d8fea84ae9320300ec4566cd51f32e5762f6365bc847e73653628eb173",
+      "bytes": 39878557,
+      "entries": 31470,
+      "updatedAt": "2026-12-19T20:51:04Z"
     },
     "id_container.json": {
       "sha256": "8105b06c655e3e9fe3e89398d1987269b0264c62793a3f948f14a09582c47517",
@@ -33,10 +33,10 @@
       "updatedAt": "2026-10-31T19:32:49Z"
     },
     "id_material.json": {
-      "sha256": "88ac6080e40d19d5ac08c6c1652d84133d9a2b8913ee38f9155afb1b263b51a3",
-      "bytes": 52888,
-      "entries": 113,
-      "updatedAt": "2026-12-05T14:01:52Z"
+      "sha256": "6982118bbc3c7c3162040c0e8d925822e6c725822ee846d4cd7aae167cb24a62",
+      "bytes": 54417,
+      "entries": 117,
+      "updatedAt": "2026-12-19T20:51:04Z"
     },
     "id_measure_unit.json": {
       "sha256": "e73a2832183e021406036db7aa3d119f9e379aabba83bd70b92903d41e3bb031",
@@ -57,10 +57,10 @@
       "updatedAt": "2026-10-31T19:32:49Z"
     },
     "last_update.json": {
-      "sha256": "27cca6b90a1dab6ff2d3570d3118cd7d839f69ad4dbb3b1691845a67d6a1ff05",
+      "sha256": "4e418be076fc10e6e4d89ab06930e9e8e9c26fe088fae018c93b6219baf97401",
       "bytes": 264,
       "entries": null,
-      "updatedAt": "2026-12-18T21:32:17Z"
+      "updatedAt": "2026-12-19T20:51:04Z"
     }
   }
 }
