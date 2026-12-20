@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "91ee61d8fea84ae9320300ec4566cd51f32e5762f6365bc847e73653628eb173",
-  "products": 31470,
+  "sourceSha256": "c98e3d12a6dcec161daf66d1a283256703ced24d21af4cb45eda0f0a6649c6ab",
+  "products": 31810,
   "unassigned": 3,
   "brands": [
     {
@@ -810,8 +810,8 @@
       "brand": "Majkl3D",
       "file": "id_majkl3d.json",
       "entries": 30,
-      "bytes": 36130,
-      "sha256": "6f789900dc6b2ca2884d301aab9ebe7e231d45d1f1b80b2aafb69fb91a40434c"
+      "bytes": 37297,
+      "sha256": "fa545dfe4f901d19cc63daadeff087723425c9e546c2d0464bb6f6b5c54b6f90"
     },
     {
       "id_brand": 41444,
@@ -828,6 +828,14 @@
       "entries": 98,
       "bytes": 124259,
       "sha256": "369d61477a9223a085eff05181c5f12cbeacfc9da9cc88c3043a41f48c64b090"
+    },
+    {
+      "id_brand": 16162,
+      "brand": "Material4Print",
+      "file": "id_material4print.json",
+      "entries": 340,
+      "bytes": 421201,
+      "sha256": "03b482cb9208780584ecfc8a31cf408a801206661b8b1b4538736b11feec0ee7"
     },
     {
       "id_brand": 4344,
