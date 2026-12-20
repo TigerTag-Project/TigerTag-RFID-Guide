@@ -24,24 +24,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#E8E8E8FF",
+    "color": "#E8E8E8",
     "color_info": {
       "colors": [
-        "#E8E8E8FF"
+        "#E8E8E8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 63038331,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=63038331&v=1797781374",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -52,7 +52,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-AMWHT-1-2KG",
     "title": "Recycled PETG - American White",
-    "updated_at": 1797622999714
+    "updated_at": 1797781375016
   },
   {
     "RFID_Data": {
@@ -79,24 +79,28 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1C1C1CFF",
+    "color": "#1C1C1C",
     "color_info": {
       "colors": [
-        "#1C1C1CFF"
+        "#1C1C1C"
       ],
       "pantone": null,
-      "pantones": null,
-      "ral": null,
-      "ral_delta_e": null,
-      "ral_source": null,
+      "pantones": [],
+      "ral": "RAL 8022",
+      "ral_delta_e": 2.1,
+      "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 8022"
+      ],
       "type": "mono"
     },
     "id": 107307290,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=107307290&v=1797781568",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -107,7 +111,7 @@
     "series": "Recycled PETG Composites",
     "sku": "PETG-CF10-1KG",
     "title": "Recycled PETG Composites - Black CF10",
-    "updated_at": 1797622999714
+    "updated_at": 1797781568516
   },
   {
     "RFID_Data": {
@@ -134,24 +138,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#8D9096FF",
+    "color": "#8D9096",
     "color_info": {
       "colors": [
-        "#8D9096FF"
+        "#8D9096"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 125112497,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=125112497&v=1797781401",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -162,7 +166,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PEWT-1KG",
     "title": "Recycled PETG - Pewter",
-    "updated_at": 1797622999714
+    "updated_at": 1797781401301
   },
   {
     "RFID_Data": {
@@ -189,24 +193,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#9A9A9CFF",
+    "color": "#9A9A9C",
     "color_info": {
       "colors": [
-        "#9A9A9CFF"
+        "#9A9A9C"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 133817087,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=133817087&v=1797781319",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -217,7 +221,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-LFOG-1KG",
     "title": "Recycled PETG - London Fog",
-    "updated_at": 1797622999714
+    "updated_at": 1797781319394
   },
   {
     "RFID_Data": {
@@ -244,24 +248,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#F26A1BFF",
+    "color": "#F26A1B",
     "color_info": {
       "colors": [
-        "#F26A1BFF"
+        "#F26A1B"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 141253667,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=141253667&v=1797781407",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -272,7 +276,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-SORG",
     "title": "Recycled PETG - Safety Orange",
-    "updated_at": 1797622999714
+    "updated_at": 1797781407350
   },
   {
     "RFID_Data": {
@@ -299,24 +303,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1C1C1CFF",
+    "color": "#1C1C1C",
     "color_info": {
       "colors": [
-        "#1C1C1CFF"
+        "#1C1C1C"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 154204236,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=154204236&v=1797781386",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -327,7 +331,7 @@
     "series": "Recycled PA12",
     "sku": "PA12-R-BLK-1KG",
     "title": "Recycled PA12 - Black",
-    "updated_at": 1797622999714
+    "updated_at": 1797781386862
   },
   {
     "RFID_Data": {
@@ -354,24 +358,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#F2B79AFF",
+    "color": "#F2B79A",
     "color_info": {
       "colors": [
-        "#F2B79AFF"
+        "#F2B79A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 196774626,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=196774626&v=1797781552",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -382,7 +386,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PEACH-1KG",
     "title": "Recycled PETG - Peach",
-    "updated_at": 1797622999714
+    "updated_at": 1797781552922
   },
   {
     "RFID_Data": {
@@ -409,24 +413,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D4D7D8FF",
+    "color": "#D4D7D8",
     "color_info": {
       "colors": [
-        "#D4D7D8FF"
+        "#D4D7D8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 211484563,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=211484563&v=1797781435",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -437,7 +441,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-UV-CLEAR-1KG",
     "title": "Recycled PETG - Clear UV",
-    "updated_at": 1797622999714
+    "updated_at": 1797781435447
   },
   {
     "RFID_Data": {
@@ -464,24 +468,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#E6EBD8FF",
+    "color": "#E6EBD8",
     "color_info": {
       "colors": [
-        "#E6EBD8FF"
+        "#E6EBD8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 216710381,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=216710381&v=1797781530",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -492,7 +496,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-GLOW-1KG",
     "title": "Recycled PETG - Glow In The Dark",
-    "updated_at": 1797622999714
+    "updated_at": 1797781530926
   },
   {
     "RFID_Data": {
@@ -519,24 +523,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1F3F9AFF",
+    "color": "#1F3F9A",
     "color_info": {
       "colors": [
-        "#1F3F9AFF"
+        "#1F3F9A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 443341227,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=443341227&v=1797781448",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -547,7 +551,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-AMBLUE-1KG",
     "title": "Recycled PETG - American Blue",
-    "updated_at": 1797622999714
+    "updated_at": 1797781448854
   },
   {
     "RFID_Data": {
@@ -574,24 +578,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#7A4FA0FF",
+    "color": "#7A4FA0",
     "color_info": {
       "colors": [
-        "#7A4FA0FF"
+        "#7A4FA0"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 474289669,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=474289669&v=1797781460",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -602,7 +606,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PHAZ-1KG",
     "title": "Recycled PETG - Purple Haze",
-    "updated_at": 1797622999714
+    "updated_at": 1797781460124
   },
   {
     "RFID_Data": {
@@ -629,24 +633,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#6B3FA0FF",
+    "color": "#6B3FA0",
     "color_info": {
       "colors": [
-        "#6B3FA0FF"
+        "#6B3FA0"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 524734765,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=524734765&v=1797781354",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -657,7 +661,7 @@
     "series": "High Temperature PETG",
     "sku": "PETG-V-HT-PURREIGN-1KG",
     "title": "High Temperature PETG - Purple Reign",
-    "updated_at": 1797622999714
+    "updated_at": 1797781354123
   },
   {
     "RFID_Data": {
@@ -684,24 +688,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D8208AFF",
+    "color": "#D8208A",
     "color_info": {
       "colors": [
-        "#D8208AFF"
+        "#D8208A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 613963457,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=613963457&v=1797781402",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -712,7 +716,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-MAGMAG-1KG",
     "title": "Recycled PETG - Magic Magenta",
-    "updated_at": 1797622999714
+    "updated_at": 1797781402754
   },
   {
     "RFID_Data": {
@@ -739,24 +743,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#2F6B57FF",
+    "color": "#2F6B57",
     "color_info": {
       "colors": [
-        "#2F6B57FF"
+        "#2F6B57"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 694008412,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=694008412&v=1797781577",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -767,7 +771,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-SPARTG-1KG",
     "title": "Recycled PETG - Spartan Armor Green",
-    "updated_at": 1797622999714
+    "updated_at": 1797781577376
   },
   {
     "RFID_Data": {
@@ -794,24 +798,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#6E7076FF",
+    "color": "#6E7076",
     "color_info": {
       "colors": [
-        "#6E7076FF"
+        "#6E7076"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 745527614,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=745527614&v=1797781594",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -822,7 +826,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PRGREY-1KG",
     "title": "Recycled PETG - Primer Grey 2.0",
-    "updated_at": 1797622999714
+    "updated_at": 1797781594429
   },
   {
     "RFID_Data": {
@@ -849,24 +853,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1D8FB5FF",
+    "color": "#1D8FB5",
     "color_info": {
       "colors": [
-        "#1D8FB5FF"
+        "#1D8FB5"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 758620689,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=758620689&v=1797781477",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -877,7 +881,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-OCEAN-1KG",
     "title": "Recycled PETG - Ocean",
-    "updated_at": 1797622999714
+    "updated_at": 1797781477478
   },
   {
     "RFID_Data": {
@@ -904,24 +908,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1C1C1CFF",
+    "color": "#1C1C1C",
     "color_info": {
       "colors": [
-        "#1C1C1CFF"
+        "#1C1C1C"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 815613593,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=815613593&v=1797781525",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -932,7 +936,7 @@
     "series": "ABS",
     "sku": "ABS-V-BLK-1KG",
     "title": "ABS - Black",
-    "updated_at": 1797622999714
+    "updated_at": 1797781525121
   },
   {
     "RFID_Data": {
@@ -959,24 +963,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D8C9A8FF",
+    "color": "#D8C9A8",
     "color_info": {
       "colors": [
-        "#D8C9A8FF"
+        "#D8C9A8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 941650807,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=941650807&v=1797781421",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -987,7 +991,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-NAT-1KG",
     "title": "Recycled PLA - Natural",
-    "updated_at": 1797622999714
+    "updated_at": 1797781421432
   },
   {
     "RFID_Data": {
@@ -1014,24 +1018,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#7C8088FF",
+    "color": "#7C8088",
     "color_info": {
       "colors": [
-        "#7C8088FF"
+        "#7C8088"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 964537427,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=964537427&v=1797781346",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1042,7 +1046,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-GRY-1KG",
     "title": "Recycled PLA - Gray",
-    "updated_at": 1797622999714
+    "updated_at": 1797781346438
   },
   {
     "RFID_Data": {
@@ -1069,24 +1073,28 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#C8CCD0FF",
+    "color": "#C8CCD0",
     "color_info": {
       "colors": [
-        "#C8CCD0FF"
+        "#C8CCD0"
       ],
       "pantone": null,
-      "pantones": null,
-      "ral": null,
-      "ral_delta_e": null,
-      "ral_source": null,
+      "pantones": [],
+      "ral": "RAL 7047",
+      "ral_delta_e": 2.9,
+      "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 7047"
+      ],
       "type": "mono"
     },
     "id": 1075398652,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1075398652&v=1797781500",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1097,7 +1105,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-STARB-1KG",
     "title": "Recycled PETG - Starburst",
-    "updated_at": 1797622999714
+    "updated_at": 1797781500959
   },
   {
     "RFID_Data": {
@@ -1124,24 +1132,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#C8283AFF",
+    "color": "#C8283A",
     "color_info": {
       "colors": [
-        "#C8283AFF"
+        "#C8283A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1156735633,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1156735633&v=1797781317",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1152,7 +1160,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-CPIE-1KG",
     "title": "Recycled PETG - Cherry Pie",
-    "updated_at": 1797622999714
+    "updated_at": 1797781317959
   },
   {
     "RFID_Data": {
@@ -1179,24 +1187,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#5B3C8AFF",
+    "color": "#5B3C8A",
     "color_info": {
       "colors": [
-        "#5B3C8AFF"
+        "#5B3C8A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1211247825,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1211247825&v=1797781283",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1207,7 +1215,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-SUNPUR-1KG",
     "title": "Recycled PETG - Sunset Purple",
-    "updated_at": 1797622999714
+    "updated_at": 1797781283261
   },
   {
     "RFID_Data": {
@@ -1234,24 +1242,28 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#B5362AFF",
+    "color": "#B5362A",
     "color_info": {
       "colors": [
-        "#B5362AFF"
+        "#B5362A"
       ],
       "pantone": null,
-      "pantones": null,
-      "ral": null,
-      "ral_delta_e": null,
-      "ral_source": null,
+      "pantones": [],
+      "ral": "RAL 3016",
+      "ral_delta_e": 2.6,
+      "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [
+        "auto"
+      ],
+      "rals": [
+        "RAL 3016"
+      ],
       "type": "mono"
     },
     "id": 1263143754,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1263143754&v=1797781612",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1262,7 +1274,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-MARSRED-1KG",
     "title": "Recycled PETG - Mars Red",
-    "updated_at": 1797622999714
+    "updated_at": 1797781612792
   },
   {
     "RFID_Data": {
@@ -1289,24 +1301,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#E6E2D6FF",
+    "color": "#E6E2D6",
     "color_info": {
       "colors": [
-        "#E6E2D6FF"
+        "#E6E2D6"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1324636184,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1324636184&v=1797781456",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1317,7 +1329,7 @@
     "series": "ABS",
     "sku": "ABS-V-NAT-1KG",
     "title": "ABS - Natural",
-    "updated_at": 1797622999714
+    "updated_at": 1797781456302
   },
   {
     "RFID_Data": {
@@ -1344,24 +1356,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#6B7440FF",
+    "color": "#6B7440",
     "color_info": {
       "colors": [
-        "#6B7440FF"
+        "#6B7440"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1342490580,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1342490580&v=1797781304",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1372,7 +1384,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-OLIVE-1KG",
     "title": "Recycled PLA - Olive",
-    "updated_at": 1797622999714
+    "updated_at": 1797781304616
   },
   {
     "RFID_Data": {
@@ -1399,24 +1411,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#4CD04AFF",
+    "color": "#4CD04A",
     "color_info": {
       "colors": [
-        "#4CD04AFF"
+        "#4CD04A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1360941853,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1360941853&v=1797781630",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1427,7 +1439,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PTLIME-1KG",
     "title": "Recycled PETG - Prime Time Lime",
-    "updated_at": 1797622999714
+    "updated_at": 1797781630227
   },
   {
     "RFID_Data": {
@@ -1454,24 +1466,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1E4FB5FF",
+    "color": "#1E4FB5",
     "color_info": {
       "colors": [
-        "#1E4FB5FF"
+        "#1E4FB5"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1395663736,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1395663736&v=1797781416",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1482,7 +1494,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-DEEPWB-1KG",
     "title": "Recycled PETG - Deepwater Blue",
-    "updated_at": 1797622999714
+    "updated_at": 1797781416464
   },
   {
     "RFID_Data": {
@@ -1509,24 +1521,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1C1C1CFF",
+    "color": "#1C1C1C",
     "color_info": {
       "colors": [
-        "#1C1C1CFF"
+        "#1C1C1C"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1434398768,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1434398768&v=1797781405",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1537,7 +1549,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-BLACK-1-2KG",
     "title": "Recycled PETG - Black",
-    "updated_at": 1797622999714
+    "updated_at": 1797781405915
   },
   {
     "RFID_Data": {
@@ -1564,24 +1576,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#E08A1AFF",
+    "color": "#E08A1A",
     "color_info": {
       "colors": [
-        "#E08A1AFF"
+        "#E08A1A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1469479399,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1469479399&v=1797781372",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1592,7 +1604,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-JAMBER-1KG",
     "title": "Recycled PETG - Jurassic Amber",
-    "updated_at": 1797622999714
+    "updated_at": 1797781372872
   },
   {
     "RFID_Data": {
@@ -1619,24 +1631,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D977B8FF",
+    "color": "#D977B8",
     "color_info": {
       "colors": [
-        "#D977B8FF"
+        "#D977B8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1533555779,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1533555779&v=1797781531",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1647,7 +1659,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PFLA-1KG",
     "title": "Recycled PETG - Pink Flamingo",
-    "updated_at": 1797622999714
+    "updated_at": 1797781531416
   },
   {
     "RFID_Data": {
@@ -1674,24 +1686,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#3A3A3EFF",
+    "color": "#3A3A3E",
     "color_info": {
       "colors": [
-        "#3A3A3EFF"
+        "#3A3A3E"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1590127560,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1590127560&v=1797781273",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1702,7 +1714,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-TWINK-1KG",
     "title": "Recycled PETG - Twinkle-Twinkle",
-    "updated_at": 1797622999714
+    "updated_at": 1797781273800
   },
   {
     "RFID_Data": {
@@ -1729,24 +1741,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#5A5C60FF",
+    "color": "#5A5C60",
     "color_info": {
       "colors": [
-        "#5A5C60FF"
+        "#5A5C60"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1648009798,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1648009798&v=1797781415",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1757,7 +1769,7 @@
     "series": "Recycled PETG Composites",
     "sku": "PETG-SS-1KG",
     "title": "Recycled PETG Composites - Dark Gray SS25",
-    "updated_at": 1797622999714
+    "updated_at": 1797781415500
   },
   {
     "RFID_Data": {
@@ -1784,24 +1796,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#F27A10FF",
+    "color": "#F27A10",
     "color_info": {
       "colors": [
-        "#F27A10FF"
+        "#F27A10"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1684967584,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1684967584&v=1797781544",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1812,7 +1824,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-SEORG-1KG",
     "title": "Recycled PETG - Slice Engineering Orange",
-    "updated_at": 1797622999714
+    "updated_at": 1797781544631
   },
   {
     "RFID_Data": {
@@ -1839,24 +1851,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#E8707AFF",
+    "color": "#E8707A",
     "color_info": {
       "colors": [
-        "#E8707AFF"
+        "#E8707A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1805663228,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1805663228&v=1797781391",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1867,7 +1879,7 @@
     "series": "High Temperature PETG",
     "sku": "PETG-V-HT-PKGRAPE-1KG",
     "title": "High Temperature PETG - Pink Grapefruit",
-    "updated_at": 1797622999714
+    "updated_at": 1797781391981
   },
   {
     "RFID_Data": {
@@ -1894,24 +1906,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#2740B0FF",
+    "color": "#2740B0",
     "color_info": {
       "colors": [
-        "#2740B0FF"
+        "#2740B0"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1914393255,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1914393255&v=1797781293",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1922,7 +1934,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-SAPH-1KG",
     "title": "Recycled PETG - Sapphire",
-    "updated_at": 1797622999714
+    "updated_at": 1797781293771
   },
   {
     "RFID_Data": {
@@ -1949,24 +1961,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#9CCB9AFF",
+    "color": "#9CCB9A",
     "color_info": {
       "colors": [
-        "#9CCB9AFF"
+        "#9CCB9A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1930736886,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=1930736886&v=1797781435",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -1977,7 +1989,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PIST-1KG",
     "title": "Recycled PETG - Pistachio",
-    "updated_at": 1797622999714
+    "updated_at": 1797781435672
   },
   {
     "RFID_Data": {
@@ -2004,24 +2016,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#2B4FC0FF",
+    "color": "#2B4FC0",
     "color_info": {
       "colors": [
-        "#2B4FC0FF"
+        "#2B4FC0"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2055923756,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2055923756&v=1797781431",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2032,7 +2044,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-ROYH-1KG",
     "title": "Recycled PETG - Your Royal Highness",
-    "updated_at": 1797622999714
+    "updated_at": 1797781431623
   },
   {
     "RFID_Data": {
@@ -2059,24 +2071,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#3B4F6EFF",
+    "color": "#3B4F6E",
     "color_info": {
       "colors": [
-        "#3B4F6EFF"
+        "#3B4F6E"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2203859793,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2203859793&v=1797781292",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2087,7 +2099,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-DENIM-1KG",
     "title": "Recycled PLA - Denim",
-    "updated_at": 1797622999714
+    "updated_at": 1797781292150
   },
   {
     "RFID_Data": {
@@ -2114,24 +2126,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#3B2A9AFF",
+    "color": "#3B2A9A",
     "color_info": {
       "colors": [
-        "#3B2A9AFF"
+        "#3B2A9A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2323624360,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2323624360&v=1797781336",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2142,7 +2154,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-INDIGO-1-2KG",
     "title": "Recycled PETG - Indigo",
-    "updated_at": 1797622999714
+    "updated_at": 1797781336364
   },
   {
     "RFID_Data": {
@@ -2169,24 +2181,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1C1C1CFF",
+    "color": "#1C1C1C",
     "color_info": {
       "colors": [
-        "#1C1C1CFF"
+        "#1C1C1C"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2329305094,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2329305094&v=1797781502",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2197,7 +2209,7 @@
     "series": "High Temperature PETG",
     "sku": "PETG-V-HT-BLK-1KG",
     "title": "High Temperature PETG - Black",
-    "updated_at": 1797622999714
+    "updated_at": 1797781502188
   },
   {
     "RFID_Data": {
@@ -2224,24 +2236,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#B9A3D9FF",
+    "color": "#B9A3D9",
     "color_info": {
       "colors": [
-        "#B9A3D9FF"
+        "#B9A3D9"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2349015538,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2349015538&v=1797781268",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2252,7 +2264,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-LAV-1KG",
     "title": "Recycled PETG - Lavender",
-    "updated_at": 1797622999714
+    "updated_at": 1797781268692
   },
   {
     "RFID_Data": {
@@ -2279,24 +2291,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#12865AFF",
+    "color": "#12865A",
     "color_info": {
       "colors": [
-        "#12865AFF"
+        "#12865A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2414667006,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2414667006&v=1797781412",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2307,7 +2319,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-EMER-1KG",
     "title": "Recycled PETG - Emerald",
-    "updated_at": 1797622999714
+    "updated_at": 1797781412524
   },
   {
     "RFID_Data": {
@@ -2334,24 +2346,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#4A2F5AFF",
+    "color": "#4A2F5A",
     "color_info": {
       "colors": [
-        "#4A2F5AFF"
+        "#4A2F5A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2474493949,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2474493949&v=1797781648",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2362,7 +2374,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-EGGP-1KG",
     "title": "Recycled PLA - Eggplant",
-    "updated_at": 1797622999714
+    "updated_at": 1797781648269
   },
   {
     "RFID_Data": {
@@ -2389,24 +2401,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#5E6B3AFF",
+    "color": "#5E6B3A",
     "color_info": {
       "colors": [
-        "#5E6B3AFF"
+        "#5E6B3A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2796465830,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=2796465830&v=1797781312",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2417,7 +2429,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-OLIVE-1KG",
     "title": "Recycled PETG - Olive Drab",
-    "updated_at": 1797622999714
+    "updated_at": 1797781313037
   },
   {
     "RFID_Data": {
@@ -2444,24 +2456,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#E3DED2FF",
+    "color": "#E3DED2",
     "color_info": {
       "colors": [
-        "#E3DED2FF"
+        "#E3DED2"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3007558075,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3007558075&v=1797781421",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2472,7 +2484,7 @@
     "series": "Recycled PA12",
     "sku": "PA12-R-NAT-1KG",
     "title": "Recycled PA12 - Natural",
-    "updated_at": 1797622999714
+    "updated_at": 1797781421803
   },
   {
     "RFID_Data": {
@@ -2499,24 +2511,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D8D2C0FF",
+    "color": "#D8D2C0",
     "color_info": {
       "colors": [
-        "#D8D2C0FF"
+        "#D8D2C0"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3051325134,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3051325134&v=1797781485",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2527,7 +2539,7 @@
     "series": "Recycled PETG Composites",
     "sku": "PETG-GF15-1KG",
     "title": "Recycled PETG Composites - Natural GF15",
-    "updated_at": 1797622999714
+    "updated_at": 1797781485721
   },
   {
     "RFID_Data": {
@@ -2554,24 +2566,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#6A6A6AFF",
+    "color": "#6A6A6A",
     "color_info": {
       "colors": [
-        "#6A6A6AFF"
+        "#6A6A6A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3099584500,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3099584500&v=1797781444",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2582,7 +2594,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-SMOK-1KG",
     "title": "Recycled PETG - Smoke",
-    "updated_at": 1797622999714
+    "updated_at": 1797781445057
   },
   {
     "RFID_Data": {
@@ -2609,24 +2621,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#E8E8E8FF",
+    "color": "#E8E8E8",
     "color_info": {
       "colors": [
-        "#E8E8E8FF"
+        "#E8E8E8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3099987626,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3099987626&v=1797781516",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2637,7 +2649,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-WHT-1KG",
     "title": "Recycled PLA - White",
-    "updated_at": 1797622999714
+    "updated_at": 1797781516613
   },
   {
     "RFID_Data": {
@@ -2664,24 +2676,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#6B4A32FF",
+    "color": "#6B4A32",
     "color_info": {
       "colors": [
-        "#6B4A32FF"
+        "#6B4A32"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3151135100,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3151135100&v=1797781538",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2692,7 +2704,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-COFF-1KG",
     "title": "Recycled PETG - Coffee",
-    "updated_at": 1797622999714
+    "updated_at": 1797781538753
   },
   {
     "RFID_Data": {
@@ -2719,24 +2731,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D0D4D6FF",
+    "color": "#D0D4D6",
     "color_info": {
       "colors": [
-        "#D0D4D6FF"
+        "#D0D4D6"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3194012308,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3194012308&v=1797781359",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2747,7 +2759,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-CLEAR-1KG",
     "title": "Recycled PETG - Clear",
-    "updated_at": 1797622999714
+    "updated_at": 1797781359994
   },
   {
     "RFID_Data": {
@@ -2774,24 +2786,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#2E7D4AFF",
+    "color": "#2E7D4A",
     "color_info": {
       "colors": [
-        "#2E7D4AFF"
+        "#2E7D4A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3210532115,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3210532115&v=1797781451",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2802,7 +2814,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-GGGRN-1KG",
     "title": "Recycled PETG - GreenGate Green",
-    "updated_at": 1797622999714
+    "updated_at": 1797781451213
   },
   {
     "RFID_Data": {
@@ -2829,24 +2841,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#8EC3EAFF",
+    "color": "#8EC3EA",
     "color_info": {
       "colors": [
-        "#8EC3EAFF"
+        "#8EC3EA"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3409451331,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3409451331&v=1797781343",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2857,7 +2869,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-BBLU-1KG",
     "title": "Recycled PLA - Baby Blue",
-    "updated_at": 1797622999714
+    "updated_at": 1797781344030
   },
   {
     "RFID_Data": {
@@ -2884,24 +2896,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#C0282DFF",
+    "color": "#C0282D",
     "color_info": {
       "colors": [
-        "#C0282DFF"
+        "#C0282D"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3431626035,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3431626035&v=1797781381",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2912,7 +2924,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-AMRED-1KG",
     "title": "Recycled PETG - American Red",
-    "updated_at": 1797622999714
+    "updated_at": 1797781381775
   },
   {
     "RFID_Data": {
@@ -2939,24 +2951,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1C1C1CFF",
+    "color": "#1C1C1C",
     "color_info": {
       "colors": [
-        "#1C1C1CFF"
+        "#1C1C1C"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3572031955,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3572031955&v=1797781362",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -2967,7 +2979,7 @@
     "series": "Recycled PETG Composites",
     "sku": "PETG-CF20-1KG",
     "title": "Recycled PETG Composites - Black CF20",
-    "updated_at": 1797622999714
+    "updated_at": 1797781363144
   },
   {
     "RFID_Data": {
@@ -2994,24 +3006,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#1C1C1CFF",
+    "color": "#1C1C1C",
     "color_info": {
       "colors": [
-        "#1C1C1CFF"
+        "#1C1C1C"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3581878499,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3581878499&v=1797781354",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3022,7 +3034,7 @@
     "series": "Recycled PLA",
     "sku": "PLA-R-BLK-1KG",
     "title": "Recycled PLA - Black",
-    "updated_at": 1797622999714
+    "updated_at": 1797781354541
   },
   {
     "RFID_Data": {
@@ -3049,24 +3061,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D96B80FF",
+    "color": "#D96B80",
     "color_info": {
       "colors": [
-        "#D96B80FF"
+        "#D96B80"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3692747314,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3692747314&v=1797781495",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3077,7 +3089,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-PRINPI-1KG",
     "title": "Recycled PETG - Pretty In Pink",
-    "updated_at": 1797622999714
+    "updated_at": 1797781495480
   },
   {
     "RFID_Data": {
@@ -3104,24 +3116,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#9DB7E6FF",
+    "color": "#9DB7E6",
     "color_info": {
       "colors": [
-        "#9DB7E6FF"
+        "#9DB7E6"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3924557134,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3924557134&v=1797781466",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3132,7 +3144,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-HYBL-1KG",
     "title": "Recycled PETG - Hydrangea Blue",
-    "updated_at": 1797622999714
+    "updated_at": 1797781467089
   },
   {
     "RFID_Data": {
@@ -3159,24 +3171,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D9B88FFF",
+    "color": "#D9B88F",
     "color_info": {
       "colors": [
-        "#D9B88FFF"
+        "#D9B88F"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
-      "ral_source": null,
+      "ral_source": "manager",
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3957690853,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=3957690853&v=1797781509",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3187,7 +3199,7 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-SANDTAN-1KG",
     "title": "Recycled PETG - Sandman Tan",
-    "updated_at": 1797622999714
+    "updated_at": 1797781509914
   },
   {
     "RFID_Data": {
@@ -3214,24 +3226,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#D8D2C0FF",
+    "color": "#D8D2C0",
     "color_info": {
       "colors": [
-        "#D8D2C0FF"
+        "#D8D2C0"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4106439466,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=4106439466&v=1797781703",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3242,7 +3254,7 @@
     "series": "Recycled PETG Composites",
     "sku": "PETG-GF30-1KG",
     "title": "Recycled PETG Composites - Natural GF30",
-    "updated_at": 1797622999714
+    "updated_at": 1797781703206
   },
   {
     "RFID_Data": {
@@ -3269,24 +3281,24 @@
     "aspect2": null,
     "barcode": null,
     "brand": "GreenGate3D",
-    "color": "#25B8B8FF",
+    "color": "#25B8B8",
     "color_info": {
       "colors": [
-        "#25B8B8FF"
+        "#25B8B8"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4207755122,
-    "img_src": null,
+    "img_src": "https://cdn.tigertag.io/img?id=4207755122&v=1797781480",
     "info1": false,
     "info2": false,
     "info3": false,
@@ -3297,6 +3309,6 @@
     "series": "Recycled PETG",
     "sku": "PETG-R-CARB-1KG",
     "title": "Recycled PETG - Caribbean Blue",
-    "updated_at": 1797622999714
+    "updated_at": 1797781480853
   }
 ]
