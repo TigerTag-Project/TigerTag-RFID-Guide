@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "cc448cfae2ae134b280454e287377c2d5d357cb27d0ce58a81b9377b12c4cb7f",
-  "products": 31810,
+  "sourceSha256": "7ed02c5ab28c2c8126e5a3ca05387421ec6607180d93d5d1ffae72f523760b68",
+  "products": 32443,
   "unassigned": 3,
   "brands": [
     {
@@ -510,6 +510,14 @@
       "sha256": "f9c86567a507311743ec77990067a9aa77e71b94a3470afdaf165bd53c28fe10"
     },
     {
+      "id_brand": 3608,
+      "brand": "Filazoo",
+      "file": "id_filazoo.json",
+      "entries": 329,
+      "bytes": 415448,
+      "sha256": "1b91f7d30b99f6271be9f5d232bbba6cc4712e1dff3a9bb8fae3182e437a9cef"
+    },
+    {
       "id_brand": 4700,
       "brand": "Filforme",
       "file": "id_filforme.json",
@@ -548,6 +556,14 @@
       "entries": 104,
       "bytes": 133698,
       "sha256": "310eaaff09ca35bd4aec9be6b8800d311274162cd8631ced3711bdaa2a8a53a8"
+    },
+    {
+      "id_brand": 18065,
+      "brand": "Forward AM",
+      "file": "id_forward_am.json",
+      "entries": 35,
+      "bytes": 44247,
+      "sha256": "31fd610282601696492e948892a318cea1865993a09ec03728d156fb2decfbf4"
     },
     {
       "id_brand": 57209,
@@ -926,6 +942,14 @@
       "sha256": "19c30b6c455669f7d76872ab09964a9458c7c9999c81c3019a8842f5524b438b"
     },
     {
+      "id_brand": 52412,
+      "brand": "Phaetus",
+      "file": "id_phaetus.json",
+      "entries": 63,
+      "bytes": 80040,
+      "sha256": "641f3b12d99f0f787d85c5aaac79febe0974953e4322e566bc8e23721bab1779"
+    },
+    {
       "id_brand": 35882,
       "brand": "Phrozen",
       "file": "id_phrozen.json",
@@ -948,6 +972,14 @@
       "entries": 900,
       "bytes": 1147808,
       "sha256": "85a038e5ed6d3161778307954be0e6c018d6ce4824d28fcfe38c17a059fb2f72"
+    },
+    {
+      "id_brand": 30128,
+      "brand": "Princore",
+      "file": "id_princore.json",
+      "entries": 176,
+      "bytes": 218358,
+      "sha256": "0e1c4b60d0ff29ab1b21c6d5c07789ce2fc558341c670c183364348b4eec31aa"
     },
     {
       "id_brand": 18629,
@@ -1244,6 +1276,14 @@
       "entries": 77,
       "bytes": 99048,
       "sha256": "0ace1037fce274157db65c3a441650eca0fb4e9400c380cdd797bacf11b31edb"
+    },
+    {
+      "id_brand": 30075,
+      "brand": "Uzy Filament",
+      "file": "id_uzy_filament.json",
+      "entries": 30,
+      "bytes": 37705,
+      "sha256": "f16bc47f57b8fcbd09592716141dc157e31329dcf61e4d0749739051257cce24"
     },
     {
       "id_brand": 33788,
