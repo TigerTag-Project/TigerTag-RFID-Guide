@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "7ed02c5ab28c2c8126e5a3ca05387421ec6607180d93d5d1ffae72f523760b68",
-  "products": 32443,
+  "sourceSha256": "dce872054d99ca6436d2707bf3fee91aa8422f8b8b5312890b2d1e5df6912d68",
+  "products": 33116,
   "unassigned": 3,
   "brands": [
     {
@@ -244,6 +244,14 @@
       "entries": 187,
       "bytes": 242324,
       "sha256": "a2ad5fd71117a3867bd9edae887b15f598d3aa53b04da1144d75238c7409e2d7"
+    },
+    {
+      "id_brand": 27187,
+      "brand": "California Filament",
+      "file": "id_california_filament.json",
+      "entries": 94,
+      "bytes": 119256,
+      "sha256": "e3ee823ae11b032666b0be3d12df21d457a4ee63b79704e679a7cbf93fb38290"
     },
     {
       "id_brand": 19265,
@@ -818,8 +826,8 @@
       "brand": "Lotactree",
       "file": "id_lotactree.json",
       "entries": 177,
-      "bytes": 221326,
-      "sha256": "4a1164694dbda84226271a093e5978a1d0efb359e4ee620d1d5a1fd164bea293"
+      "bytes": 221369,
+      "sha256": "95ce531145329ab48abc1b1efbeb7ccd233d9edab459d6bd1b58118b82329ce2"
     },
     {
       "id_brand": 22997,
@@ -1060,6 +1068,14 @@
       "entries": 441,
       "bytes": 574615,
       "sha256": "9fb64823630104911b302e0a52f64b8cfe54c6239d2c112c6d83cd328a0dd726"
+    },
+    {
+      "id_brand": 63141,
+      "brand": "Redline-Filament",
+      "file": "id_redline_filament.json",
+      "entries": 579,
+      "bytes": 734722,
+      "sha256": "d3e78e9ccf99d22c0b5ca8b628f03af4b35de6dc63599f1e4dd0b46b27e8c838"
     },
     {
       "id_brand": 1636,
