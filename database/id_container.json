@@ -374,6 +374,23 @@
     "updated_at": 1796034664718
   },
   {
+    "id_container": 81,
+    "id": "cmxzul3fde1gs",
+    "brandId": 5048,
+    "brand": "Marswork",
+    "label": "SNAP SWAP",
+    "labels": {
+      "en": "SNAP SWAP"
+    },
+    "type": "masterspool",
+    "product_type": "filament",
+    "container_weight": 295,
+    "img": "https://cdn.tigertag.io/container?id=81&size=medium&v=1798014267",
+    "img_version": 1798014267,
+    "active": true,
+    "updated_at": 1798014267763
+  },
+  {
     "id_container": 23,
     "id": "creality_black",
     "brandId": 26956,
@@ -547,7 +564,7 @@
     "id_container": 31,
     "id": "esun_black",
     "brandId": 47930,
-    "brand": "eSun",
+    "brand": "eSUN",
     "label": "Black",
     "labels": {
       "en": "Black"
@@ -564,7 +581,7 @@
     "id_container": 32,
     "id": "esun_clear",
     "brandId": 47930,
-    "brand": "eSun",
+    "brand": "eSUN",
     "label": "Clear",
     "labels": {
       "en": "Clear"
@@ -581,7 +598,7 @@
     "id_container": 30,
     "id": "esun_epla_carton",
     "brandId": 47930,
-    "brand": "eSun",
+    "brand": "eSUN",
     "label": "Carton",
     "labels": {
       "en": "Carton"
@@ -598,7 +615,7 @@
     "id_container": 33,
     "id": "esun_masterspool_2_0",
     "brandId": 47930,
-    "brand": "eSun",
+    "brand": "eSUN",
     "label": "eSpool+ 2.0",
     "labels": {
       "en": "eSpool+ 2.0"
@@ -615,7 +632,7 @@
     "id_container": 9,
     "id": "esun_masterspool_black",
     "brandId": 47930,
-    "brand": "eSun",
+    "brand": "eSUN",
     "label": "Standard",
     "labels": {
       "en": "Standard"

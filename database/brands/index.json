@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "dce872054d99ca6436d2707bf3fee91aa8422f8b8b5312890b2d1e5df6912d68",
-  "products": 33116,
+  "sourceSha256": "351e3ded21b4d5f3ad3315a94ea1c8a75a3c90032e800f40ef9c16b4219f3729",
+  "products": 33416,
   "unassigned": 3,
   "brands": [
     {
@@ -849,9 +849,9 @@
       "id_brand": 5048,
       "brand": "Marswork",
       "file": "id_marswork.json",
-      "entries": 98,
-      "bytes": 124259,
-      "sha256": "369d61477a9223a085eff05181c5f12cbeacfc9da9cc88c3043a41f48c64b090"
+      "entries": 134,
+      "bytes": 169998,
+      "sha256": "b31c2449d54daff7d8bfe5d538b248c959d5aeb369a6b0ac0e4df4b9417e9068"
     },
     {
       "id_brand": 16162,
@@ -860,6 +860,14 @@
       "entries": 340,
       "bytes": 421201,
       "sha256": "03b482cb9208780584ecfc8a31cf408a801206661b8b1b4538736b11feec0ee7"
+    },
+    {
+      "id_brand": 23180,
+      "brand": "Matter3D",
+      "file": "id_matter3d.json",
+      "entries": 264,
+      "bytes": 337692,
+      "sha256": "efc889c0d16f9b67fd2b2f994857f9ae7a89432c7b44ab6316e62c6529c19cf5"
     },
     {
       "id_brand": 4344,
