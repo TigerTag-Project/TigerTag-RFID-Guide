@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "351e3ded21b4d5f3ad3315a94ea1c8a75a3c90032e800f40ef9c16b4219f3729",
-  "products": 33416,
+  "sourceSha256": "1e48f99a8c5df7d328ff17636c5aad4d3eab2016d048ef4141842eda8c2aaf41",
+  "products": 33439,
   "unassigned": 3,
   "brands": [
     {
@@ -484,6 +484,14 @@
       "entries": 73,
       "bytes": 97057,
       "sha256": "84bf11cbfe4799bdcb034a2892a3057b096d4d2f127241a3ca877060de4e958b"
+    },
+    {
+      "id_brand": 57221,
+      "brand": "Filamentcore",
+      "file": "id_filamentcore.json",
+      "entries": 23,
+      "bytes": 28557,
+      "sha256": "57f823ff4c9dedf76563e3047fbc6bfeb6345ca05fdd6fa8faef649839576954"
     },
     {
       "id_brand": 59597,
