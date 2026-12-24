@@ -666,9 +666,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 68,
-      "color_g": 42,
-      "color_r": 39,
+      "color_b": 72,
+      "color_g": 28,
+      "color_r": 122,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -688,10 +688,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#272A44FF",
+    "color": "#7A1C48",
     "color_info": {
       "colors": [
-        "#272A44FF"
+        "#7A1C48"
       ],
       "pantone": null,
       "pantones": null,
@@ -716,7 +716,7 @@
     "series": "Metallic PETG",
     "sku": "PGM06",
     "title": "Metallic PETG - Red",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -1421,14 +1421,14 @@
         "#A1B349FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 121454653,
@@ -1438,12 +1438,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "365C",
+    "name": "Light Olive Green",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B45",
-    "title": "PLA Basic - 365C",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - Light Olive Green",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -1613,9 +1613,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 61,
-      "color_g": 66,
-      "color_r": 146,
+      "color_b": 40,
+      "color_g": 38,
+      "color_r": 38,
       "data1": 56,
       "data2": 250,
       "data3": 260,
@@ -1635,10 +1635,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#92423DFF",
+    "color": "#262628",
     "color_info": {
       "colors": [
-        "#92423DFF"
+        "#262628"
       ],
       "pantone": null,
       "pantones": null,
@@ -1663,7 +1663,7 @@
     "series": "ASA",
     "sku": "AS03",
     "title": "ASA - Black",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -2328,9 +2328,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 44,
-      "color_g": 42,
-      "color_r": 101,
+      "color_b": 166,
+      "color_g": 172,
+      "color_r": 168,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -2350,10 +2350,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#652A2CFF",
+    "color": "#A8ACA6",
     "color_info": {
       "colors": [
-        "#652A2CFF"
+        "#A8ACA6"
       ],
       "pantone": null,
       "pantones": null,
@@ -2378,7 +2378,7 @@
     "series": "TPE 85A",
     "sku": "TPE09",
     "title": "TPE 85A - Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -2713,9 +2713,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 72,
-      "color_g": 91,
-      "color_r": 111,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -2735,10 +2735,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#6F5B48FF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#6F5B48FF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -2763,7 +2763,7 @@
     "series": "Graphene-Reinforced Tough PETG",
     "sku": "G301-01",
     "title": "Graphene-Reinforced Tough PETG - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -3055,9 +3055,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 73,
-      "color_g": 44,
-      "color_r": 37,
+      "color_b": 197,
+      "color_g": 194,
+      "color_r": 191,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -3077,10 +3077,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#252C49FF",
+    "color": "#BFC2C5",
     "color_info": {
       "colors": [
-        "#252C49FF"
+        "#BFC2C5"
       ],
       "pantone": null,
       "pantones": null,
@@ -3105,7 +3105,7 @@
     "series": "Metallic PLA",
     "sku": "PMT01",
     "title": "Metallic PLA - Silver",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -3283,9 +3283,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 67,
-      "color_g": 48,
-      "color_r": 45,
+      "color_b": 184,
+      "color_g": 179,
+      "color_r": 179,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -3305,10 +3305,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#2D3043FF",
+    "color": "#B3B3B8",
     "color_info": {
       "colors": [
-        "#2D3043FF"
+        "#B3B3B8"
       ],
       "pantone": null,
       "pantones": null,
@@ -3333,7 +3333,7 @@
     "series": "Matte PLA",
     "sku": "PM05",
     "title": "Matte PLA - Light Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -3947,9 +3947,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 64,
-      "color_g": 44,
-      "color_r": 35,
+      "color_b": 197,
+      "color_g": 194,
+      "color_r": 191,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -3969,10 +3969,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#232C40FF",
+    "color": "#BFC2C5",
     "color_info": {
       "colors": [
-        "#232C40FF"
+        "#BFC2C5"
       ],
       "pantone": null,
       "pantones": null,
@@ -3997,7 +3997,7 @@
     "series": "Metallic PETG",
     "sku": "PGM01",
     "title": "Metallic PETG - Silver",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -4332,9 +4332,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 61,
-      "color_g": 51,
-      "color_r": 41,
+      "color_b": 224,
+      "color_g": 241,
+      "color_r": 202,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -4354,10 +4354,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#29333DFF",
+    "color": "#CAF1E0",
     "color_info": {
       "colors": [
-        "#29333DFF"
+        "#CAF1E0"
       ],
       "pantone": null,
       "pantones": null,
@@ -4382,7 +4382,7 @@
     "series": "Dopamine PETG",
     "sku": "PGD10",
     "title": "Dopamine PETG - Cream Green",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -4745,14 +4745,14 @@
         "#B6666FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 535597551,
@@ -4762,12 +4762,12 @@
     "info3": false,
     "material": "PETG",
     "measure": "1000 g",
-    "name": "Quantum Rose (CP008000092)",
+    "name": "Quantum Rose",
     "product_type": "Filament",
     "series": "PETG",
     "sku": "CP008000092",
-    "title": "PETG - Quantum Rose (CP008000092)",
-    "updated_at": 1797766540601
+    "title": "PETG - Quantum Rose",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -4827,9 +4827,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 69,
-      "color_g": 54,
-      "color_r": 48,
+      "color_b": 169,
+      "color_g": 191,
+      "color_r": 205,
       "data1": 56,
       "data2": 200,
       "data3": 230,
@@ -4849,10 +4849,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#303645FF",
+    "color": "#CDBFA9",
     "color_info": {
       "colors": [
-        "#303645FF"
+        "#CDBFA9"
       ],
       "pantone": null,
       "pantones": null,
@@ -4877,7 +4877,7 @@
     "series": "Standard PLA+",
     "sku": "CP008000071",
     "title": "Standard PLA+ - Bone White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -5220,9 +5220,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 64,
-      "color_g": 73,
-      "color_r": 163,
+      "color_b": 166,
+      "color_g": 177,
+      "color_r": 176,
       "data1": 56,
       "data2": 250,
       "data3": 260,
@@ -5242,10 +5242,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#A34940FF",
+    "color": "#B0B1A6",
     "color_info": {
       "colors": [
-        "#A34940FF"
+        "#B0B1A6"
       ],
       "pantone": null,
       "pantones": null,
@@ -5270,14 +5270,14 @@
     "series": "ASA",
     "sku": "AS04",
     "title": "ASA - Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 114,
-      "color_g": 141,
-      "color_r": 176,
+      "color_b": 116,
+      "color_g": 98,
+      "color_r": 86,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -5297,10 +5297,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#B08D72FF",
+    "color": "#566274",
     "color_info": {
       "colors": [
-        "#B08D72FF"
+        "#566274"
       ],
       "pantone": null,
       "pantones": null,
@@ -5325,7 +5325,7 @@
     "series": "Graphene High-Speed Matte PLA",
     "sku": "A303-02",
     "title": "Graphene High-Speed Matte PLA - Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -6297,9 +6297,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 54,
-      "color_g": 61,
-      "color_r": 138,
+      "color_b": 181,
+      "color_g": 210,
+      "color_r": 224,
       "data1": 56,
       "data2": 250,
       "data3": 260,
@@ -6319,10 +6319,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#8A3D36FF",
+    "color": "#E0D2B5",
     "color_info": {
       "colors": [
-        "#8A3D36FF"
+        "#E0D2B5"
       ],
       "pantone": null,
       "pantones": null,
@@ -6347,7 +6347,7 @@
     "series": "ASA",
     "sku": "AS01",
     "title": "ASA - Natural",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -7083,9 +7083,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 67,
-      "color_g": 51,
-      "color_r": 45,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -7105,10 +7105,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#2D3343FF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#2D3343FF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -7133,7 +7133,7 @@
     "series": "Matte PETG",
     "sku": "CP003000027",
     "title": "Matte PETG - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -7358,9 +7358,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 32,
-      "color_g": 158,
-      "color_r": 117,
+      "color_b": 30,
+      "color_g": 221,
+      "color_r": 181,
       "data1": 56,
       "data2": 190,
       "data3": 240,
@@ -7380,10 +7380,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#759E20FF",
+    "color": "#B5DD1E",
     "color_info": {
       "colors": [
-        "#759E20FF"
+        "#B5DD1E"
       ],
       "pantone": null,
       "pantones": null,
@@ -7408,7 +7408,7 @@
     "series": "HIPS",
     "sku": "HIPS04",
     "title": "HIPS - Yellow",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -7523,9 +7523,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 85,
-      "color_g": 110,
-      "color_r": 143,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -7545,10 +7545,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#8F6E55FF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#8F6E55FF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -7573,7 +7573,7 @@
     "series": "Graphene-Reinforced Tough PLA",
     "sku": "A302-02",
     "title": "Graphene-Reinforced Tough PLA - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -8329,14 +8329,14 @@
         "#D27733FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 973148382,
@@ -8346,19 +8346,19 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "137C",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B43",
-    "title": "PLA Basic - 137C",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - Orange",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 117,
-      "color_g": 141,
-      "color_r": 178,
+      "color_b": 51,
+      "color_g": 77,
+      "color_r": 30,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -8378,10 +8378,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#B28D75FF",
+    "color": "#1E4D33",
     "color_info": {
       "colors": [
-        "#B28D75FF"
+        "#1E4D33"
       ],
       "pantone": null,
       "pantones": null,
@@ -8406,7 +8406,7 @@
     "series": "Graphene-Reinforced Tough PLA",
     "sku": "A302-04",
     "title": "Graphene-Reinforced Tough PLA - Green",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -8663,14 +8663,14 @@
         "#F2F2F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1019864593,
@@ -8680,12 +8680,12 @@
     "info3": false,
     "material": "ABS",
     "measure": "1000 g",
-    "name": "Pure White (RAL 9010)",
+    "name": "Pure White",
     "product_type": "Filament",
     "series": "Standard ABS",
     "sku": "AB02",
-    "title": "Standard ABS - Pure White (RAL 9010)",
-    "updated_at": 1797766540601
+    "title": "Standard ABS - Pure White",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -9099,9 +9099,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 63,
-      "color_g": 84,
-      "color_r": 104,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -9121,10 +9121,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#68543FFF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#68543FFF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -9149,7 +9149,7 @@
     "series": "Graphene High-Speed Glossy PLA",
     "sku": "A304-01",
     "title": "Graphene High-Speed Glossy PLA - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -9264,9 +9264,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 162,
-      "color_g": 83,
-      "color_r": 28,
+      "color_b": 192,
+      "color_g": 211,
+      "color_r": 216,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -9286,10 +9286,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#1C53A2FF",
+    "color": "#D8D3C0",
     "color_info": {
       "colors": [
-        "#1C53A2FF"
+        "#D8D3C0"
       ],
       "pantone": null,
       "pantones": null,
@@ -9314,7 +9314,7 @@
     "series": "PC+ABS",
     "sku": "PCAB01",
     "title": "PC+ABS - Natural",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -9815,14 +9815,14 @@
         "#F2F2F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1143125784,
@@ -9832,12 +9832,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "9010 White",
+    "name": "White",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B06",
-    "title": "PLA Basic - 9010 White",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - White",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -10546,14 +10546,14 @@
         "#CDA26BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1254277399,
@@ -10563,12 +10563,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "727C",
+    "name": "Light Brown",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B49",
-    "title": "PLA Basic - 727C",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - Light Brown",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -11630,9 +11630,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 47,
-      "color_g": 55,
-      "color_r": 151,
+      "color_b": 218,
+      "color_g": 226,
+      "color_r": 232,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -11652,10 +11652,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#97372FFF",
+    "color": "#E8E2DA",
     "color_info": {
       "colors": [
-        "#97372FFF"
+        "#E8E2DA"
       ],
       "pantone": null,
       "pantones": null,
@@ -11680,7 +11680,7 @@
     "series": "PC/PC+",
     "sku": "PC01",
     "title": "PC/PC+ - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -12133,9 +12133,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 125,
-      "color_g": 74,
-      "color_r": 34,
+      "color_b": 192,
+      "color_g": 204,
+      "color_r": 211,
       "data1": 56,
       "data2": 250,
       "data3": 270,
@@ -12155,10 +12155,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#224A7DFF",
+    "color": "#D3CCC0",
     "color_info": {
       "colors": [
-        "#224A7DFF"
+        "#D3CCC0"
       ],
       "pantone": null,
       "pantones": null,
@@ -12183,7 +12183,7 @@
     "series": "Flame-Retardant ABS",
     "sku": "ABFR03",
     "title": "Flame-Retardant ABS - Natural",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -12326,14 +12326,14 @@
         "#AEC378FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1434311918,
@@ -12343,12 +12343,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "557C Green",
+    "name": "Green",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B26",
-    "title": "PLA Basic - 557C Green",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - Green",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -12581,9 +12581,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 71,
-      "color_g": 54,
-      "color_r": 48,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -12603,10 +12603,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#303647FF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#303647FF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -12631,7 +12631,7 @@
     "series": "PETG",
     "sku": "CP008000170",
     "title": "PETG - Super White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -13359,9 +13359,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 52,
-      "color_g": 76,
-      "color_r": 82,
+      "color_b": 228,
+      "color_g": 232,
+      "color_r": 232,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -13381,10 +13381,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#524C34FF",
+    "color": "#E8E8E4",
     "color_info": {
       "colors": [
-        "#524C34FF"
+        "#E8E8E4"
       ],
       "pantone": null,
       "pantones": null,
@@ -13409,7 +13409,7 @@
     "series": "Standard PA12",
     "sku": "PA12N02",
     "title": "Standard PA12 - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -14247,9 +14247,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 98,
-      "color_g": 78,
-      "color_r": 58,
+      "color_b": 102,
+      "color_g": 82,
+      "color_r": 60,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -14269,10 +14269,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#3A4E62FF",
+    "color": "#3C5266",
     "color_info": {
       "colors": [
-        "#3A4E62FF"
+        "#3C5266"
       ],
       "pantone": null,
       "pantones": null,
@@ -14297,14 +14297,14 @@
     "series": "TPU 95A",
     "sku": "TPU07",
     "title": "TPU 95A - Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 65,
-      "color_g": 51,
-      "color_r": 45,
+      "color_b": 102,
+      "color_g": 106,
+      "color_r": 126,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -14324,10 +14324,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#2D3341FF",
+    "color": "#7E6A66",
     "color_info": {
       "colors": [
-        "#2D3341FF"
+        "#7E6A66"
       ],
       "pantone": null,
       "pantones": null,
@@ -14352,7 +14352,7 @@
     "series": "PETG",
     "sku": "YL016000073",
     "title": "PETG - Caramel Brown",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -15183,14 +15183,14 @@
         "#93AA41FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1702151513,
@@ -15200,12 +15200,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "375C",
+    "name": "Apple Green",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B47",
-    "title": "PLA Basic - 375C",
-    "updated_at": 1797766536236
+    "title": "PLA Basic - Apple Green",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -16428,9 +16428,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 87,
-      "color_g": 111,
-      "color_r": 144,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -16450,10 +16450,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#906F57FF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#906F57FF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -16478,7 +16478,7 @@
     "series": "Graphene High-Speed Matte PLA",
     "sku": "A303-01",
     "title": "Graphene High-Speed Matte PLA - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -18487,9 +18487,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 55,
-      "color_g": 77,
-      "color_r": 80,
+      "color_b": 196,
+      "color_g": 228,
+      "color_r": 230,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -18509,10 +18509,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#504D37FF",
+    "color": "#E6E4C4",
     "color_info": {
       "colors": [
-        "#504D37FF"
+        "#E6E4C4"
       ],
       "pantone": null,
       "pantones": null,
@@ -18537,7 +18537,7 @@
     "series": "PA-GF",
     "sku": "PAGF01",
     "title": "PA-GF - Natural",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -19532,9 +19532,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 67,
-      "color_g": 41,
-      "color_r": 43,
+      "color_b": 5,
+      "color_g": 26,
+      "color_r": 240,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -19554,10 +19554,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#2B2943FF",
+    "color": "#F01A05",
     "color_info": {
       "colors": [
-        "#2B2943FF"
+        "#F01A05"
       ],
       "pantone": null,
       "pantones": null,
@@ -19582,7 +19582,7 @@
     "series": "Fluorescent PLA",
     "sku": "PFL01",
     "title": "Fluorescent PLA - Orange",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -19788,14 +19788,14 @@
         "#3DBB38FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2167742617,
@@ -19805,12 +19805,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "Pantone 802 C",
+    "name": "Neon Green",
     "product_type": "Filament",
     "series": "TPU 95A",
     "sku": "TPU13",
-    "title": "TPU 95A - Pantone 802 C",
-    "updated_at": 1797766540601
+    "title": "TPU 95A - Neon Green",
+    "updated_at": 1798126549054
   },
   {
     "RFID_Data": {
@@ -20971,14 +20971,14 @@
         "#649185FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2367976397,
@@ -20988,12 +20988,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "635C",
+    "name": "Mint Green",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B46",
-    "title": "PLA Basic - 635C",
-    "updated_at": 1797766536236
+    "title": "PLA Basic - Mint Green",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -21171,9 +21171,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 43,
-      "color_g": 51,
-      "color_r": 146,
+      "color_b": 33,
+      "color_g": 34,
+      "color_r": 34,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -21193,10 +21193,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#92332BFF",
+    "color": "#222221",
     "color_info": {
       "colors": [
-        "#92332BFF"
+        "#222221"
       ],
       "pantone": null,
       "pantones": null,
@@ -21221,7 +21221,7 @@
     "series": "PC/PC+",
     "sku": "PC03",
     "title": "PC/PC+ - Black",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -21655,14 +21655,14 @@
         "#2C3863FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2439506988,
@@ -21672,12 +21672,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "7463C",
+    "name": "Navy Blue",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B44",
-    "title": "PLA Basic - 7463C",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - Navy Blue",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -23238,9 +23238,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 59,
-      "color_g": 58,
-      "color_r": 104,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 250,
       "data3": 260,
@@ -23260,10 +23260,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#683A3BFF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#683A3BFF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -23288,7 +23288,7 @@
     "series": "ASA",
     "sku": "AS02",
     "title": "ASA - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -24193,9 +24193,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 76,
-      "color_g": 41,
-      "color_r": 63,
+      "color_b": 79,
+      "color_g": 26,
+      "color_r": 142,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -24215,10 +24215,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#3F294CFF",
+    "color": "#8E1A4F",
     "color_info": {
       "colors": [
-        "#3F294CFF"
+        "#8E1A4F"
       ],
       "pantone": null,
       "pantones": null,
@@ -24243,7 +24243,7 @@
     "series": "Metallic PLA",
     "sku": "PMT05",
     "title": "Metallic PLA - Red",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -25356,9 +25356,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 132,
-      "color_g": 158,
-      "color_r": 199,
+      "color_b": 72,
+      "color_g": 18,
+      "color_r": 138,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -25378,10 +25378,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#C79E84FF",
+    "color": "#8A1248",
     "color_info": {
       "colors": [
-        "#C79E84FF"
+        "#8A1248"
       ],
       "pantone": null,
       "pantones": null,
@@ -25406,7 +25406,7 @@
     "series": "Graphene High-Speed Glossy PLA",
     "sku": "A304-06",
     "title": "Graphene High-Speed Glossy PLA - Red",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -27396,14 +27396,14 @@
         "#8A8E91FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3156578431,
@@ -27413,12 +27413,12 @@
     "info3": false,
     "material": "ABS",
     "measure": "1000 g",
-    "name": "Telegrey 4 (RAL 7047)",
+    "name": "Telegrey 4",
     "product_type": "Filament",
     "series": "Standard ABS",
     "sku": "AB03",
-    "title": "Standard ABS - Telegrey 4 (RAL 7047)",
-    "updated_at": 1797766540601
+    "title": "Standard ABS - Telegrey 4",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -28197,9 +28197,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 87,
-      "color_g": 115,
-      "color_r": 126,
+      "color_b": 216,
+      "color_g": 229,
+      "color_r": 233,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -28219,10 +28219,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#7E7357FF",
+    "color": "#E9E5D8",
     "color_info": {
       "colors": [
-        "#7E7357FF"
+        "#E9E5D8"
       ],
       "pantone": null,
       "pantones": null,
@@ -28247,7 +28247,7 @@
     "series": "PC+ABS",
     "sku": "PCAB02",
     "title": "PC+ABS - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -28956,14 +28956,14 @@
         "#966AB7FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3336011150,
@@ -28973,12 +28973,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Purple Build plate: 55-65°C",
+    "name": "Purple",
     "product_type": "Filament",
     "series": "Pearl PLA",
     "sku": "PPL05",
-    "title": "Pearl PLA - Purple Build plate: 55-65°C",
-    "updated_at": 1797766540601
+    "title": "Pearl PLA - Purple",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -29325,9 +29325,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 63,
-      "color_g": 49,
-      "color_r": 44,
+      "color_b": 230,
+      "color_g": 239,
+      "color_r": 242,
       "data1": 56,
       "data2": 230,
       "data3": 250,
@@ -29347,10 +29347,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#2C313FFF",
+    "color": "#F2EFE6",
     "color_info": {
       "colors": [
-        "#2C313FFF"
+        "#F2EFE6"
       ],
       "pantone": null,
       "pantones": null,
@@ -29375,7 +29375,7 @@
     "series": "Matte PETG",
     "sku": "CP005000025",
     "title": "Matte PETG - Warm White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -29435,9 +29435,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 54,
-      "color_g": 64,
-      "color_r": 177,
+      "color_b": 154,
+      "color_g": 161,
+      "color_r": 154,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -29457,10 +29457,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#B14036FF",
+    "color": "#9AA19A",
     "color_info": {
       "colors": [
-        "#B14036FF"
+        "#9AA19A"
       ],
       "pantone": null,
       "pantones": null,
@@ -29485,7 +29485,7 @@
     "series": "PC/PC+",
     "sku": "PC04",
     "title": "PC/PC+ - Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -30166,9 +30166,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 86,
-      "color_g": 113,
-      "color_r": 136,
+      "color_b": 54,
+      "color_g": 138,
+      "color_r": 76,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -30188,10 +30188,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#887156FF",
+    "color": "#4C8A36",
     "color_info": {
       "colors": [
-        "#887156FF"
+        "#4C8A36"
       ],
       "pantone": null,
       "pantones": null,
@@ -30216,7 +30216,7 @@
     "series": "Graphene High-Speed Matte PLA",
     "sku": "A303-03",
     "title": "Graphene High-Speed Matte PLA - Green",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -30532,14 +30532,14 @@
         "#2F6FB5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "multi"
     },
     "id": 3543328667,
@@ -30549,12 +30549,12 @@
     "info3": false,
     "material": "PETG",
     "measure": "1000 g",
-    "name": "Winter Serenity (PGR12)",
+    "name": "Winter Serenity",
     "product_type": "Filament",
     "series": "Rainbow PETG",
     "sku": "PGR12",
-    "title": "Rainbow PETG - Winter Serenity (PGR12)",
-    "updated_at": 1797766540601
+    "title": "Rainbow PETG - Winter Serenity",
+    "updated_at": 1798126549054
   },
   {
     "RFID_Data": {
@@ -31699,14 +31699,14 @@
         "#1B98D3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3737507058,
@@ -31716,12 +31716,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "306C",
+    "name": "Cyan Blue",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B48",
-    "title": "PLA Basic - 306C",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - Cyan Blue",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -32265,14 +32265,14 @@
         "#736BC2FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3788670676,
@@ -32282,12 +32282,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "2725C",
+    "name": "Violet",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B50",
-    "title": "PLA Basic - 2725C",
-    "updated_at": 1797766540601
+    "title": "PLA Basic - Violet",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
@@ -32351,9 +32351,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 103,
-      "color_g": 89,
-      "color_r": 56,
+      "color_b": 174,
+      "color_g": 165,
+      "color_r": 212,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -32373,20 +32373,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#385967FF",
+    "color": "#D4A5AE",
     "color_info": {
       "colors": [
-        "#385967FF"
+        "#D4A5AE"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3809817549,
@@ -32396,19 +32396,19 @@
     "info3": false,
     "material": "TPE",
     "measure": "1000 g",
-    "name": "Pink (203C)",
+    "name": "Pink",
     "product_type": "Filament",
     "series": "TPE 85A",
     "sku": "TPE10",
-    "title": "TPE 85A - Pink (203C)",
-    "updated_at": 1797766540601
+    "title": "TPE 85A - Pink",
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 51,
-      "color_g": 66,
-      "color_r": 82,
+      "color_b": 26,
+      "color_g": 26,
+      "color_r": 26,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -32428,10 +32428,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#524233FF",
+    "color": "#1A1A1A",
     "color_info": {
       "colors": [
-        "#524233FF"
+        "#1A1A1A"
       ],
       "pantone": null,
       "pantones": null,
@@ -32456,7 +32456,7 @@
     "series": "Graphene-Reinforced Tough PLA",
     "sku": "A302-01",
     "title": "Graphene-Reinforced Tough PLA - Black",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -33723,14 +33723,14 @@
         "#7A7E82FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3981734353,
@@ -33740,19 +33740,19 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "7047 Gray",
+    "name": "Gray",
     "product_type": "Filament",
     "series": "PLA Basic",
     "sku": "B10",
-    "title": "PLA Basic - 7047 Gray",
-    "updated_at": 1797766536236
+    "title": "PLA Basic - Gray",
+    "updated_at": 1798126549053
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 60,
-      "color_g": 85,
-      "color_r": 100,
+      "color_b": 240,
+      "color_g": 242,
+      "color_r": 242,
       "data1": 56,
       "data2": 250,
       "data3": 280,
@@ -33772,10 +33772,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#64553CFF",
+    "color": "#F2F2F0",
     "color_info": {
       "colors": [
-        "#64553CFF"
+        "#F2F2F0"
       ],
       "pantone": null,
       "pantones": null,
@@ -33800,7 +33800,7 @@
     "series": "PA6 Nylon",
     "sku": "PAN02",
     "title": "PA6 Nylon - White",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -34135,9 +34135,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 70,
-      "color_g": 36,
-      "color_r": 91,
+      "color_b": 32,
+      "color_g": 10,
+      "color_r": 208,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -34157,10 +34157,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#5B2446FF",
+    "color": "#D00A20",
     "color_info": {
       "colors": [
-        "#5B2446FF"
+        "#D00A20"
       ],
       "pantone": null,
       "pantones": null,
@@ -34185,7 +34185,7 @@
     "series": "Fluorescent PLA",
     "sku": "PFL02",
     "title": "Fluorescent PLA - Red",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -35927,9 +35927,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 56,
-      "color_g": 98,
-      "color_r": 77,
+      "color_b": 26,
+      "color_g": 26,
+      "color_r": 26,
       "data1": 56,
       "data2": 210,
       "data3": 240,
@@ -35949,10 +35949,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#4D6238FF",
+    "color": "#1A1A1A",
     "color_info": {
       "colors": [
-        "#4D6238FF"
+        "#1A1A1A"
       ],
       "pantone": null,
       "pantones": null,
@@ -35977,14 +35977,14 @@
     "series": "Standard PEBA",
     "sku": "PEBA02",
     "title": "Standard PEBA - Black",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 115,
-      "color_g": 139,
-      "color_r": 173,
+      "color_b": 74,
+      "color_g": 63,
+      "color_r": 58,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -36004,10 +36004,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#AD8B73FF",
+    "color": "#3A3F4A",
     "color_info": {
       "colors": [
-        "#AD8B73FF"
+        "#3A3F4A"
       ],
       "pantone": null,
       "pantones": null,
@@ -36032,7 +36032,7 @@
     "series": "Graphene-Reinforced Tough PLA",
     "sku": "A302-03",
     "title": "Graphene-Reinforced Tough PLA - Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {
@@ -36257,9 +36257,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 82,
-      "color_g": 100,
-      "color_r": 118,
+      "color_b": 68,
+      "color_g": 61,
+      "color_r": 58,
       "data1": 56,
       "data2": 190,
       "data3": 220,
@@ -36279,10 +36279,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "NEXAFORGE",
-    "color": "#766452FF",
+    "color": "#3A3D44",
     "color_info": {
       "colors": [
-        "#766452FF"
+        "#3A3D44"
       ],
       "pantone": null,
       "pantones": null,
@@ -36307,7 +36307,7 @@
     "series": "Graphene High-Speed Glossy PLA",
     "sku": "A304-02",
     "title": "Graphene High-Speed Glossy PLA - Gray",
-    "updated_at": 1797766540601
+    "updated_at": 1798126793352
   },
   {
     "RFID_Data": {

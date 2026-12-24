@@ -244,18 +244,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Buddy3D",
-    "color": "#5C3A2D",
+    "color": "#5C3A2DFF",
     "color_info": {
       "colors": [
-        "#5C3A2D"
+        "#5C3A2DFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8011",
       "ral_delta_e": 2.2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -271,12 +271,12 @@
     "info3": false,
     "material": "PLA+",
     "measure": "1000 g",
-    "name": "477C",
+    "name": "Dark Brown",
     "product_type": "Filament",
     "series": "PLA+ Skin Tone",
     "sku": "BUD-PLT-477C-1000",
-    "title": "PLA+ Skin Tone - 477C",
-    "updated_at": 1792255083284
+    "title": "PLA+ Skin Tone - Dark Brown",
+    "updated_at": 1798126548983
   },
   {
     "RFID_Data": {
@@ -413,18 +413,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Buddy3D",
-    "color": "#7A4B3A",
+    "color": "#7A4B3AFF",
     "color_info": {
       "colors": [
-        "#7A4B3A"
+        "#7A4B3AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8002",
       "ral_delta_e": 2.2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -440,12 +440,12 @@
     "info3": false,
     "material": "PLA+",
     "measure": "1000 g",
-    "name": "478C",
+    "name": "Brown",
     "product_type": "Filament",
     "series": "PLA+ Skin Tone",
     "sku": "BUD-PLT-478C-1000",
-    "title": "PLA+ Skin Tone - 478C",
-    "updated_at": 1792255088974
+    "title": "PLA+ Skin Tone - Brown",
+    "updated_at": 1798126548983
   },
   {
     "RFID_Data": {
@@ -582,20 +582,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Buddy3D",
-    "color": "#A87B5F",
+    "color": "#A87B5FFF",
     "color_info": {
       "colors": [
-        "#A87B5F"
+        "#A87B5FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1982939120,
@@ -605,12 +605,12 @@
     "info3": false,
     "material": "PLA+",
     "measure": "1000 g",
-    "name": "479C",
+    "name": "Light Brown",
     "product_type": "Filament",
     "series": "PLA+ Skin Tone",
     "sku": "BUD-PLT-479C-1000",
-    "title": "PLA+ Skin Tone - 479C",
-    "updated_at": 1792255157987
+    "title": "PLA+ Skin Tone - Light Brown",
+    "updated_at": 1798126548983
   },
   {
     "RFID_Data": {

@@ -649,20 +649,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#F0F0F0",
+    "color": "#F0F0F0FF",
     "color_info": {
       "colors": [
-        "#F0F0F0"
+        "#F0F0F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 298280541,
@@ -672,12 +672,12 @@
     "info3": false,
     "material": "PVA",
     "measure": "1000 g",
-    "name": "PVA 1KG",
+    "name": "WHITE",
     "product_type": "Filament",
     "series": "PVA",
     "sku": "YXP-pva-1kg",
-    "title": "PVA - PVA 1KG",
-    "updated_at": 1793543438029
+    "title": "PVA - WHITE",
+    "updated_at": 1798126458372
   },
   {
     "RFID_Data": {
@@ -704,18 +704,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -731,12 +731,12 @@
     "info3": false,
     "material": "ABS-CF",
     "measure": "1000 g",
-    "name": "ABS CF",
+    "name": "CF",
     "product_type": "Filament",
     "series": "ABS Technical",
     "sku": "YXP-abs-cf-1kg",
-    "title": "ABS Technical - ABS CF",
-    "updated_at": 1793544243153
+    "title": "ABS Technical - CF",
+    "updated_at": 1798126273246
   },
   {
     "RFID_Data": {
@@ -1325,18 +1325,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1352,12 +1352,12 @@
     "info3": false,
     "material": "PA6-CF",
     "measure": "1000 g",
-    "name": "PA6 CF BLACK 1KG",
+    "name": "BLACK",
     "product_type": "Filament",
     "series": "PA6-CF",
     "sku": "YXP-nylon-pa6-cf-black",
-    "title": "PA6-CF - PA6 CF BLACK 1KG",
-    "updated_at": 1793544354025
+    "title": "PA6-CF - BLACK",
+    "updated_at": 1798125888722
   },
   {
     "RFID_Data": {
@@ -1494,18 +1494,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1521,12 +1521,12 @@
     "info3": false,
     "material": "PA6-GF",
     "measure": "1000 g",
-    "name": "PA6-GF BLACK",
+    "name": "BLACK",
     "product_type": "Filament",
     "series": "PA6-GF",
     "sku": "YXP-pa6-gf-black",
-    "title": "PA6-GF - PA6-GF BLACK",
-    "updated_at": 1793543462963
+    "title": "PA6-GF - BLACK",
+    "updated_at": 1798125888722
   },
   {
     "RFID_Data": {
@@ -1950,18 +1950,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1977,12 +1977,12 @@
     "info3": false,
     "material": "ABS",
     "measure": "1000 g",
-    "name": "ABS ENHANCED",
+    "name": "ENHANCED",
     "product_type": "Filament",
     "series": "ABS Technical",
     "sku": "YXP-abs-enhanced",
-    "title": "ABS Technical - ABS ENHANCED",
-    "updated_at": 1793544228557
+    "title": "ABS Technical - ENHANCED",
+    "updated_at": 1798126273246
   },
   {
     "RFID_Data": {
@@ -2237,20 +2237,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#F4F1EA",
+    "color": "#F4F1EAFF",
     "color_info": {
       "colors": [
-        "#F4F1EA"
+        "#F4F1EAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 872537839,
@@ -2260,12 +2260,12 @@
     "info3": false,
     "material": "PA6-GF",
     "measure": "1000 g",
-    "name": "PA6-GF NATURE WHITE",
+    "name": "NATURE WHITE",
     "product_type": "Filament",
     "series": "PA6-GF",
     "sku": "YXP-nylon-pa6-gf-white",
-    "title": "PA6-GF - PA6-GF NATURE WHITE",
-    "updated_at": 1793544323855
+    "title": "PA6-GF - NATURE WHITE",
+    "updated_at": 1798125888722
   },
   {
     "RFID_Data": {
@@ -2402,18 +2402,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#8E8E8E",
+    "color": "#8E8E8EFF",
     "color_info": {
       "colors": [
-        "#8E8E8E"
+        "#8E8E8EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9007",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2429,12 +2429,12 @@
     "info3": false,
     "material": "PA6-GF",
     "measure": "1000 g",
-    "name": "PA6-GF GREY",
+    "name": "GREY",
     "product_type": "Filament",
     "series": "PA6-GF",
     "sku": "YXP-nylon-pa6-grey",
-    "title": "PA6-GF - PA6-GF GREY",
-    "updated_at": 1793544293308
+    "title": "PA6-GF - GREY",
+    "updated_at": 1798125888722
   },
   {
     "RFID_Data": {
@@ -2626,18 +2626,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2653,12 +2653,12 @@
     "info3": false,
     "material": "PC-CF",
     "measure": "1000 g",
-    "name": "PC-CF",
+    "name": "BLACK",
     "product_type": "Filament",
     "series": "PC-CF",
     "sku": "YXP-pc-cf",
-    "title": "PC-CF - PC-CF",
-    "updated_at": 1793542035412
+    "title": "PC-CF - BLACK",
+    "updated_at": 1798126458372
   },
   {
     "RFID_Data": {
@@ -3353,20 +3353,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#F0F0F0",
+    "color": "#F0F0F0FF",
     "color_info": {
       "colors": [
-        "#F0F0F0"
+        "#F0F0F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1491477474,
@@ -3376,12 +3376,12 @@
     "info3": false,
     "material": "HIPS",
     "measure": "1000 g",
-    "name": "HIPS",
+    "name": "WHITE",
     "product_type": "Filament",
     "series": "HIPS",
     "sku": "YXP-abs-support-black",
-    "title": "HIPS - HIPS",
-    "updated_at": 1793543271858
+    "title": "HIPS - WHITE",
+    "updated_at": 1798126458372
   },
   {
     "RFID_Data": {
@@ -3467,18 +3467,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3494,12 +3494,12 @@
     "info3": false,
     "material": "PA12-CF",
     "measure": "500 g",
-    "name": "PA12 CF 500G",
+    "name": "BLACK",
     "product_type": "Filament",
     "series": "PA12-CF",
     "sku": "YXP-pa12-cf-500g",
-    "title": "PA12-CF - PA12 CF 500G",
-    "updated_at": 1793543504761
+    "title": "PA12-CF - BLACK",
+    "updated_at": 1798126458372
   },
   {
     "RFID_Data": {
@@ -4870,18 +4870,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4897,12 +4897,12 @@
     "info3": false,
     "material": "ABS",
     "measure": "1000 g",
-    "name": "ABS ESD",
+    "name": "ESD",
     "product_type": "Filament",
     "series": "ABS Technical",
     "sku": "YXP-abs-esd-black",
-    "title": "ABS Technical - ABS ESD",
-    "updated_at": 1793544182164
+    "title": "ABS Technical - ESD",
+    "updated_at": 1798126273246
   },
   {
     "RFID_Data": {
@@ -5263,18 +5263,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5290,12 +5290,12 @@
     "info3": false,
     "material": "PA6-CF",
     "measure": "500 g",
-    "name": "PA6 CF BLACK 500G",
+    "name": "BLACK",
     "product_type": "Filament",
     "series": "PA6-CF",
     "sku": "YXP-nylon-pa6-cf-black-500g",
-    "title": "PA6-CF - PA6 CF BLACK 500G",
-    "updated_at": 1793544368925
+    "title": "PA6-CF - BLACK",
+    "updated_at": 1798125888722
   },
   {
     "RFID_Data": {
@@ -6108,18 +6108,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6135,12 +6135,12 @@
     "info3": false,
     "material": "ABS",
     "measure": "1000 g",
-    "name": "ABS CONDUCTIVE",
+    "name": "CONDUCTIVE",
     "product_type": "Filament",
     "series": "ABS Technical",
     "sku": "YXP-abs-pa6-cf-50g",
-    "title": "ABS Technical - ABS CONDUCTIVE",
-    "updated_at": 1793544198367
+    "title": "ABS Technical - CONDUCTIVE",
+    "updated_at": 1798126273246
   },
   {
     "RFID_Data": {
@@ -7012,20 +7012,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#B8B8B8",
+    "color": "#B8B8B8FF",
     "color_info": {
       "colors": [
-        "#B8B8B8"
+        "#B8B8B8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3273894558,
@@ -7035,12 +7035,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "MARBLE PLA",
+    "name": "MARBLE",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "YXP-pla-filament-63121",
-    "title": "PLA - MARBLE PLA",
-    "updated_at": 1793543049806
+    "title": "PLA - MARBLE",
+    "updated_at": 1798125888722
   },
   {
     "RFID_Data": {
@@ -7067,20 +7067,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#C8B89A",
+    "color": "#C8B89AFF",
     "color_info": {
       "colors": [
-        "#C8B89A"
+        "#C8B89AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3289628004,
@@ -7090,12 +7090,12 @@
     "info3": false,
     "material": "PPS",
     "measure": "1000 g",
-    "name": "PPS",
+    "name": "BEIGE",
     "product_type": "Filament",
     "series": "PPS",
     "sku": "YXP-pps-1kg",
-    "title": "PPS - PPS",
-    "updated_at": 1793544398363
+    "title": "PPS - BEIGE",
+    "updated_at": 1798126458372
   },
   {
     "RFID_Data": {
@@ -7515,18 +7515,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#1A1A1A",
+    "color": "#1A1A1AFF",
     "color_info": {
       "colors": [
-        "#1A1A1A"
+        "#1A1A1AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8022",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7542,12 +7542,12 @@
     "info3": false,
     "material": "ABS",
     "measure": "1000 g",
-    "name": "ABS FLAME-RETARDANT",
+    "name": "FLAME-RETARDANT",
     "product_type": "Filament",
     "series": "ABS Technical",
     "sku": "YXP-abs-fireproof",
-    "title": "ABS Technical - ABS FLAME-RETARDANT",
-    "updated_at": 1793544213327
+    "title": "ABS Technical - FLAME-RETARDANT",
+    "updated_at": 1798126273246
   },
   {
     "RFID_Data": {
@@ -8077,20 +8077,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "YXPOLYER",
-    "color": "#F0F0F0",
+    "color": "#F0F0F0FF",
     "color_info": {
       "colors": [
-        "#F0F0F0"
+        "#F0F0F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4119325536,
@@ -8100,12 +8100,12 @@
     "info3": false,
     "material": "PVA",
     "measure": "500 g",
-    "name": "PVA 500G",
+    "name": "WHITE",
     "product_type": "Filament",
     "series": "PVA",
     "sku": "YXP-pva-500g",
-    "title": "PVA - PVA 500G",
-    "updated_at": 1793543423026
+    "title": "PVA - WHITE",
+    "updated_at": 1798126458372
   },
   {
     "RFID_Data": {

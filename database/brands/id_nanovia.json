@@ -30,14 +30,14 @@
         "#F0E9E5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1363759,
@@ -52,7 +52,7 @@
     "series": "PETG",
     "sku": "376034597268",
     "title": "PETG - ESD",
-    "updated_at": 1788429193389
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -85,12 +85,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -111,7 +111,7 @@
     "series": "PA",
     "sku": "376034597101",
     "title": "PA - Rail Black",
-    "updated_at": 1763042440653
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -144,12 +144,12 @@
         "#D8D9D3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9018",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -170,7 +170,7 @@
     "series": "PC",
     "sku": "376004456810",
     "title": "PC - V0 White",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -203,14 +203,14 @@
         "#DCD9D6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 29937754,
@@ -225,7 +225,7 @@
     "series": "PETG",
     "sku": "376034597303",
     "title": "PETG - White",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -258,14 +258,14 @@
         "#C3C3C3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 34667154,
@@ -280,7 +280,7 @@
     "series": "PC",
     "sku": "376004456391",
     "title": "PC - V0 Native",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -307,20 +307,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Nanovia",
-    "color": "#CAAA93",
+    "color": "#CAAA93FF",
     "color_info": {
       "colors": [
-        "#CAAA93"
+        "#CAAA93FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 38519059,
@@ -335,7 +335,7 @@
     "series": "PLA",
     "sku": "376034597212",
     "title": "PLA - Wood",
-    "updated_at": 1792797672186
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -368,12 +368,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -394,7 +394,7 @@
     "series": "Flexibles",
     "sku": "376034597244",
     "title": "Flexibles - Flex B4C",
-    "updated_at": 1763048230079
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -427,14 +427,14 @@
         "#DDD8D1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 76886816,
@@ -449,7 +449,7 @@
     "series": "Flexibles",
     "sku": "376034597435",
     "title": "Flexibles - Flex V0",
-    "updated_at": 1763048394716
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -482,12 +482,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -503,12 +503,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456934",
-    "title": "PLA - EF Black",
-    "updated_at": 1763046151571
+    "title": "PLA - Black",
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -541,12 +541,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -567,7 +567,7 @@
     "series": "PA",
     "sku": "376034597100",
     "title": "PA - Rail Black",
-    "updated_at": 1788427822412
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -600,14 +600,14 @@
         "#CFC39DFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 211492407,
@@ -617,12 +617,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "750 g",
-    "name": "EF Natif",
+    "name": "Natif",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456837",
-    "title": "ABS - EF Natif",
-    "updated_at": 1763041509668
+    "title": "ABS - Natif",
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -655,14 +655,14 @@
         "#C5B6A7FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 213835933,
@@ -677,7 +677,7 @@
     "series": "Flexibles",
     "sku": "376034597258",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -710,14 +710,14 @@
         "#C7C1C1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 228148287,
@@ -732,7 +732,7 @@
     "series": "PETG",
     "sku": "376034597307",
     "title": "PETG - Native",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -765,12 +765,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -786,12 +786,12 @@
     "info3": false,
     "material": "PA6-CF",
     "measure": "500 g",
-    "name": "CF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PA",
     "sku": "376004456620",
-    "title": "PA - CF Black",
-    "updated_at": 1763042684694
+    "title": "PA - Black",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -824,12 +824,12 @@
         "#B6B8ABFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7032",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -845,12 +845,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "2000 g",
-    "name": "ABS V0",
+    "name": "V0",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376004456527",
-    "title": "PC - ABS V0",
-    "updated_at": 1788428000078
+    "title": "PC - V0",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -883,14 +883,14 @@
         "#278AC1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 275760262,
@@ -905,7 +905,7 @@
     "series": "PETG",
     "sku": "376034597319",
     "title": "PETG - Blue",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -938,12 +938,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -959,12 +959,12 @@
     "info3": false,
     "material": "ABS-AF",
     "measure": "2000 g",
-    "name": "AF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456565",
-    "title": "ABS - AF Black",
-    "updated_at": 1788430606010
+    "title": "ABS - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -997,12 +997,12 @@
         "#F7F6F3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9003",
       "ral_delta_e": 2.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1018,12 +1018,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "750 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597203",
-    "title": "ABS - EF White",
-    "updated_at": 1763041673113
+    "title": "ABS - White",
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -1056,14 +1056,14 @@
         "#E2312FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 347750420,
@@ -1078,7 +1078,7 @@
     "series": "PETG",
     "sku": "376034597316",
     "title": "PETG - Red",
-    "updated_at": 1763045137467
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -1111,12 +1111,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1135,9 +1135,9 @@
     "name": "CF",
     "product_type": "Filament",
     "series": "PETG",
-    "sku": null,
+    "sku": "",
     "title": "PETG - CF",
-    "updated_at": 1763045410863
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -1170,12 +1170,12 @@
         "#EF7208FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2011",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1196,7 +1196,7 @@
     "series": "PETG",
     "sku": "376034597327",
     "title": "PETG - Orange",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -1229,12 +1229,12 @@
         "#EE7D10FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2011",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1250,12 +1250,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Orange",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597289",
-    "title": "PLA - EF Orange",
-    "updated_at": 1763046936892
+    "title": "PLA - Orange",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -1288,14 +1288,14 @@
         "#D61C2CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 395379249,
@@ -1305,12 +1305,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Red",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597277",
-    "title": "PLA - EF Red",
-    "updated_at": 1785624965063
+    "title": "PLA - Red",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -1343,14 +1343,14 @@
         "#665044FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 410416335,
@@ -1365,7 +1365,7 @@
     "series": "PLA",
     "sku": "376004456595",
     "title": "PLA - Lin Natif",
-    "updated_at": 1788426447500
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -1398,12 +1398,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1419,12 +1419,12 @@
     "info3": false,
     "material": "ABS-AF",
     "measure": "2000 g",
-    "name": "AF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456497",
-    "title": "ABS - AF Black",
-    "updated_at": 1788430606010
+    "title": "ABS - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -1457,12 +1457,12 @@
         "#0F1114FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 1.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1478,12 +1478,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "2000 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597018",
-    "title": "ABS - EF Black",
-    "updated_at": 1788427564382
+    "title": "ABS - Black",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -1516,14 +1516,14 @@
         "#176846FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 430389888,
@@ -1533,12 +1533,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Green",
+    "name": "Green",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597285",
-    "title": "PLA - EF Green",
-    "updated_at": 1763047192018
+    "title": "PLA - Green",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -1571,12 +1571,12 @@
         "#CCCDC7FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9018",
       "ral_delta_e": 1.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1592,12 +1592,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "500 g",
-    "name": "TPU 70D Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "Flexibles",
     "sku": "376004456383",
-    "title": "Flexibles - TPU 70D Native",
-    "updated_at": 1763049383039
+    "title": "Flexibles - Native",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -1630,14 +1630,14 @@
         "#79787CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 472590799,
@@ -1652,7 +1652,7 @@
     "series": "PETG",
     "sku": "376034597330",
     "title": "PETG - Grey",
-    "updated_at": 1763044719006
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -1685,14 +1685,14 @@
         "#E4E4E0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 485340852,
@@ -1707,7 +1707,7 @@
     "series": "PLA",
     "sku": "376034597179",
     "title": "PLA - XRS",
-    "updated_at": 1788426447500
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -1740,12 +1740,12 @@
         "#E8E9E2FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9002",
       "ral_delta_e": 2.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1766,7 +1766,7 @@
     "series": "PLA",
     "sku": "376004456828",
     "title": "PLA - XRS",
-    "updated_at": 1763047786934
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -1799,14 +1799,14 @@
         "#66BCBBFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 589909930,
@@ -1821,7 +1821,7 @@
     "series": "Flexibles",
     "sku": "376034597254",
     "title": "Flexibles - VX Green",
-    "updated_at": 1763048886014
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -1854,12 +1854,12 @@
         "#D0D2CEFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9018",
       "ral_delta_e": 1.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1875,12 +1875,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "500 g",
-    "name": "ABS Rail",
+    "name": "Rail",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376034597084",
-    "title": "PC - ABS Rail",
-    "updated_at": 1788428000078
+    "title": "PC - Rail",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -1913,12 +1913,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1939,7 +1939,7 @@
     "series": "PEKK",
     "sku": "376004456439",
     "title": "PEKK - A-CF",
-    "updated_at": 1788429870823
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -1972,14 +1972,14 @@
         "#C8B8AAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 651772274,
@@ -1994,7 +1994,7 @@
     "series": "Flexibles",
     "sku": "376004456753",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1763049060161
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -2027,12 +2027,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2048,12 +2048,12 @@
     "info3": false,
     "material": "PA6-CF",
     "measure": "500 g",
-    "name": "CF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PA",
     "sku": "376004456607",
-    "title": "PA - CF Black",
-    "updated_at": 1763042650063
+    "title": "PA - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -2086,14 +2086,14 @@
         "#B0AEAFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 692210947,
@@ -2103,12 +2103,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Gray",
+    "name": "Gray",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597295",
-    "title": "PLA - EF Gray",
-    "updated_at": 1788426447500
+    "title": "PLA - Gray",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -2141,12 +2141,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2167,7 +2167,7 @@
     "series": "Flexibles",
     "sku": "376004456755",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1763049019416
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -2200,12 +2200,12 @@
         "#C21323FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 3020",
       "ral_delta_e": 1.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2221,12 +2221,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Red",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597278",
-    "title": "PLA - EF Red",
-    "updated_at": 1785624965063
+    "title": "PLA - Red",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -2259,14 +2259,14 @@
         "#A8A5A1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 722319285,
@@ -2276,12 +2276,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Gray",
+    "name": "Gray",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597230",
-    "title": "PLA - EF Gray",
-    "updated_at": 1763046698901
+    "title": "PLA - Gray",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -2314,12 +2314,12 @@
         "#F8F7F3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9003",
       "ral_delta_e": 2.4,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2340,7 +2340,7 @@
     "series": "HIPS",
     "sku": "376034597210",
     "title": "HIPS - White",
-    "updated_at": 1762506651131
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -2373,14 +2373,14 @@
         "#61B7B4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 772714726,
@@ -2395,7 +2395,7 @@
     "series": "Flexibles",
     "sku": "376034597250",
     "title": "Flexibles - VX Green",
-    "updated_at": 1762946467792
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -2428,12 +2428,12 @@
         "#1470ADFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5015",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2454,7 +2454,7 @@
     "series": "PA",
     "sku": "376004456660",
     "title": "PA - Food Industry Blue",
-    "updated_at": 1788427822412
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -2487,14 +2487,14 @@
         "#CA9F5CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 796304632,
@@ -2509,7 +2509,7 @@
     "series": "PEI",
     "sku": "376004456359",
     "title": "PEI - Ultem 1010",
-    "updated_at": 1788428432165
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -2542,12 +2542,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2568,7 +2568,7 @@
     "series": "Flexibles",
     "sku": "376004456328",
     "title": "Flexibles - VX Black",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -2601,14 +2601,14 @@
         "#66BDBBFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 821862977,
@@ -2623,7 +2623,7 @@
     "series": "Flexibles",
     "sku": "376034597255",
     "title": "Flexibles - VX Green",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -2656,12 +2656,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2682,7 +2682,7 @@
     "series": "ASA",
     "sku": "376034597208",
     "title": "ASA - Black",
-    "updated_at": 1763042254215
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -2715,12 +2715,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2741,7 +2741,7 @@
     "series": "PEI",
     "sku": "376004456553",
     "title": "PEI - CF Ultem 1010",
-    "updated_at": 1788428432165
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -2774,12 +2774,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2795,12 +2795,12 @@
     "info3": false,
     "material": "ABS-AF",
     "measure": "500 g",
-    "name": "AF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456494",
-    "title": "ABS - AF Black",
-    "updated_at": 1788430606010
+    "title": "ABS - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -2833,12 +2833,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2859,7 +2859,7 @@
     "series": "PA",
     "sku": "376004456578",
     "title": "PA - PA-6 CF",
-    "updated_at": 1788429733266
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -2892,14 +2892,14 @@
         "#327049FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 857183859,
@@ -2914,7 +2914,7 @@
     "series": "PETG",
     "sku": "376034597321",
     "title": "PETG - Green",
-    "updated_at": 1763045214511
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -2947,12 +2947,12 @@
         "#E7B611FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1012",
       "ral_delta_e": 2.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -2968,12 +2968,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Yellow",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597276",
-    "title": "PLA - EF Yellow",
-    "updated_at": 1788426447500
+    "title": "PLA - Yellow",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -3006,12 +3006,12 @@
         "#F3F2E9FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9010",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3027,12 +3027,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "750 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456488",
-    "title": "ABS - EF White",
-    "updated_at": 1763041840026
+    "title": "ABS - White",
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -3065,14 +3065,14 @@
         "#3B9796FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 905663809,
@@ -3087,7 +3087,7 @@
     "series": "PLA",
     "sku": "376034597274",
     "title": "PLA - VX",
-    "updated_at": 1788426447500
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -3120,12 +3120,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3146,7 +3146,7 @@
     "series": "PC",
     "sku": "376004456550",
     "title": "PC - CF Black",
-    "updated_at": 1763042743575
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -3179,12 +3179,12 @@
         "#DDDED8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9002",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3205,7 +3205,7 @@
     "series": "PC",
     "sku": "376004456450",
     "title": "PC - V0 White",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -3238,14 +3238,14 @@
         "#D2D0C3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 920888953,
@@ -3255,12 +3255,12 @@
     "info3": false,
     "material": "PA6",
     "measure": "500 g",
-    "name": "PA-6 Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "PA",
     "sku": "376004456756",
-    "title": "PA - PA-6 Native",
-    "updated_at": 1763042542119
+    "title": "PA - Native",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -3293,12 +3293,12 @@
         "#F8F6F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9003",
       "ral_delta_e": 2.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3314,12 +3314,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597206",
-    "title": "PLA - EF White",
-    "updated_at": 1763046087656
+    "title": "PLA - White",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -3352,14 +3352,14 @@
         "#F7F5F3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 957524304,
@@ -3374,7 +3374,7 @@
     "series": "HIPS",
     "sku": "376034597211",
     "title": "HIPS - White",
-    "updated_at": 1762506706680
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -3407,12 +3407,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3433,7 +3433,7 @@
     "series": "PEKK",
     "sku": "376004456440",
     "title": "PEKK - A-CF",
-    "updated_at": 1788429870823
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -3466,12 +3466,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3492,7 +3492,7 @@
     "series": "PLA",
     "sku": "376004456595",
     "title": "PLA - Flax Black",
-    "updated_at": 1785624965063
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -3525,14 +3525,14 @@
         "#D9D5D0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1020917391,
@@ -3547,7 +3547,7 @@
     "series": "PC",
     "sku": "376034597263",
     "title": "PC - PTFE",
-    "updated_at": 1788430811016
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -3580,14 +3580,14 @@
         "#2389BFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1029723473,
@@ -3602,7 +3602,7 @@
     "series": "PETG",
     "sku": "376034597317",
     "title": "PETG - Blue",
-    "updated_at": 1763044549926
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -3635,12 +3635,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3661,7 +3661,7 @@
     "series": "PETG",
     "sku": "1036763491",
     "title": "PETG - CF",
-    "updated_at": 1763045463261
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -3694,12 +3694,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3720,7 +3720,7 @@
     "series": "PETG",
     "sku": "376034597300",
     "title": "PETG - Black",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -3753,12 +3753,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3779,7 +3779,7 @@
     "series": "PEI",
     "sku": "376034597264",
     "title": "PEI - CF Ultem 1010",
-    "updated_at": 1788428432165
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -3812,12 +3812,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3833,12 +3833,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "37600445627",
-    "title": "PLA - EF Black",
-    "updated_at": 1788426447500
+    "title": "PLA - Black",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -3871,12 +3871,12 @@
         "#D2D3CFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7047",
       "ral_delta_e": 1.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3892,12 +3892,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "2000 g",
-    "name": "ABS Rail",
+    "name": "Rail",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376034597062",
-    "title": "PC - ABS Rail",
-    "updated_at": 1788428000078
+    "title": "PC - Rail",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -3930,14 +3930,14 @@
         "#FFD72FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1086165915,
@@ -3952,7 +3952,7 @@
     "series": "PETG",
     "sku": "376034597310",
     "title": "PETG - Yellow",
-    "updated_at": 1763044838509
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -3985,14 +3985,14 @@
         "#E2DEDBFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1101729979,
@@ -4007,7 +4007,7 @@
     "series": "PETG",
     "sku": "376034597266",
     "title": "PETG - ESD",
-    "updated_at": 1763045553298
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -4040,12 +4040,12 @@
         "#D4D4CAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9002",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4061,12 +4061,12 @@
     "info3": false,
     "material": "PA6",
     "measure": "2000 g",
-    "name": "PA-6 Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "PA",
     "sku": "376004456706",
-    "title": "PA - PA-6 Native",
-    "updated_at": 1788430713686
+    "title": "PA - Native",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -4099,12 +4099,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4125,7 +4125,7 @@
     "series": "PP",
     "sku": "376034597106",
     "title": "PP - CF",
-    "updated_at": 1788430415078
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -4158,12 +4158,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4184,7 +4184,7 @@
     "series": "PETG",
     "sku": "376034597298",
     "title": "PETG - Black",
-    "updated_at": 1763044476839
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -4211,18 +4211,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Nanovia",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4243,7 +4243,7 @@
     "series": "Flexibles",
     "sku": "376004456326",
     "title": "Flexibles - VX Black",
-    "updated_at": 1786711973093
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -4276,12 +4276,12 @@
         "#EB8B13FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1007",
       "ral_delta_e": 1.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4297,12 +4297,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Orange",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597290",
-    "title": "PLA - EF Orange",
-    "updated_at": 1763046982895
+    "title": "PLA - Orange",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -4335,12 +4335,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4356,12 +4356,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456657",
-    "title": "PLA - EF Black",
-    "updated_at": 1763046207359
+    "title": "PLA - Black",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -4394,12 +4394,12 @@
         "#2287BFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5012",
       "ral_delta_e": 2.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4420,7 +4420,7 @@
     "series": "PETG",
     "sku": "376034597318",
     "title": "PETG - Blue",
-    "updated_at": 1763044600322
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -4453,12 +4453,12 @@
         "#0A528AFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5017",
       "ral_delta_e": 1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4474,12 +4474,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Blue",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597283",
-    "title": "PLA - EF Blue",
-    "updated_at": 1788426447500
+    "title": "PLA - Blue",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -4512,12 +4512,12 @@
         "#C70B21FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 3020",
       "ral_delta_e": 1.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4533,12 +4533,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Red",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597280",
-    "title": "PLA - EF Red",
-    "updated_at": 1788426447500
+    "title": "PLA - Red",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -4571,14 +4571,14 @@
         "#FFD72FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1447726375,
@@ -4593,7 +4593,7 @@
     "series": "PETG",
     "sku": "376034597309",
     "title": "PETG - Yellow",
-    "updated_at": 1763044797700
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -4626,12 +4626,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4652,7 +4652,7 @@
     "series": "PEKK",
     "sku": "376034597224",
     "title": "PEKK - A-CF",
-    "updated_at": 1788429870823
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -4685,14 +4685,14 @@
         "#BEB7AEFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1478976148,
@@ -4702,12 +4702,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456580",
-    "title": "PLA - EF Native",
-    "updated_at": 1788426447500
+    "title": "PLA - Native",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -4740,12 +4740,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4761,12 +4761,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "2000 g",
-    "name": "TPU 70D Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "Flexibles",
     "sku": "376034597039",
-    "title": "Flexibles - TPU 70D Black",
-    "updated_at": 1788428239886
+    "title": "Flexibles - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -4799,12 +4799,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4825,7 +4825,7 @@
     "series": "PC",
     "sku": "376034597114",
     "title": "PC - CF Black",
-    "updated_at": 1763042771596
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -4858,14 +4858,14 @@
         "#DDD9D6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1500447914,
@@ -4880,7 +4880,7 @@
     "series": "PETG",
     "sku": "376034597301",
     "title": "PETG - White",
-    "updated_at": 1763044316856
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -4913,12 +4913,12 @@
         "#B6B8ABFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7032",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -4934,12 +4934,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "500 g",
-    "name": "ABS V0",
+    "name": "V0",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376004456663",
-    "title": "PC - ABS V0",
-    "updated_at": 1788428000078
+    "title": "PC - V0",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -4972,14 +4972,14 @@
         "#B8A794FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1507856009,
@@ -4994,7 +4994,7 @@
     "series": "Flexibles",
     "sku": "376034597042",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -5027,14 +5027,14 @@
         "#FFD52EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1525058185,
@@ -5049,7 +5049,7 @@
     "series": "PETG",
     "sku": "376034597311",
     "title": "PETG - Yellow",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -5082,12 +5082,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5103,12 +5103,12 @@
     "info3": false,
     "material": "ABS-CF",
     "measure": "2000 g",
-    "name": "CF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456601",
-    "title": "ABS - CF Black",
-    "updated_at": 1788430921971
+    "title": "ABS - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -5141,12 +5141,12 @@
         "#E1E0DAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9002",
       "ral_delta_e": 2.4,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5167,7 +5167,7 @@
     "series": "PC",
     "sku": "376034597251",
     "title": "PC - V0 White",
-    "updated_at": 1763042946259
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -5200,12 +5200,12 @@
         "#C8BB93FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1000",
       "ral_delta_e": 3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5221,12 +5221,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "2000 g",
-    "name": "EF Natif",
+    "name": "Natif",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456392",
-    "title": "ABS - EF Natif",
-    "updated_at": 1788427564382
+    "title": "ABS - Natif",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -5259,14 +5259,14 @@
         "#E9E2D8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1570546321,
@@ -5281,7 +5281,7 @@
     "series": "Flexibles",
     "sku": "376004456639",
     "title": "Flexibles - TPE 22D",
-    "updated_at": 1763049328061
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -5314,14 +5314,14 @@
         "#C59C58FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1573254327,
@@ -5336,7 +5336,7 @@
     "series": "PEI",
     "sku": "376004456438",
     "title": "PEI - Ultem 1010",
-    "updated_at": 1763043973306
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -5369,12 +5369,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5395,7 +5395,7 @@
     "series": "PA",
     "sku": "376034597099",
     "title": "PA - Rail Black",
-    "updated_at": 1763042373757
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -5428,12 +5428,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5454,7 +5454,7 @@
     "series": "PETG",
     "sku": "376034597297",
     "title": "PETG - Black",
-    "updated_at": 1763044434154
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -5487,12 +5487,12 @@
         "#FAF8F4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9003",
       "ral_delta_e": 2.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5508,12 +5508,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "2000 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456989",
-    "title": "ABS - EF White",
-    "updated_at": 1788427564382
+    "title": "ABS - White",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -5546,14 +5546,14 @@
         "#C29952FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1671090483,
@@ -5568,7 +5568,7 @@
     "series": "PEI",
     "sku": "376004456882",
     "title": "PEI - Ultem 1010",
-    "updated_at": 1788428432165
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -5601,14 +5601,14 @@
         "#D6D5CFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1684841658,
@@ -5623,7 +5623,7 @@
     "series": "PETG",
     "sku": "376034597201",
     "title": "PETG - GF UV",
-    "updated_at": 1763045748260
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -5656,12 +5656,12 @@
         "#070608FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 0.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5677,12 +5677,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "750 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597205",
-    "title": "ABS - EF Black",
-    "updated_at": 1763041894011
+    "title": "ABS - Black",
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -5715,14 +5715,14 @@
         "#F8F6F5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1702311190,
@@ -5737,7 +5737,7 @@
     "series": "HIPS",
     "sku": "376004456930",
     "title": "HIPS - White",
-    "updated_at": 1788430206467
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -5770,14 +5770,14 @@
         "#DCD8D6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1719717704,
@@ -5792,7 +5792,7 @@
     "series": "PETG",
     "sku": "376034597302",
     "title": "PETG - White",
-    "updated_at": 1763044364998
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -5825,12 +5825,12 @@
         "#CCCDC7FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9018",
       "ral_delta_e": 1.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5846,12 +5846,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "2000 g",
-    "name": "TPU 70D Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "Flexibles",
     "sku": "376034597144",
-    "title": "Flexibles - TPU 70D Native",
-    "updated_at": 1788428239886
+    "title": "Flexibles - Native",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -5884,14 +5884,14 @@
         "#F8F6F5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1749334184,
@@ -5906,7 +5906,7 @@
     "series": "HIPS",
     "sku": "376004456942",
     "title": "HIPS - Nanovia",
-    "updated_at": 1788430206467
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -5939,14 +5939,14 @@
         "#BFB8AFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1757304179,
@@ -5956,12 +5956,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456711",
-    "title": "PLA - EF Native",
-    "updated_at": 1763045926602
+    "title": "PLA - Native",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -5994,12 +5994,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6020,7 +6020,7 @@
     "series": "Flexibles",
     "sku": "376034597134",
     "title": "Flexibles - TPU 70D",
-    "updated_at": 1788428239886
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -6053,14 +6053,14 @@
         "#757478FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1777143959,
@@ -6075,7 +6075,7 @@
     "series": "PETG",
     "sku": "376034597332",
     "title": "PETG - Grey",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -6108,14 +6108,14 @@
         "#146A44FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1802400133,
@@ -6125,12 +6125,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Green",
+    "name": "Green",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597287",
-    "title": "PLA - EF Green",
-    "updated_at": 1788426447500
+    "title": "PLA - Green",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -6163,12 +6163,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6189,7 +6189,7 @@
     "series": "PETG",
     "sku": "376034597299",
     "title": "PETG - Black",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -6222,12 +6222,12 @@
         "#207EBAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5012",
       "ral_delta_e": 1.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6248,7 +6248,7 @@
     "series": "PA",
     "sku": "NAPAFI1050BU",
     "title": "PA - Food Industry Blue",
-    "updated_at": 1763042296424
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -6281,14 +6281,14 @@
         "#CAC8C4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1937408222,
@@ -6303,7 +6303,7 @@
     "series": "PETG",
     "sku": "376034597138",
     "title": "PETG - GF UV",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -6336,14 +6336,14 @@
         "#33704BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1958328714,
@@ -6358,7 +6358,7 @@
     "series": "PETG",
     "sku": "376034597324",
     "title": "PETG - Green",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -6391,12 +6391,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6412,12 +6412,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "500 g",
-    "name": "TPU 70D Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "Flexibles",
     "sku": "376034597037",
-    "title": "Flexibles - TPU 70D Black",
-    "updated_at": 1763049404806
+    "title": "Flexibles - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -6450,14 +6450,14 @@
         "#CAAC96FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1987407252,
@@ -6472,7 +6472,7 @@
     "series": "PLA",
     "sku": "376034597214",
     "title": "PLA - Wood",
-    "updated_at": 1788429475068
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -6505,12 +6505,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6526,12 +6526,12 @@
     "info3": false,
     "material": "ABS-CF",
     "measure": "2000 g",
-    "name": "CF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376004456756",
-    "title": "ABS - CF Black",
-    "updated_at": 1788430921971
+    "title": "ABS - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -6564,14 +6564,14 @@
         "#E0DDDAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2015823891,
@@ -6586,7 +6586,7 @@
     "series": "PETG",
     "sku": "376034597304",
     "title": "PETG - White",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -6619,12 +6619,12 @@
         "#F2F6F3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9003",
       "ral_delta_e": 0.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6640,12 +6640,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597073",
-    "title": "PLA - EF White",
-    "updated_at": 1788426447500
+    "title": "PLA - White",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -6678,14 +6678,14 @@
         "#FFAA2EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2094647426,
@@ -6695,12 +6695,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Orange",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597292",
-    "title": "PLA - EF Orange",
-    "updated_at": 1788426447500
+    "title": "PLA - Orange",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -6733,14 +6733,14 @@
         "#33724FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2111335674,
@@ -6755,7 +6755,7 @@
     "series": "PETG",
     "sku": "376034597322",
     "title": "PETG - Green",
-    "updated_at": 1763045257257
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -6788,12 +6788,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6814,7 +6814,7 @@
     "series": "PC",
     "sku": "376034597110",
     "title": "PC - CF Black",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -6847,14 +6847,14 @@
         "#DFDBD9FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2149245880,
@@ -6869,7 +6869,7 @@
     "series": "PETG",
     "sku": "376034597227",
     "title": "PETG - ESD",
-    "updated_at": 1788429193389
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -6902,12 +6902,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -6928,7 +6928,7 @@
     "series": "ASA",
     "sku": "376004456525",
     "title": "ASA - Black",
-    "updated_at": 1788430335790
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -6961,14 +6961,14 @@
         "#D5D4CEFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2219845790,
@@ -6983,7 +6983,7 @@
     "series": "PETG",
     "sku": "376034597140",
     "title": "PETG - GF UV",
-    "updated_at": 1763045698618
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -7016,14 +7016,14 @@
         "#EBEAE6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2233643195,
@@ -7038,7 +7038,7 @@
     "series": "PLA",
     "sku": "376004456712",
     "title": "PLA - XRS",
-    "updated_at": 1763047819671
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -7071,14 +7071,14 @@
         "#24704BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2239372200,
@@ -7088,12 +7088,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Green",
+    "name": "Green",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597288",
-    "title": "PLA - EF Green",
-    "updated_at": 1788426447500
+    "title": "PLA - Green",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -7126,12 +7126,12 @@
         "#1775B3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5015",
       "ral_delta_e": 1.4,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7152,7 +7152,7 @@
     "series": "PA",
     "sku": "376034597361",
     "title": "PA - Food Industry Blue",
-    "updated_at": 1763042424208
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -7185,14 +7185,14 @@
         "#61B7B4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2265589615,
@@ -7207,7 +7207,7 @@
     "series": "Flexibles",
     "sku": "376034597256",
     "title": "Flexibles - VX Green",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -7240,12 +7240,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7266,7 +7266,7 @@
     "series": "Flexibles",
     "sku": "376034597185",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -7299,14 +7299,14 @@
         "#192029FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2280372385,
@@ -7321,7 +7321,7 @@
     "series": "PA",
     "sku": "376034597102",
     "title": "PA - Rail Black",
-    "updated_at": 1788427822412
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -7354,12 +7354,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7375,12 +7375,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456652",
-    "title": "PLA - EF Black",
-    "updated_at": 1788426447500
+    "title": "PLA - Black",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -7413,14 +7413,14 @@
         "#BFB8AFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2295521021,
@@ -7430,12 +7430,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456834",
-    "title": "PLA - EF Native",
-    "updated_at": 1763045983697
+    "title": "PLA - Native",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -7468,12 +7468,12 @@
         "#D6D7D3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9018",
       "ral_delta_e": 2.2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7489,12 +7489,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "500 g",
-    "name": "ABS Rail",
+    "name": "Rail",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376034597098",
-    "title": "PC - ABS Rail",
-    "updated_at": 1788428000078
+    "title": "PC - Rail",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -7527,12 +7527,12 @@
         "#EE7009FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2011",
       "ral_delta_e": 2.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7553,7 +7553,7 @@
     "series": "PETG",
     "sku": "376034597326",
     "title": "PETG - Orange",
-    "updated_at": 1763045008965
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -7580,20 +7580,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Nanovia",
-    "color": "#B79A86",
+    "color": "#B79A86FF",
     "color_info": {
       "colors": [
-        "#B79A86"
+        "#B79A86FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2390913922,
@@ -7608,7 +7608,7 @@
     "series": "PLA",
     "sku": "376034597207",
     "title": "PLA - Wood",
-    "updated_at": 1792799187069
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -7641,14 +7641,14 @@
         "#389897FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2434334351,
@@ -7663,7 +7663,7 @@
     "series": "PLA",
     "sku": "376034597272",
     "title": "PLA - VX",
-    "updated_at": 1763047738454
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -7696,12 +7696,12 @@
         "#C5C1B6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7044",
       "ral_delta_e": 2.4,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7717,12 +7717,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456651",
-    "title": "PLA - EF Native",
-    "updated_at": 1788426447500
+    "title": "PLA - Native",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -7755,14 +7755,14 @@
         "#C4B4A3FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2444208852,
@@ -7777,7 +7777,7 @@
     "series": "Flexibles",
     "sku": "376004456854",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1763049175698
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -7810,12 +7810,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7836,7 +7836,7 @@
     "series": "PC",
     "sku": "376004456412",
     "title": "PC - V0 Black",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -7869,14 +7869,14 @@
         "#EAB709FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2539269123,
@@ -7886,12 +7886,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Yellow",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597275",
-    "title": "PLA - EF Yellow",
-    "updated_at": 1763046860763
+    "title": "PLA - Yellow",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -7924,14 +7924,14 @@
         "#DFDBDAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2566157066,
@@ -7946,7 +7946,7 @@
     "series": "PETG",
     "sku": "376034597305",
     "title": "PETG - Native",
-    "updated_at": 1763044179915
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -7979,12 +7979,12 @@
         "#0B0A0EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 0.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8000,12 +8000,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "750 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597204",
-    "title": "ABS - EF Black",
-    "updated_at": 1763041927067
+    "title": "ABS - Black",
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -8038,12 +8038,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8064,7 +8064,7 @@
     "series": "ABS",
     "sku": "376004456541",
     "title": "ABS - ESD Black",
-    "updated_at": 1763042095998
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -8097,12 +8097,12 @@
         "#0C0D11FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 0.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8118,12 +8118,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "2000 g",
-    "name": "EF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597094",
-    "title": "ABS - EF Black",
-    "updated_at": 1788427564382
+    "title": "ABS - Black",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -8156,14 +8156,14 @@
         "#EF3834FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2668495179,
@@ -8178,7 +8178,7 @@
     "series": "PETG",
     "sku": "376034597314",
     "title": "PETG - Red",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -8211,12 +8211,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8237,7 +8237,7 @@
     "series": "Flexibles",
     "sku": "376004456329",
     "title": "Flexibles - VX Black",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -8270,12 +8270,12 @@
         "#F1F1EFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9003",
       "ral_delta_e": 2.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8291,12 +8291,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597270",
-    "title": "PLA - EF White",
-    "updated_at": 1788426447500
+    "title": "PLA - White",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -8329,12 +8329,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8355,7 +8355,7 @@
     "series": "Flexibles",
     "sku": "376034597034",
     "title": "Flexibles - TPU 70D",
-    "updated_at": 1763049475326
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -8388,12 +8388,12 @@
         "#CAA25FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1002",
       "ral_delta_e": 2.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8414,7 +8414,7 @@
     "series": "PEI",
     "sku": "376004456441",
     "title": "PEI - Ultem 1010",
-    "updated_at": 1763044001367
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -8447,12 +8447,12 @@
         "#054980FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5010",
       "ral_delta_e": 2.4,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8468,12 +8468,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Blue",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597284",
-    "title": "PLA - EF Blue",
-    "updated_at": 1788426447500
+    "title": "PLA - Blue",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -8506,12 +8506,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8532,7 +8532,7 @@
     "series": "PEKK",
     "sku": "376034597265",
     "title": "PEKK - A-CF",
-    "updated_at": 1788429870823
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -8565,12 +8565,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8591,7 +8591,7 @@
     "series": "PC",
     "sku": "376034597243",
     "title": "PC - V0 Black",
-    "updated_at": 1763043026964
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -8624,14 +8624,14 @@
         "#ADACAEFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2836149711,
@@ -8641,12 +8641,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Gray",
+    "name": "Gray",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597296",
-    "title": "PLA - EF Gray",
-    "updated_at": 1788426447500
+    "title": "PLA - Gray",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -8679,12 +8679,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8705,7 +8705,7 @@
     "series": "PEI",
     "sku": "376004456536",
     "title": "PEI - CF Ultem 1010",
-    "updated_at": 1788527482707
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -8738,12 +8738,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8764,7 +8764,7 @@
     "series": "PLA",
     "sku": "376004456595",
     "title": "PLA - Flax Black",
-    "updated_at": 1788426447500
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -8797,14 +8797,14 @@
         "#B8B8B8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2885813022,
@@ -8819,7 +8819,7 @@
     "series": "PC",
     "sku": "376004456416",
     "title": "PC - V0 Native",
-    "updated_at": 1763042870098
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -8852,14 +8852,14 @@
         "#34724DFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2886494447,
@@ -8874,7 +8874,7 @@
     "series": "PETG",
     "sku": "376034597323",
     "title": "PETG - Green",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -8907,12 +8907,12 @@
         "#DDDED7FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9002",
       "ral_delta_e": 1.4,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8933,7 +8933,7 @@
     "series": "PC",
     "sku": "376034597029",
     "title": "PC - V0 White",
-    "updated_at": 1763042917200
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -8966,12 +8966,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8992,7 +8992,7 @@
     "series": "ASA",
     "sku": "376034597209",
     "title": "ASA - Black",
-    "updated_at": 1763042219270
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -9025,12 +9025,12 @@
         "#E7E8E2FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9002",
       "ral_delta_e": 2.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9051,7 +9051,7 @@
     "series": "PLA",
     "sku": "376034597132",
     "title": "PLA - XRS",
-    "updated_at": 1788426447500
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -9084,12 +9084,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9105,12 +9105,12 @@
     "info3": false,
     "material": "PA6-CF",
     "measure": "2000 g",
-    "name": "CF Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PA",
     "sku": "376004456343",
-    "title": "PA - CF Black",
-    "updated_at": 1788429733266
+    "title": "PA - Black",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -9143,12 +9143,12 @@
         "#C6B790FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1000",
       "ral_delta_e": 3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9164,12 +9164,12 @@
     "info3": false,
     "material": "ABS",
     "measure": "750 g",
-    "name": "EF Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597236",
-    "title": "ABS - EF Native",
-    "updated_at": 1763039307657
+    "title": "ABS - Native",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -9202,14 +9202,14 @@
         "#D1D0CBFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3029453910,
@@ -9224,7 +9224,7 @@
     "series": "PETG",
     "sku": "376034597269",
     "title": "PETG - GF UV",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -9257,12 +9257,12 @@
         "#2487BEFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5012",
       "ral_delta_e": 2.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9283,7 +9283,7 @@
     "series": "PETG",
     "sku": "376034597320",
     "title": "PETG - Blue",
-    "updated_at": 1788426749307
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -9316,12 +9316,12 @@
         "#DCD6C8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1013",
       "ral_delta_e": 2.4,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9342,7 +9342,7 @@
     "series": "Flexibles",
     "sku": "376004456622",
     "title": "Flexibles - TPE 22D",
-    "updated_at": 1763049295412
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -9375,14 +9375,14 @@
         "#DFDAD4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3107892102,
@@ -9397,7 +9397,7 @@
     "series": "PETG",
     "sku": "376034597306",
     "title": "PETG - Native",
-    "updated_at": 1763044247108
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -9430,12 +9430,12 @@
         "#D5D2CDFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7047",
       "ral_delta_e": 2.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9456,7 +9456,7 @@
     "series": "PC",
     "sku": "376034597182",
     "title": "PC - PTFE",
-    "updated_at": 1788430811016
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -9489,14 +9489,14 @@
         "#F0ECEAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3118906129,
@@ -9511,7 +9511,7 @@
     "series": "PETG",
     "sku": "376034597215",
     "title": "PETG - ESD",
-    "updated_at": 1763045525365
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -9544,12 +9544,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9570,7 +9570,7 @@
     "series": "PP",
     "sku": "376034597104",
     "title": "PP - CF",
-    "updated_at": 1763047873856
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -9603,14 +9603,14 @@
         "#CABD95FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3132826256,
@@ -9620,12 +9620,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "2000 g",
-    "name": "EF Natif",
+    "name": "Natif",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597253",
-    "title": "ABS - EF Natif",
-    "updated_at": 1788427564382
+    "title": "ABS - Natif",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -9652,20 +9652,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Nanovia",
-    "color": "#CEB098",
+    "color": "#CEB098FF",
     "color_info": {
       "colors": [
-        "#CEB098"
+        "#CEB098FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3159051967,
@@ -9680,7 +9680,7 @@
     "series": "PLA",
     "sku": "376034597213",
     "title": "PLA - Wood",
-    "updated_at": 1792799611473
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -9713,14 +9713,14 @@
         "#B9B9B9FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3189773526,
@@ -9735,7 +9735,7 @@
     "series": "PC",
     "sku": "376034597113",
     "title": "PC - V0 Native",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -9768,12 +9768,12 @@
         "#EEF0EFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9003",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9789,12 +9789,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376004456879",
-    "title": "PLA - EF White",
-    "updated_at": 1763046043330
+    "title": "PLA - White",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -9827,12 +9827,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9853,7 +9853,7 @@
     "series": "PP",
     "sku": "376034597105",
     "title": "PP - CF",
-    "updated_at": 1763047915055
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -9886,12 +9886,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9912,7 +9912,7 @@
     "series": "PEI",
     "sku": "376004456535",
     "title": "PEI - CF Ultem 1010",
-    "updated_at": 1788527482707
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -9945,14 +9945,14 @@
         "#6D6C71FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3322603223,
@@ -9967,7 +9967,7 @@
     "series": "PETG",
     "sku": "376034597329",
     "title": "PETG - Grey",
-    "updated_at": 1763044673593
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -10000,12 +10000,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10026,7 +10026,7 @@
     "series": "ASA",
     "sku": "376004456387",
     "title": "ASA - Black",
-    "updated_at": 1788430335790
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -10059,12 +10059,12 @@
         "#E6E0D4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9001",
       "ral_delta_e": 2.9,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10085,7 +10085,7 @@
     "series": "Flexibles",
     "sku": "376004456344",
     "title": "Flexibles - TPE 22D",
-    "updated_at": 1788430505574
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -10177,12 +10177,12 @@
         "#E7E2D8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9001",
       "ral_delta_e": 3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10203,7 +10203,7 @@
     "series": "Flexibles",
     "sku": "376034597063",
     "title": "Flexibles - TPE 22D",
-    "updated_at": 1788430505574
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -10236,12 +10236,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10262,7 +10262,7 @@
     "series": "PETG",
     "sku": "376004456308",
     "title": "PETG - CF",
-    "updated_at": 1788428909591
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -10295,12 +10295,12 @@
         "#C9CAC4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7035",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10316,12 +10316,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "2000 g",
-    "name": "TPU 70D Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "Flexibles",
     "sku": "376034597217",
-    "title": "Flexibles - TPU 70D Native",
-    "updated_at": 1788428239886
+    "title": "Flexibles - Native",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -10354,12 +10354,12 @@
         "#B6B8ABFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7032",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10375,12 +10375,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "500 g",
-    "name": "ABS V0",
+    "name": "V0",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376034597261",
-    "title": "PC - ABS V0",
-    "updated_at": 1788428000078
+    "title": "PC - V0",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -10413,14 +10413,14 @@
         "#EEEDE6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3465326335,
@@ -10430,12 +10430,12 @@
     "info3": false,
     "material": "ABS-GF",
     "measure": "2000 g",
-    "name": "EF White",
+    "name": "White",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "376034597103",
-    "title": "ABS - EF White",
-    "updated_at": 1788427564382
+    "title": "ABS - White",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -10468,12 +10468,12 @@
         "#1870B0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5015",
       "ral_delta_e": 1.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10494,7 +10494,7 @@
     "series": "PA",
     "sku": "376034597121",
     "title": "PA - Food Industry Blue",
-    "updated_at": 1788427822412
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -10527,12 +10527,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10553,7 +10553,7 @@
     "series": "PLA",
     "sku": "376004456595",
     "title": "PLA - Flax Black",
-    "updated_at": 1788426447500
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -10586,14 +10586,14 @@
         "#ACA8A8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3527350380,
@@ -10603,12 +10603,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Gray",
+    "name": "Gray",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597294",
-    "title": "PLA - EF Gray",
-    "updated_at": 1763046749161
+    "title": "PLA - Gray",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -10641,12 +10641,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10667,7 +10667,7 @@
     "series": "PLA",
     "sku": "376004456595",
     "title": "PLA - Flax Black",
-    "updated_at": 1785624965063
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -10700,12 +10700,12 @@
         "#DBD7CBFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9002",
       "ral_delta_e": 2.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10726,7 +10726,7 @@
     "series": "Flexibles",
     "sku": "376034597436",
     "title": "Flexibles - Flex V0",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -10759,14 +10759,14 @@
         "#5AB3AFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3547955592,
@@ -10779,9 +10779,9 @@
     "name": "VX Green",
     "product_type": "Filament",
     "series": "Flexibles",
-    "sku": null,
+    "sku": "",
     "title": "Flexibles - VX Green",
-    "updated_at": 1797766525236
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -10814,14 +10814,14 @@
         "#006136FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3563742817,
@@ -10831,12 +10831,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Green",
+    "name": "Green",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597286",
-    "title": "PLA - EF Green",
-    "updated_at": 1763047243468
+    "title": "PLA - Green",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -10869,12 +10869,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10895,7 +10895,7 @@
     "series": "Flexibles",
     "sku": "",
     "title": "Flexibles - VX Black",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -10928,12 +10928,12 @@
         "#DE9904FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1004",
       "ral_delta_e": 1.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10949,12 +10949,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Yellow",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597484",
-    "title": "PLA - EF Yellow",
-    "updated_at": 1788426447500
+    "title": "PLA - Yellow",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -10987,12 +10987,12 @@
         "#0D5892FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5019",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11008,12 +11008,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Blue",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597282",
-    "title": "PLA - EF Blue",
-    "updated_at": 1763046599666
+    "title": "PLA - Blue",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -11046,14 +11046,14 @@
         "#3C9893FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3622180474,
@@ -11068,7 +11068,7 @@
     "series": "PLA",
     "sku": "376034597273",
     "title": "PLA - VX",
-    "updated_at": 1788426447500
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -11101,12 +11101,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11127,7 +11127,7 @@
     "series": "PP",
     "sku": "376034597107",
     "title": "PP - CF",
-    "updated_at": 1788430415078
+    "updated_at": 1798126035801
   },
   {
     "RFID_Data": {
@@ -11160,14 +11160,14 @@
         "#EE6F08FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3629262007,
@@ -11182,7 +11182,7 @@
     "series": "PETG",
     "sku": "376034597325",
     "title": "PETG - Orange",
-    "updated_at": 1763044900357
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -11215,12 +11215,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11241,7 +11241,7 @@
     "series": "Flexibles",
     "sku": "376034597245",
     "title": "Flexibles - Flex B4C",
-    "updated_at": 1763048245625
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -11274,12 +11274,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11300,7 +11300,7 @@
     "series": "PC",
     "sku": "376034597260",
     "title": "PC - V0 Black",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -11333,12 +11333,12 @@
         "#DD9A02FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1004",
       "ral_delta_e": 1.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11354,12 +11354,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Yellow",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597229",
-    "title": "PLA - EF Yellow",
-    "updated_at": 1763046815610
+    "title": "PLA - Yellow",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -11392,14 +11392,14 @@
         "#DD2A29FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3734725468,
@@ -11414,7 +11414,7 @@
     "series": "PETG",
     "sku": "376034597313",
     "title": "PETG - Red",
-    "updated_at": 1763045073818
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -11447,12 +11447,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11473,7 +11473,7 @@
     "series": "ABS",
     "sku": "376004456501",
     "title": "ABS - ESD Black",
-    "updated_at": 1763042069533
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -11500,18 +11500,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Nanovia",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11532,7 +11532,7 @@
     "series": "Flexibles",
     "sku": "376004456327",
     "title": "Flexibles - VX Black",
-    "updated_at": 1786712766593
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -11565,12 +11565,12 @@
         "#D4D5D0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9018",
       "ral_delta_e": 1.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11586,12 +11586,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "2000 g",
-    "name": "ABS Rail",
+    "name": "Rail",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376034597061",
-    "title": "PC - ABS Rail",
-    "updated_at": 1788428000078
+    "title": "PC - Rail",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -11624,12 +11624,12 @@
         "#EE7108FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2011",
       "ral_delta_e": 2.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11650,7 +11650,7 @@
     "series": "PETG",
     "sku": "376034597328",
     "title": "PETG - Orange",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -11683,14 +11683,14 @@
         "#B5B5B5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3827348426,
@@ -11705,7 +11705,7 @@
     "series": "PC",
     "sku": "376004456732",
     "title": "PC - V0 Native",
-    "updated_at": 1763042830323
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -11738,12 +11738,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11764,7 +11764,7 @@
     "series": "PETG",
     "sku": "376004456309",
     "title": "PETG - CF",
-    "updated_at": 1788428909591
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -11797,12 +11797,12 @@
         "#CACBC5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7035",
       "ral_delta_e": 2.2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11818,12 +11818,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "500 g",
-    "name": "TPU 70D Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "Flexibles",
     "sku": "376034597017",
-    "title": "Flexibles - TPU 70D Native",
-    "updated_at": 1763049456124
+    "title": "Flexibles - Native",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -11856,12 +11856,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11882,7 +11882,7 @@
     "series": "ABS",
     "sku": "376034597238",
     "title": "ABS - ESD Black",
-    "updated_at": 1788428678590
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -11915,14 +11915,14 @@
         "#DC2C27FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3893562761,
@@ -11937,7 +11937,7 @@
     "series": "PETG",
     "sku": "376034597315",
     "title": "PETG - Red",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -11970,14 +11970,14 @@
         "#358E8EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3902287383,
@@ -11992,7 +11992,7 @@
     "series": "PLA",
     "sku": "376034597271",
     "title": "PLA - VX",
-    "updated_at": 1763047640054
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -12025,12 +12025,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12051,7 +12051,7 @@
     "series": "Flexibles",
     "sku": "376004456855",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1797766525236
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -12084,12 +12084,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12110,7 +12110,7 @@
     "series": "Flexibles",
     "sku": "376004456351",
     "title": "Flexibles - ISTROFLEX",
-    "updated_at": 1788427003274
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -12143,12 +12143,12 @@
         "#03427BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5010",
       "ral_delta_e": 1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12164,12 +12164,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "750 g",
-    "name": "EF Blue",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597281",
-    "title": "PLA - EF Blue",
-    "updated_at": 1763046463497
+    "title": "PLA - Blue",
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -12202,12 +12202,12 @@
         "#B5B7AAFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7032",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12223,12 +12223,12 @@
     "info3": false,
     "material": "PC-ABS",
     "measure": "2000 g",
-    "name": "ABS V0",
+    "name": "V0",
     "product_type": "Filament",
     "series": "PC",
     "sku": "376034597262",
-    "title": "PC - ABS V0",
-    "updated_at": 1788428000078
+    "title": "PC - V0",
+    "updated_at": 1798126273174
   },
   {
     "RFID_Data": {
@@ -12261,12 +12261,12 @@
         "#F1932BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1037",
       "ral_delta_e": 3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12282,12 +12282,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Orange",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597291",
-    "title": "PLA - EF Orange",
-    "updated_at": 1788426447500
+    "title": "PLA - Orange",
+    "updated_at": 1798126035802
   },
   {
     "RFID_Data": {
@@ -12320,14 +12320,14 @@
         "#DFDAD8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4066151862,
@@ -12342,7 +12342,7 @@
     "series": "PETG",
     "sku": "376034597308",
     "title": "PETG - Native",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -12375,14 +12375,14 @@
         "#C7C6B2FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4079740555,
@@ -12392,12 +12392,12 @@
     "info3": false,
     "material": "PA6",
     "measure": "2000 g",
-    "name": "PA-6 Native",
+    "name": "Native",
     "product_type": "Filament",
     "series": "PA",
     "sku": "376004456357",
-    "title": "PA - PA-6 Native",
-    "updated_at": 1788430713686
+    "title": "PA - Native",
+    "updated_at": 1798126035806
   },
   {
     "RFID_Data": {
@@ -12430,12 +12430,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12456,7 +12456,7 @@
     "series": "ABS",
     "sku": "376034597186",
     "title": "ABS - ESD Black",
-    "updated_at": 1788428678590
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -12489,14 +12489,14 @@
         "#6D6D71FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4161791066,
@@ -12511,7 +12511,7 @@
     "series": "PETG",
     "sku": "376034597331",
     "title": "PETG - Grey",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -12544,12 +12544,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12570,7 +12570,7 @@
     "series": "PC",
     "sku": "376034597259",
     "title": "PC - CF Black",
-    "updated_at": 1788427306569
+    "updated_at": 1798126035804
   },
   {
     "RFID_Data": {
@@ -12603,12 +12603,12 @@
         "#FED32FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1018",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12629,7 +12629,7 @@
     "series": "PETG",
     "sku": "376034597312",
     "title": "PETG - Yellow",
-    "updated_at": 1788426749308
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -12662,14 +12662,14 @@
         "#DC2A3CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4201972729,
@@ -12679,12 +12679,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "2000 g",
-    "name": "EF Red",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "376034597279",
-    "title": "PLA - EF Red",
-    "updated_at": 1788426447500
+    "title": "PLA - Red",
+    "updated_at": 1798126035803
   },
   {
     "RFID_Data": {
@@ -12717,12 +12717,12 @@
         "#D7D4CFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7047",
       "ral_delta_e": 2.7,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12743,7 +12743,7 @@
     "series": "PC",
     "sku": "376004456983",
     "title": "PC - PTFE",
-    "updated_at": 1762511045325
+    "updated_at": 1798126035805
   },
   {
     "RFID_Data": {
@@ -12776,12 +12776,12 @@
         "#D9D8D4FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7047",
       "ral_delta_e": 2.5,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -12802,6 +12802,6 @@
     "series": "PC",
     "sku": "376004456734",
     "title": "PC - PTFE",
-    "updated_at": 1763043276759
+    "updated_at": 1798126035805
   }
 ]
