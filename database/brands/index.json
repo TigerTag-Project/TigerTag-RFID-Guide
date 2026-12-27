@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "66833c7c0dd96fa9c2387a129a6a4648bb200e4e6f75c399b25b17c45ed78641",
-  "products": 33439,
+  "sourceSha256": "e3e6a9e60d858400b7b6474fe6b07717c02f6131fb7b25ed955966a71703ae9c",
+  "products": 33576,
   "unassigned": 3,
   "brands": [
     {
@@ -34,8 +34,8 @@
       "brand": "3DFILS",
       "file": "id_3dfils.json",
       "entries": 181,
-      "bytes": 228453,
-      "sha256": "69023967ce25447d7f101f0858a4bc8b766ec1660aa156e54647ac01da51f78b"
+      "bytes": 229229,
+      "sha256": "c663ad335a4a25aaf501ddf9ba196353a8909c1108bc3f1347ee00d68c662497"
     },
     {
       "id_brand": 50187,
@@ -377,9 +377,9 @@
       "id_brand": 57632,
       "brand": "ELEGOO",
       "file": "id_elegoo.json",
-      "entries": 289,
-      "bytes": 360700,
-      "sha256": "3756059c6959827d71fa379be493409ebea28424b7d179dbc8ec711059f03db8"
+      "entries": 301,
+      "bytes": 375698,
+      "sha256": "40f8c207afbefec51bf46293572a6d99875ac523f617c120652e09ec31307f7d"
     },
     {
       "id_brand": 21492,
@@ -894,6 +894,14 @@
       "sha256": "ea1212ef44f0a01ff39b8f3879c5087077d1b118bfb44c43990276ce427dabcb"
     },
     {
+      "id_brand": 35740,
+      "brand": "Nabaili 3D",
+      "file": "id_nabaili_3d.json",
+      "entries": 125,
+      "bytes": 162666,
+      "sha256": "e77fef398dadb80742bc993fbed5082b021a35911be76fc61234d12d6d8e60c2"
+    },
+    {
       "id_brand": 55763,
       "brand": "Nanovia",
       "file": "id_nanovia.json",
@@ -1226,8 +1234,8 @@
       "brand": "Sunlu",
       "file": "id_sunlu.json",
       "entries": 581,
-      "bytes": 734226,
-      "sha256": "ccb27093813a108d56b4a4cba61f531c2c4b5add864138515a83bfa453569350"
+      "bytes": 735458,
+      "sha256": "8b6ffa3bf818b7248890438f032d612a2d3ce75204ed95f3a1a28eccad776436"
     },
     {
       "id_brand": 52300,

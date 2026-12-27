@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-27T12:34:40Z",
+  "generatedAt": "2026-12-27T21:52:19Z",
   "files": {
     "id_aspect.json": {
       "sha256": "78fc872b93c105fa18aeecc0a94ab0790792ad1677f6ec6e59d786490fd518c0",
@@ -9,22 +9,22 @@
       "updatedAt": "2026-10-31T19:32:49Z"
     },
     "id_brand.json": {
-      "sha256": "2cea59c18da2dbdcd4daf03d5204c5efeed54b1bf465c8ae87bde3d5ae97008a",
-      "bytes": 34160,
-      "entries": 208,
-      "updatedAt": "2026-12-23T22:31:43Z"
+      "sha256": "1703f80ffbae65d4cc310e0b8b8b8ec5c3b194bf816f55368798a1536fbed81c",
+      "bytes": 34268,
+      "entries": 209,
+      "updatedAt": "2026-12-27T21:52:19Z"
     },
     "id_catalog.json": {
-      "sha256": "66833c7c0dd96fa9c2387a129a6a4648bb200e4e6f75c399b25b17c45ed78641",
-      "bytes": 42424012,
-      "entries": 33439,
-      "updatedAt": "2026-12-24T22:28:13Z"
+      "sha256": "e3e6a9e60d858400b7b6474fe6b07717c02f6131fb7b25ed955966a71703ae9c",
+      "bytes": 42603681,
+      "entries": 33576,
+      "updatedAt": "2026-12-27T21:52:19Z"
     },
     "id_container.json": {
-      "sha256": "36147ad3fb432b601ce5155f55f071682b6197e4961c6283eec3cf1f66d17363",
-      "bytes": 29048,
+      "sha256": "595442b0b5abab525b49d426c5290379fc3f6fe0ace768d4390c5570e0d3d88f",
+      "bytes": 29119,
       "entries": 68,
-      "updatedAt": "2026-12-27T12:34:40Z"
+      "updatedAt": "2026-12-27T21:52:19Z"
     },
     "id_diameter.json": {
       "sha256": "a1bc0abcc83663e19927fc58cee90ac5118c75cbae13ac0175e309834e18688b",
@@ -57,10 +57,10 @@
       "updatedAt": "2026-10-31T19:32:49Z"
     },
     "last_update.json": {
-      "sha256": "ed49eb3b6f3f885a2d887a70632e5c567aa82aba376248c3680447914e8a38e1",
+      "sha256": "2f085af9ab6337466d4e9a92484298626adf52a78538bd4dbf8c47c0c2a302cc",
       "bytes": 264,
       "entries": null,
-      "updatedAt": "2026-12-27T12:34:40Z"
+      "updatedAt": "2026-12-27T21:52:19Z"
     }
   }
 }
