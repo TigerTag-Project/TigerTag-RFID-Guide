@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "e3e6a9e60d858400b7b6474fe6b07717c02f6131fb7b25ed955966a71703ae9c",
-  "products": 33576,
+  "sourceSha256": "8dd0a8eb692966b1523c2da7475ba7497f8f6ca2cca8801062e830611df4da87",
+  "products": 33577,
   "unassigned": 3,
   "brands": [
     {
@@ -284,6 +284,14 @@
       "entries": 337,
       "bytes": 427350,
       "sha256": "e207eea34c76e83f538fb663887f5809db2fa80e44ebec4b3392efd15bad0095"
+    },
+    {
+      "id_brand": 64012,
+      "brand": "ColorVision",
+      "file": "id_colorvision.json",
+      "entries": 1,
+      "bytes": 1281,
+      "sha256": "f4c03c3314dafe6af9cf8b8249825ff2b9f51efca5614a1d9032c017180fd5be"
     },
     {
       "id_brand": 3575,
