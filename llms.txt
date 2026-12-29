@@ -219,6 +219,10 @@ Everything in the TigerTag stack is free for end users and developers.
   integrations that only need one: database/brands/id_<brand>.json
   (e.g. id_rosa3d.json), listed with their id_brand in
   database/brands/index.json.
+  The filament profiles each printer brand knows (Bambu Lab filament
+  ids, Creality material ids, Snapmaker types) come one file per
+  printer brand: database/printer_profiles/<brand>.json, listed in
+  database/printer_profiles/index.json.
 - Sample code: open source, Apache-2.0 (express patent grant).
 - TigerTag SDK for Python: open source, Apache-2.0, free.
 - TigerTag SDK for JavaScript: open source, Apache-2.0, free.

@@ -29,6 +29,9 @@ The product catalogue (`id_catalog.json`) rides along in the same run. It cannot
 use the timestamp shortcut — see `sync_catalog` — so it is fetched every time and
 compared byte-for-byte before anything is written.
 
+The printer profiles (`printer_profiles/`, one file per printer brand) are fetched
+and compared the same way — see `sync_printer_profiles`.
+
 The run ends by writing `manifest.json`: every table with its sha256, size, entry
 count and last change date, so a client can tell what changed and verify each
 download without asking the GitHub API — see `write_manifest`.
@@ -48,6 +51,8 @@ import time
 from datetime import datetime, timezone
 
 import requests
+
+from split_catalog import slugify
 
 API_BASE = "https://api.tigertag.io/api:tigertag"
 HTTP_TIMEOUT = 30
@@ -305,6 +310,95 @@ def sync_catalog(check_only=False):
     return True, newest
 
 
+# ── The printer profiles ────────────────────────────────────────────────────
+# The filament profiles each printer brand knows (Bambu Lab's filament ids, Creality's
+# material ids, Snapmaker's types), edited in the Manager's « Admin › Settings › Printer
+# profiles ». One file per printer brand, so an app downloads only the brands of the
+# printers it drives, and one shape for all of them: the rows of `metaprinter/get/all`.
+#
+# Fetched on every run and compared byte-for-byte, although `all/last_update` carries a
+# `printer_profiles` date: a profile without temperatures of its own shows its material's,
+# and a change to a material does not move that date.
+PROFILES_KEY = "printer_profiles"
+PROFILES_ENDPOINT = "metaprinter/get/all"
+PROFILES_DIR = "printer_profiles"
+PROFILES_FOLDER = os.path.join(TARGET_FOLDER, PROFILES_DIR)
+PROFILES_INDEX = "index.json"
+PROFILES_INDEX_FORMAT = 1
+
+
+def split_profiles(rows):
+    """Group the profiles by printer brand: {filename: (brand_id, brand, rows)}."""
+    validate_dataset(rows, PROFILES_DIR)
+    ids = [r.get("id") for r in rows]
+    if None in ids or len(set(ids)) != len(ids):
+        raise RuntimeError(f"{PROFILES_DIR}: a profile without an id, or twice the same — refusing to overwrite")
+    brands = {}
+    for row in rows:
+        brand_id, brand = row.get("printer_brand_id"), row.get("printer_brand")
+        if brand_id is None or not isinstance(brand, str) or not slugify(brand):
+            raise RuntimeError(f"{PROFILES_DIR}: profile {row['id']} has no printer brand — refusing to overwrite")
+        brands.setdefault(brand_id, (brand, []))[1].append(row)
+    files = {}
+    for brand_id, (brand, items) in brands.items():
+        filename = f"{slugify(brand)}.json"
+        if filename in files or filename == PROFILES_INDEX:
+            filename = f"{slugify(brand)}_{brand_id}.json"
+        files[filename] = (brand_id, brand, sorted(items, key=lambda r: (r.get("label") or "", r["id"])))
+    return files
+
+
+def sync_printer_profiles(check_only=False):
+    """Rewrite the files of `printer_profiles/` whose content changed; returns their names."""
+    response = request_with_retry("GET", f"{API_BASE}/{PROFILES_ENDPOINT}", timeout=HTTP_TIMEOUT)
+    files = split_profiles(response.json())
+
+    texts, entries = {}, []
+    for filename in sorted(files):
+        brand_id, brand, items = files[filename]
+        texts[filename] = json.dumps(items, ensure_ascii=False, indent=2) + "\n"
+        raw = texts[filename].encode("utf-8")
+        entries.append({
+            "printer_brand_id": brand_id,
+            "printer_brand": brand,
+            "file": filename,
+            "entries": len(items),
+            "bytes": len(raw),
+            "sha256": hashlib.sha256(raw).hexdigest(),
+        })
+    texts[PROFILES_INDEX] = json.dumps(
+        {"format": PROFILES_INDEX_FORMAT, "printers": entries}, ensure_ascii=False, indent=2) + "\n"
+
+    changed = []
+    for filename, text in texts.items():
+        path = os.path.join(PROFILES_FOLDER, filename)
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                current = f.read()
+        except OSError:
+            current = None
+        if current == text:
+            continue
+        changed.append(f"{PROFILES_DIR}/{filename}")
+        if not check_only:
+            os.makedirs(PROFILES_FOLDER, exist_ok=True)
+            write_atomic(path, text)
+
+    # The file of a printer brand that has no profile left
+    if os.path.isdir(PROFILES_FOLDER):
+        for name in sorted(os.listdir(PROFILES_FOLDER)):
+            if name.endswith(".json") and name not in texts:
+                changed.append(f"{PROFILES_DIR}/{name}")
+                if not check_only:
+                    os.remove(os.path.join(PROFILES_FOLDER, name))
+
+    state = "ok" if not changed else "stale" if check_only else "sync"
+    print(f"[{state}] {PROFILES_DIR}/: {len(files)} printer brands, "
+          f"{sum(len(f[2]) for f in files.values())} profiles"
+          + (f", changed: {', '.join(changed)}" if changed else ""))
+    return changed
+
+
 def sync(check_only=False):
     remote_data, remote_text = fetch_remote_last_update()
     local_data = load_local_last_update()
@@ -334,7 +428,7 @@ def sync(check_only=False):
 
     # Computed against the API's own payload, before the catalogue stamp below is
     # merged in — `products` is ours, and must not report itself as unknown.
-    for key in sorted(set(remote_data) - set(DATASETS)):
+    for key in sorted(set(remote_data) - set(DATASETS) - {PROFILES_KEY}):
         if key == CATALOG_KEY:
             print(f"[note] `all/last_update` now carries a `{CATALOG_KEY}` timestamp — "
                   "sync_catalog could compare it first and skip the download entirely.")
@@ -344,6 +438,8 @@ def sync(check_only=False):
     catalog_changed, catalog_newest = sync_catalog(check_only=check_only)
     if catalog_changed:
         updated.append(CATALOG_FILE)
+
+    updated += sync_printer_profiles(check_only=check_only)
 
     # `products` is OURS, not the API's — `all/last_update` has no such key. It is
     # merged into the payload rather than written from `remote_text`, which would

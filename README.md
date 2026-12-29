@@ -701,6 +701,7 @@ format, for the brand you need only (a few hundred kilobytes instead of
 - `aspects` → `id_aspect.json`
 - `measure_units` → `id_measure_unit.json`
 - `containers` → `id_container.json`
+- `printer_profiles` → `printer_profiles/` (one file per printer brand)
 
 **Reference implementations:** ready-to-run Python scripts implementing the smart-diff sync described above are available in [`Sample code/`](Sample%20code/):
 

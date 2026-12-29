@@ -62,6 +62,7 @@ The same data is available, always current, with no key and no login:
 | `last_update.json` | Sync timestamps, as served by the API's `all/last_update` |
 | `manifest.json` | Every table above with its sha256, size, entry count and last change date. See [The manifest](#the-manifest) |
 | `brands/` | The catalogue split into one file per brand (`brands/id_rosa3d.json`, `brands/id_bambu_lab.json`, …) with `brands/index.json`. See [One catalogue per brand](#one-catalogue-per-brand) |
+| `printer_profiles/` | The filament profiles each printer brand knows, one file per printer brand (`printer_profiles/bambu_lab.json`, `printer_profiles/creality.json`, `printer_profiles/snapmaker.json`) with `printer_profiles/index.json`. See [Printer profiles](#printer-profiles) |
 | `db_update.py` | Sync tooling for everything above — tables and catalogue (Apache-2.0) |
 | `split_catalog.py` | Writes `brands/` from `id_catalog.json` (Apache-2.0) |
 
@@ -171,6 +172,7 @@ every download from any source, without the GitHub API:
 ```
 
 - `files` lists every JSON file of this folder except the manifest itself.
+  `brands/` and `printer_profiles/` each have their own index.
 - `sha256` (hex) and `bytes` describe the exact bytes of the file as published.
 - `entries` is the length of the top-level array, or `null` for an object
   (`last_update.json`).
@@ -210,6 +212,55 @@ instead of the whole catalogue.
 network. It rewrites only the brands whose products changed and removes the
 file of a brand that left the catalogue. `python split_catalog.py --check`
 reports what would change and writes nothing.
+
+### Printer profiles
+
+A multi-material unit is told which filament it holds by an id of its own maker:
+`GFA00` is Bambu Lab's *Bambu PLA Basic*, `07001` Creality's *CR-ABS*.
+`printer_profiles/` lists those ids, one file per printer brand, so an app can
+offer the printer's own list and stay up to date without the maker's slicer.
+
+```json
+{
+  "id": 99443,
+  "label": "Bambu PLA Tough+",
+  "printer_brand_id": 35123,
+  "printer_brand": "Bambu Lab",
+  "brand_id": 35123,
+  "brand": "Bambu Lab",
+  "material_id": 38219,
+  "material": "PLA",
+  "material_type": "PLA",
+  "nozzle_temp_min": 220,
+  "nozzle_temp_max": 250,
+  "own_temps": true,
+  "value": "GFA10",
+  "value2": "PLA",
+  "pressure_advance": null
+}
+```
+
+- `value` is what the printer is told, and `value2` what goes with it, `null`
+  when there is nothing:
+
+  | Printer brand | `value` | `value2` |
+  |---|---|---|
+  | Bambu Lab | the filament id (`tray_info_idx`) | the type (`tray_type`), e.g. `PLA`, `PLA-S` for a PLA support |
+  | Creality | the material id | — |
+  | Snapmaker | the filament type | the sub-type, e.g. `Silk`, `HF` |
+
+- `brand_id` and `material_id` are the ids of `id_brand.json` and
+  `id_material.json`: the filament's brand, not the printer's.
+- `nozzle_temp_min` / `nozzle_temp_max` (°C) are the profile's own when
+  `own_temps` is `true`, else its material's. They are a fallback: send the
+  temperatures of the user's own filament first.
+- `printer_profiles/index.json` lists every file with its `printer_brand_id`,
+  `printer_brand`, `entries`, `bytes` and `sha256`: look a printer up there
+  rather than guessing its file name, and download a file only when its `sha256`
+  changed.
+
+`db_update.py` writes them in the same run as the tables, from
+`metaprinter/get/all`, and rewrites only the files whose content changed.
 
 ## A note on the public keys
 
