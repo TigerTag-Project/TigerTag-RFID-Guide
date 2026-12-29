@@ -60,7 +60,7 @@ The same data is available, always current, with no key and no login:
 | `id_container.json` | Container models — the empty spools and bottles apps subtract as tare: `id` (the key a spool stores as `container_id`), brand, `label` and `labels` per language, `type` (masterspool, plastic, cardboard, customizable, refill), `product_type`, `container_weight` in grams, `img` (CDN picture, versioned), `active` |
 | `id_catalog.json` | **The full TigerTag+ product catalogue** — named like its `id_*.json` neighbours because that is what it is: the ids — every referenced product with its brand, series, name, material, aspects, colour, SKU, barcode, capacity, image, chip fields (`RFID_Data`), flags and last change date |
 | `last_update.json` | Sync timestamps, as served by the API's `all/last_update` |
-| `manifest.json` | Every table above with its sha256, size, entry count and last change date. See [The manifest](#the-manifest) |
+| `manifest.json` | Every table above, and each printer brand's profiles file, with its sha256, size, entry count and last change date. See [The manifest](#the-manifest) |
 | `brands/` | The catalogue split into one file per brand (`brands/id_rosa3d.json`, `brands/id_bambu_lab.json`, …) with `brands/index.json`. See [One catalogue per brand](#one-catalogue-per-brand) |
 | `printer_profiles/` | The filament profiles each printer brand knows, one file per printer brand (`printer_profiles/bambu_lab.json`, `printer_profiles/creality.json`, `printer_profiles/snapmaker.json`) with `printer_profiles/index.json`. See [Printer profiles](#printer-profiles) |
 | `db_update.py` | Sync tooling for everything above — tables and catalogue (Apache-2.0) |
@@ -171,8 +171,9 @@ every download from any source, without the GitHub API:
 }
 ```
 
-- `files` lists every JSON file of this folder except the manifest itself.
-  `brands/` and `printer_profiles/` each have their own index.
+- `files` lists every JSON file of this folder except the manifest itself, and the
+  printer brands' files by their path from this folder
+  (`printer_profiles/bambu_lab.json`). `brands/` has its own index.
 - `sha256` (hex) and `bytes` describe the exact bytes of the file as published.
 - `entries` is the length of the top-level array, or `null` for an object
   (`last_update.json`).

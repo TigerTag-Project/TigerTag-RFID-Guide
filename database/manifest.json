@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-29T01:27:43Z",
+  "generatedAt": "2026-12-29T01:42:10Z",
   "files": {
     "id_aspect.json": {
       "sha256": "78fc872b93c105fa18aeecc0a94ab0790792ad1677f6ec6e59d786490fd518c0",
@@ -61,6 +61,24 @@
       "bytes": 299,
       "entries": null,
       "updatedAt": "2026-12-29T01:27:43Z"
+    },
+    "printer_profiles/bambu_lab.json": {
+      "sha256": "e54fb86dc0640df7562503dbc2fefd6b09c671b5c0bacf405808525e400fef15",
+      "bytes": 41634,
+      "entries": 104,
+      "updatedAt": "2026-12-29T01:21:28Z"
+    },
+    "printer_profiles/creality.json": {
+      "sha256": "7ae162111a0b5302e2b73e86cbc10c02911ab02873bd9d34ad7ff1dad2ad8a22",
+      "bytes": 42808,
+      "entries": 108,
+      "updatedAt": "2026-12-29T01:21:28Z"
+    },
+    "printer_profiles/snapmaker.json": {
+      "sha256": "0cde113302e40b9707cdd5185d00c9e2ab27f95c3e4ab13cbcb58fe58f19750f",
+      "bytes": 21315,
+      "entries": 53,
+      "updatedAt": "2026-12-29T01:21:28Z"
     }
   }
 }

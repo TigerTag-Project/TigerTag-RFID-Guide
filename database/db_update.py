@@ -462,7 +462,8 @@ def sync(check_only=False):
 
 
 # ── The manifest ────────────────────────────────────────────────────────────
-# `manifest.json` lists every table of this folder with the sha256 of its exact
+# `manifest.json` lists every table of this folder, and the printer brands' files of
+# `printer_profiles/` by their path from here, with the sha256 of its exact
 # published bytes, its size, its entry count and the last time its content
 # changed. A client fetches this one small file from whichever source answers
 # (GitHub, jsDelivr, a mirror), downloads only the tables whose sha256 differs,
@@ -496,6 +497,15 @@ def _describe_table(path):
     }
 
 
+def _manifest_files():
+    """The JSON files of this folder, then `printer_profiles/<brand>.json` (not its index)."""
+    names = [n for n in sorted(os.listdir(TARGET_FOLDER)) if n.endswith(".json") and n != MANIFEST_FILE]
+    if os.path.isdir(PROFILES_FOLDER):
+        names += [f"{PROFILES_DIR}/{n}" for n in sorted(os.listdir(PROFILES_FOLDER))
+                  if n.endswith(".json") and n != PROFILES_INDEX]
+    return names
+
+
 def build_manifest(previous=None):
     """The manifest for the tables on disk now; `previous` keeps unchanged dates.
 
@@ -506,9 +516,7 @@ def build_manifest(previous=None):
     old_files = previous.get("files") if isinstance(previous.get("files"), dict) else {}
     now = _utc_now_iso()
     files, changed = {}, []
-    for name in sorted(os.listdir(TARGET_FOLDER)):
-        if not name.endswith(".json") or name == MANIFEST_FILE:
-            continue
+    for name in _manifest_files():
         entry = _describe_table(os.path.join(TARGET_FOLDER, name))
         old = old_files.get(name) or {}
         same = old.get("sha256") == entry["sha256"] and old.get("bytes") == entry["bytes"]
