@@ -1421,14 +1421,14 @@
         "#FFFFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3296454,
@@ -1443,7 +1443,7 @@
     "series": "PETG Basic",
     "sku": "G00-W00-1.75-1000-spl",
     "title": "PETG Basic - White",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508457
   },
   {
     "RFID_Data": {
@@ -63960,12 +63960,12 @@
         "#034638FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 6005",
       "ral_delta_e": 1.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -63986,7 +63986,7 @@
     "series": "PETG Basic",
     "sku": "G00-G01-1.75-1000-SPL",
     "title": "PETG Basic - Pine Green",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508457
   },
   {
     "RFID_Data": {
@@ -159213,14 +159213,14 @@
         "#FF671FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 359303382,
@@ -159235,7 +159235,7 @@
     "series": "PETG Basic",
     "sku": "G00-A00-1.75-1000-SPL",
     "title": "PETG Basic - Orange",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508457
   },
   {
     "RFID_Data": {
@@ -282957,14 +282957,14 @@
         "#4F2C1DFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 635223314,
@@ -282979,7 +282979,7 @@
     "series": "PETG Basic",
     "sku": "G00-N00-1.75-1000-spl",
     "title": "PETG Basic - Dark Brown",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508457
   },
   {
     "RFID_Data": {
@@ -299141,20 +299141,20 @@
     "aspect2": null,
     "barcode": "6937285509741",
     "brand": "Bambu Lab",
-    "color": "#D6001C",
+    "color": "#D6001CFF",
     "color_info": {
       "colors": [
-        "#D6001C"
+        "#D6001CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 671324141,
@@ -299169,7 +299169,7 @@
     "series": "PETG Basic",
     "sku": "G00-R00-1.75-1000-spl",
     "title": "PETG Basic - Red",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508457
   },
   {
     "RFID_Data": {
@@ -366828,14 +366828,14 @@
         "#7F7E83FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 825388832,
@@ -366850,7 +366850,7 @@
     "series": "PETG Basic",
     "sku": "G00-D00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Gray",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508457
   },
   {
     "RFID_Data": {
@@ -408342,14 +408342,14 @@
         "#FFFFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 922503326,
@@ -408364,7 +408364,7 @@
     "series": "PETG Basic",
     "sku": "G00-W00-1.75-1000-SPLFREE",
     "title": "PETG Basic - White",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -644568,14 +644568,14 @@
         "#001489FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1461449742,
@@ -644590,7 +644590,7 @@
     "series": "PETG Basic",
     "sku": "G00-B00-1.75-1000-spl",
     "title": "PETG Basic - Reflex blue",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -684858,14 +684858,14 @@
         "#009639FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1554295586,
@@ -684880,7 +684880,7 @@
     "series": "PETG Basic",
     "sku": "G00-G00-1.75-1000-SPL",
     "title": "PETG Basic - Green",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -749164,14 +749164,14 @@
         "#DBC8B6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1706308621,
@@ -749186,7 +749186,7 @@
     "series": "PETG Basic",
     "sku": "G00-Y01-1.75-1000-SPLFREE",
     "title": "PETG Basic - Dark Beige",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -759241,20 +759241,20 @@
     "aspect2": null,
     "barcode": "6937285510143",
     "brand": "Bambu Lab",
-    "color": "#D6001C",
+    "color": "#D6001CFF",
     "color_info": {
       "colors": [
-        "#D6001C"
+        "#D6001CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1732852417,
@@ -759269,7 +759269,7 @@
     "series": "PETG Basic",
     "sku": "G00-R00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Red",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -792286,14 +792286,14 @@
         "#0086D6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1808761287,
@@ -792308,7 +792308,7 @@
     "series": "PETG Basic",
     "sku": "G00-B01-1.75-1000-SPLFREE",
     "title": "PETG Basic - Navy Blue",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -807701,12 +807701,12 @@
         "#034638FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 6005",
       "ral_delta_e": 1.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -807727,7 +807727,7 @@
     "series": "PETG Basic",
     "sku": "G00-G01-1.75-1000-SPLFREE",
     "title": "PETG Basic - Pine Green",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1027753,14 +1027753,14 @@
         "#688197FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2332114887,
@@ -1027775,7 +1027775,7 @@
     "series": "PETG Basic",
     "sku": "G00-D01-1.75-1000-SPL",
     "title": "PETG Basic - Misty Blue",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1053383,14 +1053383,14 @@
         "#009639FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2396973148,
@@ -1053405,7 +1053405,7 @@
     "series": "PETG Basic",
     "sku": "G00-G00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Green",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1117078,12 +1117078,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1117104,7 +1117104,7 @@
     "series": "PETG Basic",
     "sku": "G00-K00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Black",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1119936,12 +1119936,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1119962,7 +1119962,7 @@
     "series": "PETG Basic",
     "sku": "G00-K00-1.75-1000-spl",
     "title": "PETG Basic - Black",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1242227,14 +1242227,14 @@
         "#001489FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2820903014,
@@ -1242249,7 +1242249,7 @@
     "series": "PETG Basic",
     "sku": "G00-B00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Reflex blue",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1325998,14 +1325998,14 @@
         "#DBC8B6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3010229662,
@@ -1326020,7 +1326020,7 @@
     "series": "PETG Basic",
     "sku": "G00-Y01-1.75-1000-SPL",
     "title": "PETG Basic - Dark Beige",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1370590,14 +1370590,14 @@
         "#7F7E83FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3112502125,
@@ -1370612,7 +1370612,7 @@
     "series": "PETG Basic",
     "sku": "G00-D00-1.75-1000-spl",
     "title": "PETG Basic - Gray",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1444522,14 +1444522,14 @@
         "#688197FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3281085851,
@@ -1444544,7 +1444544,7 @@
     "series": "PETG Basic",
     "sku": "G00-D01-1.75-1000-SPLFREE",
     "title": "PETG Basic - Misty Blue",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1560409,14 +1560409,14 @@
         "#0086D6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3547841514,
@@ -1560431,7 +1560431,7 @@
     "series": "PETG Basic",
     "sku": "G00-B01-1.75-1000-SPL",
     "title": "PETG Basic - Navy Blue",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1748568,14 +1748568,14 @@
         "#FF671FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3992776995,
@@ -1748590,7 +1748590,7 @@
     "series": "PETG Basic",
     "sku": "G00-A00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Orange",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1752309,14 +1752309,14 @@
         "#FCE300FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4002363043,
@@ -1752331,7 +1752331,7 @@
     "series": "PETG Basic",
     "sku": "G00-Y00-1.75-1000-SPL",
     "title": "PETG Basic - Yellow",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1771638,14 +1771638,14 @@
         "#4F2C1DFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4049893671,
@@ -1771660,7 +1771660,7 @@
     "series": "PETG Basic",
     "sku": "G00-N00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Dark Brown",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
@@ -1858802,14 +1858802,14 @@
         "#FCE300FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4244033876,
@@ -1858824,7 +1858824,7 @@
     "series": "PETG Basic",
     "sku": "G00-Y00-1.75-1000-SPLFREE",
     "title": "PETG Basic - Yellow",
-    "updated_at": 1794697269458
+    "updated_at": 1798495508458
   },
   {
     "RFID_Data": {
