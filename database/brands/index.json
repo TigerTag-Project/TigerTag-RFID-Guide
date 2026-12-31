@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "25aa3505ee6645bb0acdd2db6c9e318bc63452526e242d523fe1fc95fd4855ce",
-  "products": 33606,
+  "sourceSha256": "f3f7c7e60cd005e23e5fbadad7dde5c04a21658aea80b7098fded5276c4c283d",
+  "products": 33691,
   "unassigned": 3,
   "brands": [
     {
@@ -606,6 +606,14 @@
       "sha256": "676580b414c2126e40b032755b443f60b78195d1dd063f03dd2dbf65e574284c"
     },
     {
+      "id_brand": 4538,
+      "brand": "G&G",
+      "file": "id_g_g.json",
+      "entries": 85,
+      "bytes": 105466,
+      "sha256": "398f174e21ea4f99be2af829bab51b477f6b5f4838bf336785acc3a6d450ada2"
+    },
+    {
       "id_brand": 50311,
       "brand": "G3D Pro",
       "file": "id_g3d_pro.json",
@@ -842,8 +850,8 @@
       "brand": "Lotactree",
       "file": "id_lotactree.json",
       "entries": 204,
-      "bytes": 255205,
-      "sha256": "68df53ee65f7167a0978ed606ad490184b1c41bfa4329a9b11ffdbf62b779b5b"
+      "bytes": 254433,
+      "sha256": "3aec74a602331efbe82f19ea25b3e963bbc9f220cbf8b81bde95fef843a1c43a"
     },
     {
       "id_brand": 22997,
@@ -978,8 +986,8 @@
       "brand": "Panchroma",
       "file": "id_panchroma.json",
       "entries": 266,
-      "bytes": 342354,
-      "sha256": "19c30b6c455669f7d76872ab09964a9458c7c9999c81c3019a8842f5524b438b"
+      "bytes": 342347,
+      "sha256": "7a663eceb24df1a307d0182738b54a2f52224ccbb40078c5151a445bb41f200a"
     },
     {
       "id_brand": 52412,
@@ -1242,8 +1250,8 @@
       "brand": "Sunlu",
       "file": "id_sunlu.json",
       "entries": 581,
-      "bytes": 735458,
-      "sha256": "8b6ffa3bf818b7248890438f032d612a2d3ce75204ed95f3a1a28eccad776436"
+      "bytes": 735502,
+      "sha256": "0327933417409054eb2adb089570e97cec781f8b1c0c320e8d29377f086c189d"
     },
     {
       "id_brand": 52300,

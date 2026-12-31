@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generatedAt": "2026-12-29T23:02:42Z",
+  "generatedAt": "2026-12-31T13:50:25Z",
   "files": {
     "id_aspect.json": {
       "sha256": "78fc872b93c105fa18aeecc0a94ab0790792ad1677f6ec6e59d786490fd518c0",
@@ -9,16 +9,16 @@
       "updatedAt": "2026-10-31T19:32:49Z"
     },
     "id_brand.json": {
-      "sha256": "1a39021015a5d7d88ef4689d7f3cbf01fbb963a2d85d98d59fc5a2f0229a011f",
-      "bytes": 34377,
-      "entries": 210,
-      "updatedAt": "2026-12-28T15:27:58Z"
+      "sha256": "c13b764cf06ad040a31f3c11ef31a369ab83b322c9e56190b2b1240328c3f6a1",
+      "bytes": 34477,
+      "entries": 211,
+      "updatedAt": "2026-12-31T13:50:25Z"
     },
     "id_catalog.json": {
-      "sha256": "25aa3505ee6645bb0acdd2db6c9e318bc63452526e242d523fe1fc95fd4855ce",
-      "bytes": 42641121,
-      "entries": 33606,
-      "updatedAt": "2026-12-29T23:02:42Z"
+      "sha256": "f3f7c7e60cd005e23e5fbadad7dde5c04a21658aea80b7098fded5276c4c283d",
+      "bytes": 42745849,
+      "entries": 33691,
+      "updatedAt": "2026-12-31T13:50:25Z"
     },
     "id_container.json": {
       "sha256": "595442b0b5abab525b49d426c5290379fc3f6fe0ace768d4390c5570e0d3d88f",
@@ -57,10 +57,10 @@
       "updatedAt": "2026-10-31T19:32:49Z"
     },
     "last_update.json": {
-      "sha256": "be5fbbdf5d56a158c7370d22625aeee2c3ab9b7a0852821c46bb086f88d64f27",
+      "sha256": "4b777564cb1fb3ad15fb00071f148ad9d554f3e69b0d9b4b14cf64633fca4047",
       "bytes": 299,
       "entries": null,
-      "updatedAt": "2026-12-29T23:02:42Z"
+      "updatedAt": "2026-12-31T13:50:25Z"
     },
     "printer_profiles/bambu_lab.json": {
       "sha256": "e54fb86dc0640df7562503dbc2fefd6b09c671b5c0bacf405808525e400fef15",

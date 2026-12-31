@@ -85,14 +85,14 @@
         "#FFEB3BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 80046337,
@@ -102,12 +102,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Yellow",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "PLA-E",
     "sku": "LTP18C05K11",
-    "title": "PLA-E - Lotactree Yellow",
-    "updated_at": 1788427527717
+    "title": "PLA-E - Yellow",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -364,14 +364,14 @@
         "#9099A2FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 172993184,
@@ -381,12 +381,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Cool Grey Luminous",
+    "name": "Cool Grey",
     "product_type": "Filament",
     "series": "PLA-F Luminous",
     "sku": "LTP03A02K11",
-    "title": "PLA-F Luminous - Cool Grey Luminous",
-    "updated_at": 1788427780510
+    "title": "PLA-F Luminous - Cool Grey",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -757,12 +757,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -778,12 +778,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "250 g",
-    "name": "TPU Black 250g",
+    "name": "Black",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01A01G01",
-    "title": "TPU - TPU Black 250g",
-    "updated_at": 1788427824285
+    "title": "TPU - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -875,14 +875,14 @@
         "#FFFFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 357999077,
@@ -892,12 +892,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU White 1kg",
+    "name": "White",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01A00K11",
-    "title": "TPU - TPU White 1kg",
-    "updated_at": 1788427824285
+    "title": "TPU - White",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1264,14 +1264,14 @@
         "#C68642FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 491809818,
@@ -1281,12 +1281,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Oak (Refill)",
+    "name": "Oak",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01F06K12",
-    "title": "PLA Refill - Oak (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Oak",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1319,14 +1319,14 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 493710223,
@@ -1336,12 +1336,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Black Luminous",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA-F Luminous",
     "sku": "LTP03A01K11",
-    "title": "PLA-F Luminous - Black Luminous",
-    "updated_at": 1788427780510
+    "title": "PLA-F Luminous - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1596,10 +1596,10 @@
     "aspect2": null,
     "barcode": "LTP04F01K11",
     "brand": "Lotactree",
-    "color": "#FFBB29",
+    "color": "#FFBB29FF",
     "color_info": {
       "colors": [
-        "#FFBB29"
+        "#FFBB29FF"
       ],
       "pantone": null,
       "pantones": [],
@@ -1623,12 +1623,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1 kg",
-    "name": "PLA-F GOLD",
+    "name": "Gold",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04F01K11",
-    "title": "PLA Force - PLA-F GOLD",
-    "updated_at": 1797953896157
+    "title": "PLA Force - Gold",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1655,20 +1655,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#C19A6B",
+    "color": "#C19A6BFF",
     "color_info": {
       "colors": [
-        "#C19A6B"
+        "#C19A6BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 724876390,
@@ -1678,12 +1678,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Wood",
+    "name": "Wood",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01F00K11",
-    "title": "PLA - Lotactree Wood",
-    "updated_at": 1792797946466
+    "title": "PLA - Wood",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -2160,14 +2160,14 @@
         "#000080FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 931550637,
@@ -2177,12 +2177,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Navy Blue (Refill)",
+    "name": "Navy Blue",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01E11K12",
-    "title": "PLA Refill - Navy Blue (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Navy Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -2726,14 +2726,14 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1108710206,
@@ -2743,12 +2743,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Silk Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA Silk",
     "sku": "LTP09G01K11",
-    "title": "PLA Silk - Silk Black",
-    "updated_at": 1788427441868
+    "title": "PLA Silk - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -3111,12 +3111,12 @@
         "#FFC90EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1018",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3132,12 +3132,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "250 g",
-    "name": "TPU Yellow 250g",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01C01G01",
-    "title": "TPU - TPU Yellow 250g",
-    "updated_at": 1788427824285
+    "title": "TPU - Yellow",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -3225,14 +3225,14 @@
         "#4CAF5033"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1306485147,
@@ -3242,12 +3242,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Translucent Green",
+    "name": "Green",
     "product_type": "Filament",
     "series": "PLA Translucent",
     "sku": "LTP18L06K13",
-    "title": "PLA Translucent - Translucent Green",
-    "updated_at": 1788427486727
+    "title": "PLA Translucent - Green",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -3329,20 +3329,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#FF5F1F",
+    "color": "#FF5F1FFF",
     "color_info": {
       "colors": [
-        "#FF5F1F"
+        "#FF5F1FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1345874552,
@@ -3352,12 +3352,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Neon Orange (Refill)",
+    "name": "Neon Orange",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01C04K12",
-    "title": "PLA Refill - Neon Orange (Refill)",
-    "updated_at": 1792798166309
+    "title": "PLA Refill - Neon Orange",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -3665,12 +3665,12 @@
         "#FDF5E6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9001",
       "ral_delta_e": 3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -3686,12 +3686,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Warm White",
+    "name": "Warm White",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01A03K11",
-    "title": "PLA - Lotactree Warm White",
-    "updated_at": 1788427294164
+    "title": "PLA - Warm White",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -4048,20 +4048,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#C19A6B",
+    "color": "#C19A6BFF",
     "color_info": {
       "colors": [
-        "#C19A6B"
+        "#C19A6BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1797797680,
@@ -4071,12 +4071,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Wood",
+    "name": "Wood",
     "product_type": "Filament",
     "series": "PLA-E",
     "sku": "LTP18F00K11",
-    "title": "PLA-E - Lotactree Wood",
-    "updated_at": 1792798914468
+    "title": "PLA-E - Wood",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -4671,14 +4671,14 @@
         "#FFFFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2013553324,
@@ -4688,12 +4688,12 @@
     "info3": false,
     "material": "PC",
     "measure": "1000 g",
-    "name": "Lotactree White",
+    "name": "White",
     "product_type": "Filament",
     "series": "PC",
     "sku": "LTC01A00K11",
-    "title": "PC - Lotactree White",
-    "updated_at": 1788427192216
+    "title": "PC - White",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -5300,12 +5300,12 @@
         "#FF7F00FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2003",
       "ral_delta_e": 2.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -5321,12 +5321,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Orange (Refill)",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01C00K12",
-    "title": "PLA Refill - Orange (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Orange",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -5913,14 +5913,14 @@
         "#C8E6C9FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2591302157,
@@ -5930,12 +5930,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Force Glow Green",
+    "name": "Glow Green",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04K00K11",
-    "title": "PLA Force - Force Glow Green",
-    "updated_at": 1788427330314
+    "title": "PLA Force - Glow Green",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -7253,14 +7253,14 @@
         "#6A0DADFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3090863843,
@@ -7270,12 +7270,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Purple (Refill)",
+    "name": "Purple",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01E04K12",
-    "title": "PLA Refill - Purple (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Purple",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -7363,14 +7363,14 @@
         "#1565C0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3175535798,
@@ -7380,12 +7380,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU Blue 1kg",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01E02K11",
-    "title": "TPU - TPU Blue 1kg",
-    "updated_at": 1788427824285
+    "title": "TPU - Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -7528,14 +7528,14 @@
         "#B08D57FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3255300374,
@@ -7545,12 +7545,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Teak",
+    "name": "Teak",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01F05K11",
-    "title": "PLA - Lotactree Teak",
-    "updated_at": 1788427294164
+    "title": "PLA - Teak",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -7638,12 +7638,12 @@
         "#2E86C1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5012",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -7659,12 +7659,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU Lake Blue",
+    "name": "Lake Blue",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01E01K11",
-    "title": "TPU - TPU Lake Blue",
-    "updated_at": 1788427824285
+    "title": "TPU - Lake Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -7756,22 +7756,22 @@
     "aspect2": "Rainbow",
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#D81F26",
+    "color": "#D81F26FF",
     "color_info": {
       "colors": [
-        "#D81F26",
-        "#FFD500",
-        "#1E5BD8"
+        "#D81F26FF",
+        "#FFD500FF",
+        "#1E5BD8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "multi"
     },
     "id": 3310546261,
@@ -7781,12 +7781,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Force Glow Rainbow",
+    "name": "Glow Rainbow",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04J05K11",
-    "title": "PLA Force - Force Glow Rainbow",
-    "updated_at": 1792799699506
+    "title": "PLA Force - Glow Rainbow",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -8316,18 +8316,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -8343,12 +8343,12 @@
     "info3": false,
     "material": "ASA-CF",
     "measure": "1 kg",
-    "name": "ASA-CF 15",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ASA",
     "sku": "LTS03A01K11",
-    "title": "ASA - ASA-CF 15",
-    "updated_at": 1793721311234
+    "title": "ASA - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -8605,14 +8605,14 @@
         "#F2F2F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3495154595,
@@ -8622,12 +8622,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Milky White Luminous",
+    "name": "Milky White",
     "product_type": "Filament",
     "series": "PLA-F Luminous",
     "sku": "LTP03A05K11",
-    "title": "PLA-F Luminous - Milky White Luminous",
-    "updated_at": 1788427780510
+    "title": "PLA-F Luminous - Milky White",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -9399,12 +9399,12 @@
         "#5C4033FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8011",
       "ral_delta_e": 2.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -9420,12 +9420,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Walnut",
+    "name": "Walnut",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01F04K11",
-    "title": "PLA - Lotactree Walnut",
-    "updated_at": 1788427294164
+    "title": "PLA - Walnut",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -9513,14 +9513,14 @@
         "#D32F2FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3744851491,
@@ -9530,12 +9530,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Red (Refill)",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA-E Refill",
     "sku": "LTP18B00K12",
-    "title": "PLA-E Refill - Red (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA-E Refill - Red",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -9623,14 +9623,14 @@
         "#98FF98FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3777360247,
@@ -9640,12 +9640,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Mint Green (Refill)",
+    "name": "Mint Green",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01D00K12",
-    "title": "PLA Refill - Mint Green (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Mint Green",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -10232,14 +10232,14 @@
         "#D32F2FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3957112844,
@@ -10249,12 +10249,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Red (Refill)",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01B00K12",
-    "title": "PLA Refill - Red (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Red",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -10346,14 +10346,14 @@
         "#FFFFFF1A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4006930972,
@@ -10363,12 +10363,12 @@
     "info3": false,
     "material": "PETG",
     "measure": "1000 g",
-    "name": "Lotactree Transparent",
+    "name": "Transparent",
     "product_type": "Filament",
     "series": "PETG",
     "sku": "LTG01L14K11",
-    "title": "PETG - Lotactree Transparent",
-    "updated_at": 1788427232581
+    "title": "PETG - Transparent",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -10739,14 +10739,14 @@
         "#1565C0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4085563574,
@@ -10756,12 +10756,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "250 g",
-    "name": "TPU Blue 250g",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01E02G01",
-    "title": "TPU - TPU Blue 250g",
-    "updated_at": 1788427824285
+    "title": "TPU - Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -10794,12 +10794,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10815,12 +10815,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU Black 1kg",
+    "name": "Black",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01A01K11",
-    "title": "TPU - TPU Black 1kg",
-    "updated_at": 1788427824285
+    "title": "TPU - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -10847,18 +10847,18 @@
     "aspect2": "Basic",
     "barcode": "LTA05A01K11",
     "brand": "Lotactree",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -10874,12 +10874,12 @@
     "info3": false,
     "material": "ABS-CF",
     "measure": "1 kg",
-    "name": "ABS-CF 15",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "LTA05A01K11",
-    "title": "ABS - ABS-CF 15",
-    "updated_at": 1793721625159
+    "title": "ABS - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -10912,14 +10912,14 @@
         "#B3E5FCFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4127077633,
@@ -10929,12 +10929,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Force Glow Light Blue",
+    "name": "Glow Light Blue",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04K01K11",
-    "title": "PLA Force - Force Glow Light Blue",
-    "updated_at": 1788427330314
+    "title": "PLA Force - Glow Light Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -11417,18 +11417,18 @@
     "aspect2": null,
     "barcode": "LTG04A01K11",
     "brand": "Lotactree",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11444,11 +11444,11 @@
     "info3": false,
     "material": "PETG-CF",
     "measure": "1 kg",
-    "name": "PETG-CF 20",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PETG",
     "sku": "LTG04A01K11",
-    "title": "PETG - PETG-CF 20",
-    "updated_at": 1793722660584
+    "title": "PETG - Black",
+    "updated_at": 1798707974622
   }
 ]

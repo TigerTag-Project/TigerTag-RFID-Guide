@@ -28667,6 +28667,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 47,
+      "color_g": 39,
+      "color_r": 185,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#B9272FFF",
+    "color_info": {
+      "colors": [
+        "#B9272FFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 67890465,
+    "img_src": "https://cdn.tigertag.io/img?id=67890465&v=1798710184",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Red",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Bright red",
+    "title": "PLA Silk - Red",
+    "updated_at": 1798710185060
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 55,
       "color_b2": 192,
       "color_g": 175,
@@ -34173,14 +34228,14 @@
         "#FFEB3BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 80046337,
@@ -34190,12 +34245,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Yellow",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "PLA-E",
     "sku": "LTP18C05K11",
-    "title": "PLA-E - Lotactree Yellow",
-    "updated_at": 1788427527717
+    "title": "PLA-E - Yellow",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -43561,6 +43616,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 195,
+      "color_g": 157,
+      "color_r": 221,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#DD9DC3FF",
+    "color_info": {
+      "colors": [
+        "#DD9DC3FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 97466600,
+    "img_src": "https://cdn.tigertag.io/img?id=97466600&v=1798711354",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Pink",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Pink",
+    "title": "PETG - Pink",
+    "updated_at": 1798711354511
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 165,
       "color_g": 169,
       "color_r": 169,
@@ -48348,6 +48458,61 @@
     "sku": "EXT-PETG-MILITARYGREEN-285-25KG-4253",
     "title": "PETG - military green",
     "updated_at": 1788392492308
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 164,
+      "color_g": 167,
+      "color_r": 167,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#A7A7A4FF",
+    "color_info": {
+      "colors": [
+        "#A7A7A4FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 108546729,
+    "img_src": "https://cdn.tigertag.io/img?id=108546729&v=1798710116",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Dark Grey",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Dark grey",
+    "title": "PLA Basic - Dark Grey",
+    "updated_at": 1798710116816
   },
   {
     "RFID_Data": {
@@ -77040,14 +77205,14 @@
         "#9099A2FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 172993184,
@@ -77057,12 +77222,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Cool Grey Luminous",
+    "name": "Cool Grey",
     "product_type": "Filament",
     "series": "PLA-F Luminous",
     "sku": "LTP03A02K11",
-    "title": "PLA-F Luminous - Cool Grey Luminous",
-    "updated_at": 1788427780510
+    "title": "PLA-F Luminous - Cool Grey",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -85640,6 +85805,61 @@
     "sku": "417530200100",
     "title": "TPU 98A - Red",
     "updated_at": 1788471292876
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 222,
+      "color_g": 180,
+      "color_r": 157,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#9DB4DEFF",
+    "color_info": {
+      "colors": [
+        "#9DB4DEFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 192327528,
+    "img_src": "https://cdn.tigertag.io/img?id=192327528&v=1798710158",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Purple",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Purple",
+    "title": "PLA Silk - Purple",
+    "updated_at": 1798710158597
   },
   {
     "RFID_Data": {
@@ -97434,6 +97654,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#000000FF",
+    "color_info": {
+      "colors": [
+        "#000000FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 217940950,
+    "img_src": "https://cdn.tigertag.io/img?id=217940950&v=1798711326",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Black",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-BLACK",
+    "title": "PETG - Black",
+    "updated_at": 1798711326712
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 225,
       "color_g": 225,
       "color_r": 225,
@@ -97544,6 +97819,61 @@
     "sku": "KEX-K5ABS-GRAY-175-3KG",
     "title": "THE K5 ABS - Gray",
     "updated_at": 1788380570426
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 164,
+      "color_g": 204,
+      "color_r": 247,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F7CCA4FF",
+    "color_info": {
+      "colors": [
+        "#F7CCA4FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 218083097,
+    "img_src": "https://cdn.tigertag.io/img?id=218083097&v=1798711372",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Skin Color",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Flesh Color",
+    "title": "PETG - Skin Color",
+    "updated_at": 1798711372646
   },
   {
     "RFID_Data": {
@@ -117348,9 +117678,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 58,
-      "color_g": 122,
-      "color_r": 107,
+      "color_b": 98,
+      "color_g": 68,
+      "color_r": 46,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -117370,10 +117700,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Panchroma",
-    "color": "#6B7A3A",
+    "color": "#2E4462",
     "color_info": {
       "colors": [
-        "#6B7A3A"
+        "#2E4462"
       ],
       "pantone": null,
       "pantones": null,
@@ -117398,7 +117728,7 @@
     "series": "Matte PLA Panchroma",
     "sku": "CA04008",
     "title": "Matte PLA Panchroma - Army Blue",
-    "updated_at": 1793371337323
+    "updated_at": 1798708194918
   },
   {
     "RFID_Data": {
@@ -151704,12 +152034,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -151725,12 +152055,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "250 g",
-    "name": "TPU Black 250g",
+    "name": "Black",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01A01G01",
-    "title": "TPU - TPU Black 250g",
-    "updated_at": 1788427824285
+    "title": "TPU - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -158824,14 +159154,14 @@
         "#FFFFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 357999077,
@@ -158841,12 +159171,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU White 1kg",
+    "name": "White",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01A00K11",
-    "title": "TPU - TPU White 1kg",
-    "updated_at": 1788427824285
+    "title": "TPU - White",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -171131,6 +171461,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 171,
+      "color_g": 105,
+      "color_r": 118,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#7669ABFF",
+    "color_info": {
+      "colors": [
+        "#7669ABFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 386313743,
+    "img_src": "https://cdn.tigertag.io/img?id=386313743&v=1798711351",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Lavender Blue",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Lavender Blue",
+    "title": "PETG - Lavender Blue",
+    "updated_at": 1798711351549
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 0,
       "color_g": 106,
       "color_r": 242,
@@ -173139,6 +173524,61 @@
     "sku": "376034597289",
     "title": "PLA - Orange",
     "updated_at": 1798126035805
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 117,
+      "color_g": 219,
+      "color_r": 218,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#DADB75FF",
+    "color_info": {
+      "colors": [
+        "#DADB75FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 390946699,
+    "img_src": "https://cdn.tigertag.io/img?id=390946699&v=1798711387",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Oak",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Oak",
+    "title": "PETG - Oak",
+    "updated_at": 1798711387687
   },
   {
     "RFID_Data": {
@@ -177988,6 +178428,61 @@
     "sku": "W3DTPU95AORANGE500",
     "title": "TPU Flexible - Orange 95A",
     "updated_at": 1788439067670
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 208,
+      "color_g": 210,
+      "color_r": 210,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D2D2D0FF",
+    "color_info": {
+      "colors": [
+        "#D2D2D0FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 403397323,
+    "img_src": "https://cdn.tigertag.io/img?id=403397323&v=1798711316",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Light Grey",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Light grey",
+    "title": "PETG - Light Grey",
+    "updated_at": 1798711316713
   },
   {
     "RFID_Data": {
@@ -193405,6 +193900,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 119,
+      "color_g": 186,
+      "color_r": 90,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#5ABA77FF",
+    "color_info": {
+      "colors": [
+        "#5ABA77FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 437470629,
+    "img_src": "https://cdn.tigertag.io/img?id=437470629&v=1798711366",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Green",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Green",
+    "title": "PETG - Green",
+    "updated_at": 1798711366697
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 122,
       "color_g": 143,
       "color_r": 155,
@@ -201835,6 +202385,61 @@
     "sku": "3D WOOD-1KG1.75-BLK",
     "title": "Wood PLA - Wood Black",
     "updated_at": 1788470125156
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 88,
+      "color_g": 236,
+      "color_r": 239,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#EFEC58FF",
+    "color_info": {
+      "colors": [
+        "#EFEC58FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 455543225,
+    "img_src": "https://cdn.tigertag.io/img?id=455543225&v=1798711375",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Vivid Yellow",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-VividYellow",
+    "title": "PETG - Vivid Yellow",
+    "updated_at": 1798711375696
   },
   {
     "RFID_Data": {
@@ -218699,14 +219304,14 @@
         "#C68642FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 491809818,
@@ -218716,12 +219321,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Oak (Refill)",
+    "name": "Oak",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01F06K12",
-    "title": "PLA Refill - Oak (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Oak",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -219367,14 +219972,14 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 493710223,
@@ -219384,12 +219989,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Black Luminous",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA-F Luminous",
     "sku": "LTP03A01K11",
-    "title": "PLA-F Luminous - Black Luminous",
-    "updated_at": 1788427780510
+    "title": "PLA-F Luminous - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -225375,6 +225980,61 @@
     "sku": "PROLAB-PLA-PSTPNK",
     "title": "PLA Professional Lab - Pink",
     "updated_at": 1792067282626
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#000000FF",
+    "color_info": {
+      "colors": [
+        "#000000FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 506455141,
+    "img_src": "https://cdn.tigertag.io/img?id=506455141&v=1798710582",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Black",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Black",
+    "title": "PLA Matte - Black",
+    "updated_at": 1798710680770
   },
   {
     "RFID_Data": {
@@ -255405,7 +256065,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -255420,14 +256080,14 @@
         "#45B34BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 571495522,
@@ -255435,14 +256095,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Green",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-GN-1KG",
     "title": "High Speed PLA - Green",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -278382,9 +279042,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 58,
-      "color_g": 122,
-      "color_r": 107,
+      "color_b": 165,
+      "color_g": 186,
+      "color_r": 219,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -278404,10 +279064,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Panchroma",
-    "color": "#6B7A3A",
+    "color": "#DBBAA5",
     "color_info": {
       "colors": [
-        "#6B7A3A"
+        "#DBBAA5"
       ],
       "pantone": null,
       "pantones": null,
@@ -278432,7 +279092,7 @@
     "series": "Matte PLA Panchroma",
     "sku": "CA04007",
     "title": "Matte PLA Panchroma - Army Beige",
-    "updated_at": 1793371330711
+    "updated_at": 1798708194918
   },
   {
     "RFID_Data": {
@@ -297825,6 +298485,61 @@
   },
   {
     "RFID_Data": {
+      "color_a": 255,
+      "color_b": 34,
+      "color_g": 58,
+      "color_r": 92,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#5C3A22FF",
+    "color_info": {
+      "colors": [
+        "#5C3A22FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 667691319,
+    "img_src": "https://cdn.tigertag.io/img?id=667691319&v=1798710158",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Chestnut Black",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Chestnut Black",
+    "title": "PLA Basic - Chestnut Black",
+    "updated_at": 1798710158909
+  },
+  {
+    "RFID_Data": {
       "color_a": 128,
       "color_b": 64,
       "color_g": 240,
@@ -304008,6 +304723,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 155,
+      "color_g": 75,
+      "color_r": 76,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#4C4B9BFF",
+    "color_info": {
+      "colors": [
+        "#4C4B9BFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 681126357,
+    "img_src": "https://cdn.tigertag.io/img?id=681126357&v=1798711342",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Dark Purple",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Dark Purple",
+    "title": "PETG - Dark Purple",
+    "updated_at": 1798711342493
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 59,
       "color_g": 161,
       "color_r": 201,
@@ -304580,10 +305350,10 @@
     "aspect2": null,
     "barcode": "LTP04F01K11",
     "brand": "Lotactree",
-    "color": "#FFBB29",
+    "color": "#FFBB29FF",
     "color_info": {
       "colors": [
-        "#FFBB29"
+        "#FFBB29FF"
       ],
       "pantone": null,
       "pantones": [],
@@ -304607,12 +305377,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1 kg",
-    "name": "PLA-F GOLD",
+    "name": "Gold",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04F01K11",
-    "title": "PLA Force - PLA-F GOLD",
-    "updated_at": 1797953896157
+    "title": "PLA Force - Gold",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -311311,6 +312081,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 68,
+      "color_g": 120,
+      "color_r": 236,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#EC7844FF",
+    "color_info": {
+      "colors": [
+        "#EC7844FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 697126656,
+    "img_src": "https://cdn.tigertag.io/img?id=697126656&v=1798711360",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Orange",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Orange",
+    "title": "PETG - Orange",
+    "updated_at": 1798711360534
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 131,
       "color_g": 25,
       "color_r": 155,
@@ -315630,6 +316455,61 @@
     "sku": "YXP-abs-enhanced",
     "title": "ABS Technical - ENHANCED",
     "updated_at": 1798126273246
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 76,
+      "color_g": 228,
+      "color_r": 240,
+      "data1": 56,
+      "data2": 250,
+      "data3": 270,
+      "data4": 80,
+      "data5": null,
+      "data6": 80,
+      "data7": 100,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 20562,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F0E44CFF",
+    "color_info": {
+      "colors": [
+        "#F0E44CFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 704473626,
+    "img_src": "https://cdn.tigertag.io/img?id=704473626&v=1798711412",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "ABS",
+    "measure": "1000 g",
+    "name": "Yellow",
+    "product_type": "Filament",
+    "series": "ABS",
+    "sku": "GG-ABS-Yellow",
+    "title": "ABS - Yellow",
+    "updated_at": 1798711412417
   },
   {
     "RFID_Data": {
@@ -324973,20 +325853,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#C19A6B",
+    "color": "#C19A6BFF",
     "color_info": {
       "colors": [
-        "#C19A6B"
+        "#C19A6BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 724876390,
@@ -324996,12 +325876,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Wood",
+    "name": "Wood",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01F00K11",
-    "title": "PLA - Lotactree Wood",
-    "updated_at": 1792797946466
+    "title": "PLA - Wood",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -355658,6 +356538,61 @@
     "sku": "EPLA-S175-2300-MWHI",
     "title": "EverLoop Premium rPLA Matt - Matte White",
     "updated_at": 1797766531429
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 59,
+      "color_g": 82,
+      "color_r": 232,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E8523BFF",
+    "color_info": {
+      "colors": [
+        "#E8523BFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 798912691,
+    "img_src": "https://cdn.tigertag.io/img?id=798912691&v=1798711390",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Bright Red",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-BrightRed",
+    "title": "PETG - Bright Red",
+    "updated_at": 1798711390767
   },
   {
     "RFID_Data": {
@@ -401028,6 +401963,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 117,
+      "color_g": 219,
+      "color_r": 218,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#DADB75FF",
+    "color_info": {
+      "colors": [
+        "#DADB75FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 904037669,
+    "img_src": "https://cdn.tigertag.io/img?id=904037669&v=1798710161",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Oak",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Oak",
+    "title": "PLA Basic - Oak",
+    "updated_at": 1798710161738
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 75,
       "color_g": 155,
       "color_r": 46,
@@ -410716,7 +411706,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -410731,14 +411721,14 @@
         "#E1E1E1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 926716147,
@@ -410746,14 +411736,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "White",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-WT-1KG",
     "title": "High Speed PLA - White",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -412350,14 +413340,14 @@
         "#000080FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 931550637,
@@ -412367,12 +413357,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Navy Blue (Refill)",
+    "name": "Navy Blue",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01E11K12",
-    "title": "PLA Refill - Navy Blue (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Navy Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -416464,9 +417454,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 58,
-      "color_g": 122,
-      "color_r": 107,
+      "color_b": 68,
+      "color_g": 98,
+      "color_r": 95,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -416486,10 +417476,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Panchroma",
-    "color": "#6B7A3A",
+    "color": "#5F6244",
     "color_info": {
       "colors": [
-        "#6B7A3A"
+        "#5F6244"
       ],
       "pantone": null,
       "pantones": null,
@@ -416514,7 +417504,7 @@
     "series": "Matte PLA Panchroma",
     "sku": "CA04010",
     "title": "Matte PLA Panchroma - Army Dark Green",
-    "updated_at": 1793371337292
+    "updated_at": 1798708194918
   },
   {
     "RFID_Data": {
@@ -423703,9 +424693,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 58,
-      "color_g": 122,
-      "color_r": 107,
+      "color_b": 74,
+      "color_g": 54,
+      "color_r": 54,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -423725,10 +424715,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Panchroma",
-    "color": "#6B7A3A",
+    "color": "#36364A",
     "color_info": {
       "colors": [
-        "#6B7A3A"
+        "#36364A"
       ],
       "pantone": null,
       "pantones": null,
@@ -423753,7 +424743,7 @@
     "series": "Matte PLA Panchroma",
     "sku": "CA04012",
     "title": "Matte PLA Panchroma - Army Purple",
-    "updated_at": 1793371376323
+    "updated_at": 1798708194918
   },
   {
     "RFID_Data": {
@@ -463266,6 +464256,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 88,
+      "color_g": 236,
+      "color_r": 239,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#EFEC58FF",
+    "color_info": {
+      "colors": [
+        "#EFEC58FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1043677106,
+    "img_src": "https://cdn.tigertag.io/img?id=1043677106&v=1798710150",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Vivid Yellow",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-VividYellow",
+    "title": "PLA Basic - Vivid Yellow",
+    "updated_at": 1798710150839
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 216,
       "color_g": 182,
       "color_r": 32,
@@ -464724,6 +465769,61 @@
     "sku": "8595632830061",
     "title": "CPE - Iced Green Transparent",
     "updated_at": 1792798063884
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 155,
+      "color_g": 75,
+      "color_r": 76,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#4C4B9BFF",
+    "color_info": {
+      "colors": [
+        "#4C4B9BFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1047184841,
+    "img_src": "https://cdn.tigertag.io/img?id=1047184841&v=1798710119",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Dark Purple",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Dark Purple",
+    "title": "PLA Basic - Dark Purple",
+    "updated_at": 1798710119669
   },
   {
     "RFID_Data": {
@@ -491539,14 +492639,14 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1108710206,
@@ -491556,12 +492656,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Silk Black",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PLA Silk",
     "sku": "LTP09G01K11",
-    "title": "PLA Silk - Silk Black",
-    "updated_at": 1788427441868
+    "title": "PLA Silk - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -519261,9 +520361,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 58,
-      "color_g": 122,
-      "color_r": 107,
+      "color_b": 2,
+      "color_g": 140,
+      "color_r": 171,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -519283,10 +520383,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Panchroma",
-    "color": "#6B7A3A",
+    "color": "#AB8C02",
     "color_info": {
       "colors": [
-        "#6B7A3A"
+        "#AB8C02"
       ],
       "pantone": null,
       "pantones": null,
@@ -519311,7 +520411,7 @@
     "series": "Matte PLA Panchroma",
     "sku": "CA04011",
     "title": "Matte PLA Panchroma - Army Light Green",
-    "updated_at": 1793371368799
+    "updated_at": 1798708194918
   },
   {
     "RFID_Data": {
@@ -519587,6 +520687,61 @@
     "sku": "KEX-K5ABS-TANGERINEYELLOW-285-3KG",
     "title": "THE K5 ABS - Tangerine Yellow",
     "updated_at": 1788380570427
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 208,
+      "color_g": 210,
+      "color_r": 210,
+      "data1": 56,
+      "data2": 250,
+      "data3": 270,
+      "data4": 80,
+      "data5": null,
+      "data6": 80,
+      "data7": 100,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 20562,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D2D2D0FF",
+    "color_info": {
+      "colors": [
+        "#D2D2D0FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 1174433917,
+    "img_src": "https://cdn.tigertag.io/img?id=1174433917&v=1798711406",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "ABS",
+    "measure": "1000 g",
+    "name": "Grey",
+    "product_type": "Filament",
+    "series": "ABS",
+    "sku": "GG-ABS-Grey",
+    "title": "ABS - Grey",
+    "updated_at": 1798711406261
   },
   {
     "RFID_Data": {
@@ -541203,6 +542358,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 53,
+      "color_g": 188,
+      "color_r": 125,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#7DBC35FF",
+    "color_info": {
+      "colors": [
+        "#7DBC35FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1226866419,
+    "img_src": "https://cdn.tigertag.io/img?id=1226866419&v=1798710156",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Olive Green",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Olive Green",
+    "title": "PLA Basic - Olive Green",
+    "updated_at": 1798710156204
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 179,
       "color_g": 155,
       "color_r": 67,
@@ -542476,6 +543686,61 @@
     "sku": "SW10144.2",
     "title": "PMMA - Staubgrau",
     "updated_at": 1797713810695
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 188,
+      "color_g": 137,
+      "color_r": 148,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#9489BCFF",
+    "color_info": {
+      "colors": [
+        "#9489BCFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1229007193,
+    "img_src": "https://cdn.tigertag.io/img?id=1229007193&v=1798710125",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Purple",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Purple",
+    "title": "PLA Basic - Purple",
+    "updated_at": 1798710125718
   },
   {
     "RFID_Data": {
@@ -550009,12 +551274,12 @@
         "#FFC90EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 1018",
       "ral_delta_e": 1.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -550030,12 +551295,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "250 g",
-    "name": "TPU Yellow 250g",
+    "name": "Yellow",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01C01G01",
-    "title": "TPU - TPU Yellow 250g",
-    "updated_at": 1788427824285
+    "title": "TPU - Yellow",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -560189,7 +561454,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -560204,14 +561469,14 @@
         "#2A3FA0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1271640943,
@@ -560219,14 +561484,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Blue(Klein Blue)",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-BL-1KG",
     "title": "High Speed PLA - Blue(Klein Blue)",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -563659,6 +564924,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 34,
+      "color_g": 63,
+      "color_r": 138,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#8A3F22FF",
+    "color_info": {
+      "colors": [
+        "#8A3F22FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1280269969,
+    "img_src": "https://cdn.tigertag.io/img?id=1280269969&v=1798710182",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Copper Red",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Copper",
+    "title": "PLA Silk - Copper Red",
+    "updated_at": 1798710182134
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 198,
       "color_g": 91,
       "color_r": 30,
@@ -566323,6 +567643,61 @@
     "sku": "FMT-PETG-HF-GLD",
     "title": "High Speed PETG - Gold",
     "updated_at": 1796034528193
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 31,
+      "color_g": 138,
+      "color_r": 229,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E58A1FFF",
+    "color_info": {
+      "colors": [
+        "#E58A1FFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1286157637,
+    "img_src": "https://cdn.tigertag.io/img?id=1286157637&v=1798710193",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Orange",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Orange",
+    "title": "PLA Silk - Orange",
+    "updated_at": 1798710193147
   },
   {
     "RFID_Data": {
@@ -572128,6 +573503,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 42,
+      "color_g": 91,
+      "color_r": 135,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#875B2AFF",
+    "color_info": {
+      "colors": [
+        "#875B2AFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1298934727,
+    "img_src": "https://cdn.tigertag.io/img?id=1298934727&v=1798710153",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Coffee Brown",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Coffee Brown",
+    "title": "PLA Basic - Coffee Brown",
+    "updated_at": 1798710153600
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 187,
       "color_g": 181,
       "color_r": 183,
@@ -576133,14 +577563,14 @@
         "#4CAF5033"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1306485147,
@@ -576150,12 +577580,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Translucent Green",
+    "name": "Green",
     "product_type": "Filament",
     "series": "PLA Translucent",
     "sku": "LTP18L06K13",
-    "title": "PLA Translucent - Translucent Green",
-    "updated_at": 1788427486727
+    "title": "PLA Translucent - Green",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -593296,20 +594726,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#FF5F1F",
+    "color": "#FF5F1FFF",
     "color_info": {
       "colors": [
-        "#FF5F1F"
+        "#FF5F1FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1345874552,
@@ -593319,12 +594749,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Neon Orange (Refill)",
+    "name": "Neon Orange",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01C04K12",
-    "title": "PLA Refill - Neon Orange (Refill)",
-    "updated_at": 1792798166309
+    "title": "PLA Refill - Neon Orange",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -612111,7 +613541,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -612126,12 +613556,12 @@
         "#44484BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7024",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -612145,14 +613575,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Grey",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-GREY",
     "title": "High Speed PLA - Grey",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -644006,12 +645436,12 @@
         "#FDF5E6FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9001",
       "ral_delta_e": 3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -644027,12 +645457,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Warm White",
+    "name": "Warm White",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01A03K11",
-    "title": "PLA - Lotactree Warm White",
-    "updated_at": 1788427294164
+    "title": "PLA - Warm White",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -658532,7 +659962,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -658547,14 +659977,14 @@
         "#FAEA0CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1493780857,
@@ -658562,14 +659992,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Yellow",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-YL-1KG",
     "title": "High Speed PLA - Yellow",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -663668,6 +665098,61 @@
     "sku": "PTGX-S175-4000-WEAP",
     "title": "rPETG Pastell - Weiche Aprikose (Pastell-Orange)",
     "updated_at": 1797766531429
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 238,
+      "color_g": 210,
+      "color_r": 154,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#9AD2EEFF",
+    "color_info": {
+      "colors": [
+        "#9AD2EEFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1504263472,
+    "img_src": "https://cdn.tigertag.io/img?id=1504263472&v=1798710170",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Light Blue",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-LightBlue",
+    "title": "PLA Basic - Light Blue",
+    "updated_at": 1798710170104
   },
   {
     "RFID_Data": {
@@ -685215,6 +686700,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#000000FF",
+    "color_info": {
+      "colors": [
+        "#000000FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1553890001,
+    "img_src": "https://cdn.tigertag.io/img?id=1553890001&v=1798710105",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Black",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Black",
+    "title": "PLA Basic - Black",
+    "updated_at": 1798710105123
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 74,
       "color_g": 74,
       "color_r": 71,
@@ -692092,6 +693632,61 @@
     "sku": "PLAX-S175-5000-GANE",
     "title": "rPLA Glitzer - Galaktischer Nebel (Blau-Glitzer)",
     "updated_at": 1797766531429
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 119,
+      "color_g": 186,
+      "color_r": 90,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#5ABA77FF",
+    "color_info": {
+      "colors": [
+        "#5ABA77FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1569361118,
+    "img_src": "https://cdn.tigertag.io/img?id=1569361118&v=1798710142",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Green",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Green",
+    "title": "PLA Basic - Green",
+    "updated_at": 1798710142722
   },
   {
     "RFID_Data": {
@@ -707049,6 +708644,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 76,
+      "color_g": 228,
+      "color_r": 240,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F0E44CFF",
+    "color_info": {
+      "colors": [
+        "#F0E44CFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 1604351538,
+    "img_src": "https://cdn.tigertag.io/img?id=1604351538&v=1798711336",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Yellow",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Yellow",
+    "title": "PETG - Yellow",
+    "updated_at": 1798711336278
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 200,
       "color_g": 200,
       "color_r": 240,
@@ -711513,6 +713163,61 @@
     "sku": "KEX-K5ASA-BLACK-285-1KG",
     "title": "THE K5 ASA - Black",
     "updated_at": 1788380953321
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 158,
+      "color_g": 78,
+      "color_r": 31,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#1F4E9EFF",
+    "color_info": {
+      "colors": [
+        "#1F4E9EFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1614301813,
+    "img_src": "https://cdn.tigertag.io/img?id=1614301813&v=1798710167",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Blue",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Blue",
+    "title": "PLA Silk - Blue",
+    "updated_at": 1798710167455
   },
   {
     "RFID_Data": {
@@ -738660,6 +740365,61 @@
     "sku": "PLA-MAT-ORANGE-1000-175",
     "title": "PLA Matte - Orange",
     "updated_at": 1788461745704
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 83,
+      "color_g": 200,
+      "color_r": 148,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#94C853FF",
+    "color_info": {
+      "colors": [
+        "#94C853FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1677505342,
+    "img_src": "https://cdn.tigertag.io/img?id=1677505342&v=1798710122",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Light Green",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Light Green",
+    "title": "PLA Basic - Light Green",
+    "updated_at": 1798710122659
   },
   {
     "RFID_Data": {
@@ -780932,6 +782692,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 208,
+      "color_g": 210,
+      "color_r": 210,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D2D2D0FF",
+    "color_info": {
+      "colors": [
+        "#D2D2D0FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1780945987,
+    "img_src": "https://cdn.tigertag.io/img?id=1780945987&v=1798710095",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Light Grey",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Light grey",
+    "title": "PLA Basic - Light Grey",
+    "updated_at": 1798710096232
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 66,
       "color_g": 62,
       "color_r": 56,
@@ -787800,20 +789615,20 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#C19A6B",
+    "color": "#C19A6BFF",
     "color_info": {
       "colors": [
-        "#C19A6B"
+        "#C19A6BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1797797680,
@@ -787823,12 +789638,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Wood",
+    "name": "Wood",
     "product_type": "Filament",
     "series": "PLA-E",
     "sku": "LTP18F00K11",
-    "title": "PLA-E - Lotactree Wood",
-    "updated_at": 1792798914468
+    "title": "PLA-E - Wood",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -794643,6 +796458,61 @@
     "sku": "HJ-ABS-175R1KG",
     "title": "ABS+ - Red",
     "updated_at": 1793177156395
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 244,
+      "color_g": 243,
+      "color_r": 241,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F1F3F4FF",
+    "color_info": {
+      "colors": [
+        "#F1F3F4FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1813412845,
+    "img_src": "https://cdn.tigertag.io/img?id=1813412845&v=1798710151",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "White",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-White",
+    "title": "PLA Silk - White",
+    "updated_at": 1798710152344
   },
   {
     "RFID_Data": {
@@ -803083,6 +804953,61 @@
     "sku": "RCR-FOAMY-NUDE-285",
     "title": "Filaflex Foamy - Nude",
     "updated_at": 1794868945495
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 34,
+      "color_g": 58,
+      "color_r": 92,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#5C3A22FF",
+    "color_info": {
+      "colors": [
+        "#5C3A22FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 1834423067,
+    "img_src": "https://cdn.tigertag.io/img?id=1834423067&v=1798711384",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Chestnut Black",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Chestnut Black",
+    "title": "PETG - Chestnut Black",
+    "updated_at": 1798711384695
   },
   {
     "RFID_Data": {
@@ -875193,6 +877118,116 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 250,
+      "data3": 270,
+      "data4": 80,
+      "data5": null,
+      "data6": 80,
+      "data7": 100,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 20562,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#000000FF",
+    "color_info": {
+      "colors": [
+        "#000000FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 1990382035,
+    "img_src": "https://cdn.tigertag.io/img?id=1990382035&v=1798711402",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "ABS",
+    "measure": "1000 g",
+    "name": "Black",
+    "product_type": "Filament",
+    "series": "ABS",
+    "sku": "GG-ABS-BLACK",
+    "title": "ABS - Black",
+    "updated_at": 1798711403070
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 152,
+      "color_g": 87,
+      "color_r": 217,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D95798FF",
+    "color_info": {
+      "colors": [
+        "#D95798FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 1990427278,
+    "img_src": "https://cdn.tigertag.io/img?id=1990427278&v=1798710101",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Magenta",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Magenta",
+    "title": "PLA Basic - Magenta",
+    "updated_at": 1798710102105
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 242,
       "color_g": 242,
       "color_r": 242,
@@ -885628,14 +887663,14 @@
         "#FFFFFFFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2013553324,
@@ -885645,12 +887680,12 @@
     "info3": false,
     "material": "PC",
     "measure": "1000 g",
-    "name": "Lotactree White",
+    "name": "White",
     "product_type": "Filament",
     "series": "PC",
     "sku": "LTC01A00K11",
-    "title": "PC - Lotactree White",
-    "updated_at": 1788427192216
+    "title": "PC - White",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -896947,6 +898982,61 @@
     "sku": "KEX-K5ABS-GRAYBLUE-175-1KG",
     "title": "THE K5 ABS - Gray Blue",
     "updated_at": 1788380570427
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 255,
+      "color_g": 255,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 250,
+      "data3": 270,
+      "data4": 80,
+      "data5": null,
+      "data6": 80,
+      "data7": 100,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 20562,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#FFFFFFFF",
+    "color_info": {
+      "colors": [
+        "#FFFFFFFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2037493339,
+    "img_src": "https://cdn.tigertag.io/img?id=2037493339&v=1798711409",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "ABS",
+    "measure": "1000 g",
+    "name": "White",
+    "product_type": "Filament",
+    "series": "ABS",
+    "sku": "GG-ABS-White",
+    "title": "ABS - White",
+    "updated_at": 1798711409291
   },
   {
     "RFID_Data": {
@@ -938324,6 +940414,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 0,
+      "color_g": 0,
+      "color_r": 0,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#000000FF",
+    "color_info": {
+      "colors": [
+        "#000000FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2129524926,
+    "img_src": "https://cdn.tigertag.io/img?id=2129524926&v=1798710187",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Black",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Black",
+    "title": "PLA Silk - Black",
+    "updated_at": 1798710187725
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 240,
       "color_g": 208,
       "color_r": 143,
@@ -966702,6 +968847,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 53,
+      "color_g": 188,
+      "color_r": 125,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#7DBC35FF",
+    "color_info": {
+      "colors": [
+        "#7DBC35FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2194420729,
+    "img_src": "https://cdn.tigertag.io/img?id=2194420729&v=1798711381",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Olive Green",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-OLIVE Green",
+    "title": "PETG - Olive Green",
+    "updated_at": 1798711381841
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 222,
       "color_g": 177,
       "color_r": 111,
@@ -973274,6 +975474,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 38,
+      "color_g": 149,
+      "color_r": 201,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#C99526FF",
+    "color_info": {
+      "colors": [
+        "#C99526FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2207330735,
+    "img_src": "https://cdn.tigertag.io/img?id=2207330735&v=1798710170",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Golden",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Gold",
+    "title": "PLA Silk - Golden",
+    "updated_at": 1798710170504
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 5,
       "color_g": 183,
       "color_r": 242,
@@ -978254,6 +980509,61 @@
     "sku": "KEX-K5PLACC-GLOWINTHEDARKGREEN-285-1KG",
     "title": "The K5 PLA CC - Glow In The Dark Green",
     "updated_at": 1792844515723
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 171,
+      "color_g": 105,
+      "color_r": 118,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#7669ABFF",
+    "color_info": {
+      "colors": [
+        "#7669ABFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2217379953,
+    "img_src": "https://cdn.tigertag.io/img?id=2217379953&v=1798710128",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Lavender Blue",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Lavender Blue",
+    "title": "PLA Basic - Lavender Blue",
+    "updated_at": 1798710128407
   },
   {
     "RFID_Data": {
@@ -988290,6 +990600,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 195,
+      "color_g": 157,
+      "color_r": 221,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#DD9DC3FF",
+    "color_info": {
+      "colors": [
+        "#DD9DC3FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2241076598,
+    "img_src": "https://cdn.tigertag.io/img?id=2241076598&v=1798710131",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Pink",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Pink",
+    "title": "PLA Basic - Pink",
+    "updated_at": 1798710131107
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 0,
       "color_g": 221,
       "color_r": 255,
@@ -989576,7 +991941,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -989591,12 +991956,12 @@
         "#2C2C2CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9004",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -989610,14 +991975,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Black",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-BK-1KG",
     "title": "High Speed PLA - Black",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -1017886,6 +1020251,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 42,
+      "color_g": 91,
+      "color_r": 135,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#875B2AFF",
+    "color_info": {
+      "colors": [
+        "#875B2AFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2307985687,
+    "img_src": "https://cdn.tigertag.io/img?id=2307985687&v=1798711378",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Coffee Brown",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Coffee Brown",
+    "title": "PETG - Coffee Brown",
+    "updated_at": 1798711378986
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 236,
       "color_g": 234,
       "color_r": 217,
@@ -1024293,6 +1026713,61 @@
     "sku": "DLZ-EU-TB-HSPLA_MB-OM-1KG",
     "title": "High Speed PLA Marble - Oreo Marble",
     "updated_at": 1788534684923
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 219,
+      "color_g": 185,
+      "color_r": 86,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#56B9DBFF",
+    "color_info": {
+      "colors": [
+        "#56B9DBFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2322817000,
+    "img_src": "https://cdn.tigertag.io/img?id=2322817000&v=1798711332",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Cyan",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Cyan",
+    "title": "PETG - Cyan",
+    "updated_at": 1798711333087
   },
   {
     "RFID_Data": {
@@ -1044096,12 +1046571,12 @@
         "#FF7F00FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2003",
       "ral_delta_e": 2.6,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1044117,12 +1046592,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Orange (Refill)",
+    "name": "Orange",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01C00K12",
-    "title": "PLA Refill - Orange (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Orange",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1136368,14 +1138843,14 @@
         "#C8E6C9FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2591302157,
@@ -1136385,12 +1138860,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Force Glow Green",
+    "name": "Glow Green",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04K00K11",
-    "title": "PLA Force - Force Glow Green",
-    "updated_at": 1788427330314
+    "title": "PLA Force - Glow Green",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1138243,7 +1140718,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -1138258,14 +1140733,14 @@
         "#EB7EA5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2595123435,
@@ -1138273,14 +1140748,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Pink",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-PK-1KG",
     "title": "High Speed PLA - Pink",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -1149098,6 +1151573,61 @@
     "sku": "794020308689",
     "title": "Tough PLA - Silver",
     "updated_at": 1797766536236
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 58,
+      "color_g": 209,
+      "color_r": 227,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E3D13AFF",
+    "color_info": {
+      "colors": [
+        "#E3D13AFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2619799810,
+    "img_src": "https://cdn.tigertag.io/img?id=2619799810&v=1798710578",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Yellow",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Yellow",
+    "title": "PLA Matte - Yellow",
+    "updated_at": 1798710680770
   },
   {
     "RFID_Data": {
@@ -1173970,6 +1176500,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 86,
+      "color_g": 232,
+      "color_r": 242,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F2E856FF",
+    "color_info": {
+      "colors": [
+        "#F2E856FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2674506849,
+    "img_src": "https://cdn.tigertag.io/img?id=2674506849&v=1798710139",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Bright Yellow",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Bright Yellow",
+    "title": "PLA Basic - Bright Yellow",
+    "updated_at": 1798710139796
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 17,
       "color_g": 17,
       "color_r": 17,
@@ -1187296,6 +1189881,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 164,
+      "color_g": 167,
+      "color_r": 167,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#A7A7A4FF",
+    "color_info": {
+      "colors": [
+        "#A7A7A4FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2703131299,
+    "img_src": "https://cdn.tigertag.io/img?id=2703131299&v=1798711339",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Dark Grey",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Dark grey",
+    "title": "PETG - Dark Grey",
+    "updated_at": 1798711339448
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 64,
       "color_b2": 196,
       "color_b3": 64,
@@ -1196166,6 +1198806,61 @@
     "sku": "KEX-K5PLA-SKIN-175-3KG",
     "title": "THE K5 PLA - Skin",
     "updated_at": 1788378077817
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 120,
+      "color_g": 152,
+      "color_r": 168,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#A89878FF",
+    "color_info": {
+      "colors": [
+        "#A89878FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2721141031,
+    "img_src": "https://cdn.tigertag.io/img?id=2721141031&v=1798710684",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Oak",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Oak",
+    "title": "PLA Matte - Oak",
+    "updated_at": 1798710684797
   },
   {
     "RFID_Data": {
@@ -1233500,6 +1236195,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 59,
+      "color_g": 82,
+      "color_r": 232,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E8523BFF",
+    "color_info": {
+      "colors": [
+        "#E8523BFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2799697723,
+    "img_src": "https://cdn.tigertag.io/img?id=2799697723&v=1798710164",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Bright Red",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-BrightRed",
+    "title": "PLA Basic - Bright Red",
+    "updated_at": 1798710164536
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 242,
       "color_g": 247,
       "color_r": 247,
@@ -1235606,6 +1238356,61 @@
     "sku": "061 175 NGR 0750",
     "title": "PETG - Neon Grün",
     "updated_at": 1795221740501
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 76,
+      "color_g": 228,
+      "color_r": 240,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F0E44CFF",
+    "color_info": {
+      "colors": [
+        "#F0E44CFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2804378173,
+    "img_src": "https://cdn.tigertag.io/img?id=2804378173&v=1798710113",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Yellow",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Yellow",
+    "title": "PLA Basic - Yellow",
+    "updated_at": 1798710113967
   },
   {
     "RFID_Data": {
@@ -1250644,9 +1253449,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 47,
-      "color_g": 47,
-      "color_r": 211,
+      "color_b": 46,
+      "color_g": 49,
+      "color_r": 191,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -1250666,10 +1253471,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Panchroma",
-    "color": "#D32F2F",
+    "color": "#BF312E",
     "color_info": {
       "colors": [
-        "#D32F2F"
+        "#BF312E"
       ],
       "pantone": null,
       "pantones": null,
@@ -1250694,7 +1253499,7 @@
     "series": "Matte PLA Panchroma",
     "sku": "CA04013",
     "title": "Matte PLA Panchroma - Army Red",
-    "updated_at": 1793371375327
+    "updated_at": 1798708194918
   },
   {
     "RFID_Data": {
@@ -1258951,6 +1261756,61 @@
     "sku": "201 175 WB 1000",
     "title": "ABS - Wasserblau",
     "updated_at": 1795219063798
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 99,
+      "color_g": 138,
+      "color_r": 31,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#1F8A63FF",
+    "color_info": {
+      "colors": [
+        "#1F8A63FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2859354467,
+    "img_src": "https://cdn.tigertag.io/img?id=2859354467&v=1798710164",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Green",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-DarkGreen",
+    "title": "PLA Silk - Green",
+    "updated_at": 1798710164547
   },
   {
     "RFID_Data": {
@@ -1283177,6 +1286037,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 255,
+      "color_g": 255,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#FFFFFFFF",
+    "color_info": {
+      "colors": [
+        "#FFFFFFFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 2911790382,
+    "img_src": "https://cdn.tigertag.io/img?id=2911790382&v=1798710107",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "White",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-White",
+    "title": "PLA Basic - White",
+    "updated_at": 1798710107958
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 43,
       "color_b2": 58,
       "color_b3": 181,
@@ -1284993,6 +1287908,61 @@
     "sku": "6983c5e77ff7a",
     "title": "Matte PLA - White",
     "updated_at": 1797766525236
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 255,
+      "color_g": 255,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#FFFFFFFF",
+    "color_info": {
+      "colors": [
+        "#FFFFFFFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2916588469,
+    "img_src": "https://cdn.tigertag.io/img?id=2916588469&v=1798710588",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "White",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-White",
+    "title": "PLA Matte - White",
+    "updated_at": 1798710680770
   },
   {
     "RFID_Data": {
@@ -1290588,7 +1293558,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -1290603,12 +1293573,12 @@
         "#B73931FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 3016",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1290622,14 +1293592,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Red",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-RD-1KG",
     "title": "High Speed PLA - Red",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -1291019,6 +1293989,61 @@
     "sku": "GD-PLA-LIGHT-YELLOW-285-1KG",
     "title": "PLA - Light Yellow",
     "updated_at": 1797766525236
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 255,
+      "color_g": 255,
+      "color_r": 255,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#FFFFFFFF",
+    "color_info": {
+      "colors": [
+        "#FFFFFFFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 2930876151,
+    "img_src": "https://cdn.tigertag.io/img?id=2930876151&v=1798711329",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "White",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-White",
+    "title": "PETG - White",
+    "updated_at": 1798711329882
   },
   {
     "RFID_Data": {
@@ -1334101,6 +1337126,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 164,
+      "color_g": 89,
+      "color_r": 100,
+      "data1": 56,
+      "data2": 250,
+      "data3": 270,
+      "data4": 80,
+      "data5": null,
+      "data6": 80,
+      "data7": 100,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 20562,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#6459A4FF",
+    "color_info": {
+      "colors": [
+        "#6459A4FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3027451972,
+    "img_src": "https://cdn.tigertag.io/img?id=3027451972&v=1798711418",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "ABS",
+    "measure": "1000 g",
+    "name": "Klein Blue",
+    "product_type": "Filament",
+    "series": "ABS",
+    "sku": "GG-ABS-Klein Blue",
+    "title": "ABS - Klein Blue",
+    "updated_at": 1798711418574
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 42,
       "color_g": 94,
       "color_r": 140,
@@ -1362055,14 +1365135,14 @@
         "#6A0DADFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3090863843,
@@ -1362072,12 +1365152,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Purple (Refill)",
+    "name": "Purple",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01E04K12",
-    "title": "PLA Refill - Purple (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Purple",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1363190,6 +1366270,61 @@
     "sku": "SW10299.2",
     "title": "Tough PLA - Staubgrau",
     "updated_at": 1797712971140
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 47,
+      "color_g": 38,
+      "color_r": 214,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D6262FFF",
+    "color_info": {
+      "colors": [
+        "#D6262FFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3093311298,
+    "img_src": "https://cdn.tigertag.io/img?id=3093311298&v=1798710133",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Dark Red",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Dark Red",
+    "title": "PLA Basic - Dark Red",
+    "updated_at": 1798710133729
   },
   {
     "RFID_Data": {
@@ -1370271,6 +1373406,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 154,
+      "color_g": 69,
+      "color_r": 53,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#35459AFF",
+    "color_info": {
+      "colors": [
+        "#35459AFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3108984552,
+    "img_src": "https://cdn.tigertag.io/img?id=3108984552&v=1798711399",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Dark Blue",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-DarkBlue",
+    "title": "PETG - Dark Blue",
+    "updated_at": 1798711400000
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 204,
       "color_g": 102,
       "color_r": 255,
@@ -1373446,6 +1376636,61 @@
     "sku": "G3D-ABS-TRANSPARENT-175-1KG",
     "title": "ABS - Transparent",
     "updated_at": 1788463618804
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 238,
+      "color_g": 210,
+      "color_r": 154,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#9AD2EEFF",
+    "color_info": {
+      "colors": [
+        "#9AD2EEFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3116579948,
+    "img_src": "https://cdn.tigertag.io/img?id=3116579948&v=1798711396",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Light Blue",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-LightBlue",
+    "title": "PETG - Light Blue",
+    "updated_at": 1798711396955
   },
   {
     "RFID_Data": {
@@ -1381701,6 +1384946,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 153,
+      "color_g": 151,
+      "color_r": 142,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#8E9799FF",
+    "color_info": {
+      "colors": [
+        "#8E9799FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3133464499,
+    "img_src": "https://cdn.tigertag.io/img?id=3133464499&v=1798710687",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Grey",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Grey",
+    "title": "PLA Matte - Grey",
+    "updated_at": 1798710687929
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 26,
       "color_g": 26,
       "color_r": 26,
@@ -1383993,9 +1387293,9 @@
   {
     "RFID_Data": {
       "color_a": 255,
-      "color_b": 58,
-      "color_g": 122,
-      "color_r": 107,
+      "color_b": 77,
+      "color_g": 90,
+      "color_r": 121,
       "data1": 56,
       "data2": 190,
       "data3": 230,
@@ -1384015,10 +1387315,10 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Panchroma",
-    "color": "#6B7A3A",
+    "color": "#795A4D",
     "color_info": {
       "colors": [
-        "#6B7A3A"
+        "#795A4D"
       ],
       "pantone": null,
       "pantones": null,
@@ -1384043,7 +1387343,7 @@
     "series": "Matte PLA Panchroma",
     "sku": "CA04009",
     "title": "Matte PLA Panchroma - Army Brown",
-    "updated_at": 1793371337708
+    "updated_at": 1798708194918
   },
   {
     "RFID_Data": {
@@ -1385940,6 +1389240,61 @@
     "sku": "GWCZ-EL-PLA-151",
     "title": "PLA Wood - Medium Brown",
     "updated_at": 1792190777193
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 47,
+      "color_g": 38,
+      "color_r": 214,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D6262FFF",
+    "color_info": {
+      "colors": [
+        "#D6262FFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3143482153,
+    "img_src": "https://cdn.tigertag.io/img?id=3143482153&v=1798711357",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Dark Red",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Dark Red",
+    "title": "PETG - Dark Red",
+    "updated_at": 1798711357503
   },
   {
     "RFID_Data": {
@@ -1389910,7 +1393265,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -1389925,14 +1393280,14 @@
         "#7ED957FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3152553764,
@@ -1389940,14 +1393295,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Jelly Green",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-JG-1KG",
     "title": "High Speed PLA - Jelly Green",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -1390451,6 +1393806,61 @@
     "sku": "F2P-PETG-GREY-175-3000",
     "title": "PETG Basic - Grey",
     "updated_at": 1794992272505
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 219,
+      "color_g": 185,
+      "color_r": 86,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#56B9DBFF",
+    "color_info": {
+      "colors": [
+        "#56B9DBFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3153938920,
+    "img_src": "https://cdn.tigertag.io/img?id=3153938920&v=1798710110",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Cyan",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Cyan",
+    "title": "PLA Basic - Cyan",
+    "updated_at": 1798710110726
   },
   {
     "RFID_Data": {
@@ -1399519,14 +1402929,14 @@
         "#1565C0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3175535798,
@@ -1399536,12 +1402946,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU Blue 1kg",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01E02K11",
-    "title": "TPU - TPU Blue 1kg",
-    "updated_at": 1788427824285
+    "title": "TPU - Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1433583,14 +1436993,14 @@
         "#B08D57FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3255300374,
@@ -1433600,12 +1437010,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Teak",
+    "name": "Teak",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01F05K11",
-    "title": "PLA - Lotactree Teak",
-    "updated_at": 1788427294164
+    "title": "PLA - Teak",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -1441142,12 +1444552,12 @@
         "#2E86C1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 5012",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1441163,12 +1444573,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU Lake Blue",
+    "name": "Lake Blue",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01E01K11",
-    "title": "TPU - TPU Lake Blue",
-    "updated_at": 1788427824285
+    "title": "TPU - Lake Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1452711,6 +1456121,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 86,
+      "color_g": 232,
+      "color_r": 242,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F2E856FF",
+    "color_info": {
+      "colors": [
+        "#F2E856FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3296347054,
+    "img_src": "https://cdn.tigertag.io/img?id=3296347054&v=1798711363",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Bright Yellow",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-BrightYello",
+    "title": "PETG - Bright Yellow",
+    "updated_at": 1798711363602
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 54,
       "color_g": 77,
       "color_r": 31,
@@ -1458804,22 +1462269,22 @@
     "aspect2": "Rainbow",
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#D81F26",
+    "color": "#D81F26FF",
     "color_info": {
       "colors": [
-        "#D81F26",
-        "#FFD500",
-        "#1E5BD8"
+        "#D81F26FF",
+        "#FFD500FF",
+        "#1E5BD8FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "multi"
     },
     "id": 3310546261,
@@ -1458829,12 +1462294,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Force Glow Rainbow",
+    "name": "Glow Rainbow",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04J05K11",
-    "title": "PLA Force - Force Glow Rainbow",
-    "updated_at": 1792799699506
+    "title": "PLA Force - Glow Rainbow",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1466084,6 +1469549,61 @@
     "sku": "BF-PETG-ORANGE-1000G",
     "title": "PETG Standard - Orange",
     "updated_at": 1797766531429
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 58,
+      "color_g": 194,
+      "color_r": 217,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D9C23AFF",
+    "color_info": {
+      "colors": [
+        "#D9C23AFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3327512307,
+    "img_src": "https://cdn.tigertag.io/img?id=3327512307&v=1798710179",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Yellow",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Yellow",
+    "title": "PLA Silk - Yellow",
+    "updated_at": 1798710179324
   },
   {
     "RFID_Data": {
@@ -1479368,7 +1482888,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -1479383,14 +1482903,14 @@
         "#F88B7EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3362429235,
@@ -1479398,14 +1482918,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Coral Pink",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-CP-1KG",
     "title": "High Speed PLA - Coral Pink",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -1487162,6 +1490682,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 234,
+      "color_g": 236,
+      "color_r": 232,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E8ECEAFF",
+    "color_info": {
+      "colors": [
+        "#E8ECEAFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3379948378,
+    "img_src": "https://cdn.tigertag.io/img?id=3379948378&v=1798710548",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Off White",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Offwhite",
+    "title": "PLA Matte - Off White",
+    "updated_at": 1798710680771
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 255,
       "color_g": 255,
       "color_r": 255,
@@ -1489610,6 +1493185,61 @@
     "sku": "700-001-1477",
     "title": "PLA Luminous - Yellow",
     "updated_at": 1788439953008
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 156,
+      "color_g": 148,
+      "color_r": 141,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#8D949CFF",
+    "color_info": {
+      "colors": [
+        "#8D949CFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3385671933,
+    "img_src": "https://cdn.tigertag.io/img?id=3385671933&v=1798710161",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Silver",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Silver",
+    "title": "PLA Silk - Silver",
+    "updated_at": 1798710161287
   },
   {
     "RFID_Data": {
@@ -1498064,14 +1501694,14 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
     },
     "aspect1": "Basic",
     "aspect2": null,
-    "barcode": "6949575276578",
+    "barcode": null,
     "brand": "Sunlu",
     "color": "#4D663DFF",
     "color_info": {
@@ -1498079,14 +1501709,14 @@
         "#4D663DFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3406441789,
@@ -1498094,14 +1501724,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Olive Green",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-OG-1KG",
     "title": "High Speed PLA - Olive Green",
-    "updated_at": 1788312848517
+    "updated_at": 1798708814761
   },
   {
     "RFID_Data": {
@@ -1507870,18 +1511500,18 @@
     "aspect2": null,
     "barcode": null,
     "brand": "Lotactree",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1507897,12 +1511527,12 @@
     "info3": false,
     "material": "ASA-CF",
     "measure": "1 kg",
-    "name": "ASA-CF 15",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ASA",
     "sku": "LTS03A01K11",
-    "title": "ASA - ASA-CF 15",
-    "updated_at": 1793721311234
+    "title": "ASA - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1524782,6 +1528412,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 164,
+      "color_g": 89,
+      "color_r": 100,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#6459A4FF",
+    "color_info": {
+      "colors": [
+        "#6459A4FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3464824369,
+    "img_src": "https://cdn.tigertag.io/img?id=3464824369&v=1798710145",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Klein Purple",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Klein Blue",
+    "title": "PLA Basic - Klein Purple",
+    "updated_at": 1798710145502
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 129,
       "color_g": 127,
       "color_r": 126,
@@ -1525856,7 +1529541,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -1525871,12 +1529556,12 @@
         "#F87832FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2008",
       "ral_delta_e": 1.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1525890,14 +1529575,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Orange",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-OR-1KG",
     "title": "High Speed PLA - Orange",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -1538129,14 +1541814,14 @@
         "#F2F2F0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3495154595,
@@ -1538146,12 +1541831,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Milky White Luminous",
+    "name": "Milky White",
     "product_type": "Filament",
     "series": "PLA-F Luminous",
     "sku": "LTP03A05K11",
-    "title": "PLA-F Luminous - Milky White Luminous",
-    "updated_at": 1788427780510
+    "title": "PLA-F Luminous - Milky White",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1548031,6 +1551716,61 @@
   },
   {
     "RFID_Data": {
+      "color_a": 255,
+      "color_b": 54,
+      "color_g": 47,
+      "color_r": 198,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#C62F36FF",
+    "color_info": {
+      "colors": [
+        "#C62F36FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3518379169,
+    "img_src": "https://cdn.tigertag.io/img?id=3518379169&v=1798710690",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Dark Red",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Dark Red",
+    "title": "PLA Matte - Dark Red",
+    "updated_at": 1798710690995
+  },
+  {
+    "RFID_Data": {
       "color_a": 51,
       "color_b": 245,
       "color_g": 245,
@@ -1551168,6 +1554908,61 @@
     "sku": "VFFRWT17511",
     "title": "Rock PLA - Rock White",
     "updated_at": 1794474907533
+  },
+  {
+    "RFID_Data": {
+      "color_a": 51,
+      "color_b": 230,
+      "color_g": 233,
+      "color_r": 230,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 67,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Translucent",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E6E9E633",
+    "color_info": {
+      "colors": [
+        "#E6E9E633"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3524995583,
+    "img_src": "https://cdn.tigertag.io/img?id=3524995583&v=1798711319",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Transparent",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Transparent",
+    "title": "PETG - Transparent",
+    "updated_at": 1798711320031
   },
   {
     "RFID_Data": {
@@ -1555783,6 +1559578,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 119,
+      "color_g": 186,
+      "color_r": 90,
+      "data1": 56,
+      "data2": 250,
+      "data3": 270,
+      "data4": 80,
+      "data5": null,
+      "data6": 80,
+      "data7": 100,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 20562,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#5ABA77FF",
+    "color_info": {
+      "colors": [
+        "#5ABA77FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3535331309,
+    "img_src": "https://cdn.tigertag.io/img?id=3535331309&v=1798711415",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "ABS",
+    "measure": "1000 g",
+    "name": "Green",
+    "product_type": "Filament",
+    "series": "ABS",
+    "sku": "GG-ABS-Green",
+    "title": "ABS - Green",
+    "updated_at": 1798711415462
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 230,
       "color_g": 230,
       "color_r": 230,
@@ -1556797,6 +1560647,61 @@
     "sku": "NS-NEXTLITEPLA-SILVER",
     "title": "NextLite PLA - Silver",
     "updated_at": 1795797579077
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 86,
+      "color_g": 172,
+      "color_r": 41,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#29AC56FF",
+    "color_info": {
+      "colors": [
+        "#29AC56FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3537243972,
+    "img_src": "https://cdn.tigertag.io/img?id=3537243972&v=1798711393",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Dark Green",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-DarkGreen",
+    "title": "PETG - Dark Green",
+    "updated_at": 1798711393678
   },
   {
     "RFID_Data": {
@@ -1605544,6 +1609449,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 83,
+      "color_g": 200,
+      "color_r": 148,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#94C853FF",
+    "color_info": {
+      "colors": [
+        "#94C853FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3650126319,
+    "img_src": "https://cdn.tigertag.io/img?id=3650126319&v=1798711345",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Light Green",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Light Green",
+    "title": "PETG - Light Green",
+    "updated_at": 1798711345466
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 162,
       "color_g": 153,
       "color_r": 144,
@@ -1610345,6 +1614305,61 @@
     "sku": "B0DKJDLYTM",
     "title": "Matte PLA - Navy Blue",
     "updated_at": 1788262701718
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 86,
+      "color_g": 215,
+      "color_r": 186,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#BAD756FF",
+    "color_info": {
+      "colors": [
+        "#BAD756FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3660736175,
+    "img_src": "https://cdn.tigertag.io/img?id=3660736175&v=1798710693",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Peak Green",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Peak green",
+    "title": "PLA Matte - Peak Green",
+    "updated_at": 1798710693992
   },
   {
     "RFID_Data": {
@@ -1634245,12 +1638260,12 @@
         "#5C4033FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 8011",
       "ral_delta_e": 2.8,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1634266,12 +1638281,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Lotactree Walnut",
+    "name": "Walnut",
     "product_type": "Filament",
     "series": "PLA",
     "sku": "LTP01F04K11",
-    "title": "PLA - Lotactree Walnut",
-    "updated_at": 1788427294164
+    "title": "PLA - Walnut",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -1638206,6 +1642221,61 @@
     "sku": "EXT-PETG-WHITE-175-5KG-7019",
     "title": "PETG - white",
     "updated_at": 1788392492307
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 86,
+      "color_g": 172,
+      "color_r": 41,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#29AC56FF",
+    "color_info": {
+      "colors": [
+        "#29AC56FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3733581487,
+    "img_src": "https://cdn.tigertag.io/img?id=3733581487&v=1798710167",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Dark Green",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-DarkGreen",
+    "title": "PLA Basic - Dark Green",
+    "updated_at": 1798710167126
   },
   {
     "RFID_Data": {
@@ -1643459,14 +1647529,14 @@
         "#D32F2FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3744851491,
@@ -1643476,12 +1647546,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Red (Refill)",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA-E Refill",
     "sku": "LTP18B00K12",
-    "title": "PLA-E Refill - Red (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA-E Refill - Red",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1644453,6 +1648523,61 @@
     "sku": "KEX-K5PLAM-MATTEBLACK-285-1KG",
     "title": "THE K5 PLA M - Matte Black",
     "updated_at": 1788379705674
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 152,
+      "color_g": 87,
+      "color_r": 217,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D95798FF",
+    "color_info": {
+      "colors": [
+        "#D95798FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 3746920705,
+    "img_src": "https://cdn.tigertag.io/img?id=3746920705&v=1798711323",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Magenta",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Magenta",
+    "title": "PETG - Magenta",
+    "updated_at": 1798711323299
   },
   {
     "RFID_Data": {
@@ -1656620,14 +1660745,14 @@
         "#98FF98FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3777360247,
@@ -1656637,12 +1660762,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Mint Green (Refill)",
+    "name": "Mint Green",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01D00K12",
-    "title": "PLA Refill - Mint Green (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Mint Green",
+    "updated_at": 1798707974621
   },
   {
     "RFID_Data": {
@@ -1661579,7 +1665704,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -1661594,14 +1665719,14 @@
         "#AF7C66FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3788619204,
@@ -1661609,14 +1665734,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Mocha Mousse",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-MM-1KG",
     "title": "High Speed PLA - Mocha Mousse",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -1662800,6 +1666925,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 140,
+      "color_g": 137,
+      "color_r": 127,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#7F898CFF",
+    "color_info": {
+      "colors": [
+        "#7F898CFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3790271759,
+    "img_src": "https://cdn.tigertag.io/img?id=3790271759&v=1798710175",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Grey",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Grey",
+    "title": "PLA Silk - Grey",
+    "updated_at": 1798710176149
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 0,
       "color_g": 194,
       "color_r": 242,
@@ -1663409,6 +1667589,61 @@
     "sku": "TC-TPU90A-TRANSPARENT-700G-285",
     "title": "TPU 90A - Transparent",
     "updated_at": 1797766525236
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 164,
+      "color_g": 204,
+      "color_r": 247,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#F7CCA4FF",
+    "color_info": {
+      "colors": [
+        "#F7CCA4FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3791826915,
+    "img_src": "https://cdn.tigertag.io/img?id=3791826915&v=1798710148",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Skin Color",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Flesh Color",
+    "title": "PLA Basic - Skin Color",
+    "updated_at": 1798710148215
   },
   {
     "RFID_Data": {
@@ -1670117,6 +1674352,61 @@
     "sku": "GD-HIPS-ORANGE-175-1KG",
     "title": "HIPS - Orange",
     "updated_at": 1797766531429
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 154,
+      "color_g": 69,
+      "color_r": 53,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#35459AFF",
+    "color_info": {
+      "colors": [
+        "#35459AFF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3808466854,
+    "img_src": "https://cdn.tigertag.io/img?id=3808466854&v=1798710172",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Dark Blue",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-DarkBlue",
+    "title": "PLA Basic - Dark Blue",
+    "updated_at": 1798710172726
   },
   {
     "RFID_Data": {
@@ -1726823,6 +1731113,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 196,
+      "color_g": 161,
+      "color_r": 217,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 92,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Silk",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#D9A1C4FF",
+    "color_info": {
+      "colors": [
+        "#D9A1C4FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 3939856909,
+    "img_src": "https://cdn.tigertag.io/img?id=3939856909&v=1798710190",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Pink",
+    "product_type": "Filament",
+    "series": "PLA Silk",
+    "sku": "GG-PLA(Silk)-Pink",
+    "title": "PLA Silk - Pink",
+    "updated_at": 1798710190409
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 51,
       "color_g": 189,
       "color_r": 227,
@@ -1734188,14 +1738533,14 @@
         "#D32F2FFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3957112844,
@@ -1734205,12 +1738550,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Red (Refill)",
+    "name": "Red",
     "product_type": "Filament",
     "series": "PLA Refill",
     "sku": "LTP01B00K12",
-    "title": "PLA Refill - Red (Refill)",
-    "updated_at": 1788511943075
+    "title": "PLA Refill - Red",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1755743,14 +1760088,14 @@
         "#FFFFFF1A"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4006930972,
@@ -1755760,12 +1760105,12 @@
     "info3": false,
     "material": "PETG",
     "measure": "1000 g",
-    "name": "Lotactree Transparent",
+    "name": "Transparent",
     "product_type": "Filament",
     "series": "PETG",
     "sku": "LTG01L14K11",
-    "title": "PETG - Lotactree Transparent",
-    "updated_at": 1788427232581
+    "title": "PETG - Transparent",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1790069,14 +1794414,14 @@
         "#1565C0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4085563574,
@@ -1790086,12 +1794431,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "250 g",
-    "name": "TPU Blue 250g",
+    "name": "Blue",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01E02G01",
-    "title": "TPU - TPU Blue 250g",
-    "updated_at": 1788427824285
+    "title": "TPU - Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1790918,12 +1795263,12 @@
         "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1790939,12 +1795284,12 @@
     "info3": false,
     "material": "TPU",
     "measure": "1000 g",
-    "name": "TPU Black 1kg",
+    "name": "Black",
     "product_type": "Filament",
     "series": "TPU",
     "sku": "LTT01A01K11",
-    "title": "TPU - TPU Black 1kg",
-    "updated_at": 1788427824285
+    "title": "TPU - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1801306,18 +1805651,18 @@
     "aspect2": "Basic",
     "barcode": "LTA05A01K11",
     "brand": "Lotactree",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1801333,12 +1805678,12 @@
     "info3": false,
     "material": "ABS-CF",
     "measure": "1 kg",
-    "name": "ABS-CF 15",
+    "name": "Black",
     "product_type": "Filament",
     "series": "ABS",
     "sku": "LTA05A01K11",
-    "title": "ABS - ABS-CF 15",
-    "updated_at": 1793721625159
+    "title": "ABS - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1810002,14 +1814347,14 @@
         "#B3E5FCFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 4127077633,
@@ -1810019,12 +1814364,12 @@
     "info3": false,
     "material": "PLA",
     "measure": "1000 g",
-    "name": "Force Glow Light Blue",
+    "name": "Glow Light Blue",
     "product_type": "Filament",
     "series": "PLA Force",
     "sku": "LTP04K01K11",
-    "title": "PLA Force - Force Glow Light Blue",
-    "updated_at": 1788427330314
+    "title": "PLA Force - Glow Light Blue",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {
@@ -1811267,6 +1815612,61 @@
     "sku": "KEX-K3PLA-FORMALGARDEN-175-5KG",
     "title": "THE K3 PLA - Formal Garden",
     "updated_at": 1788379705674
+  },
+  {
+    "RFID_Data": {
+      "color_a": 51,
+      "color_b": 230,
+      "color_g": 233,
+      "color_r": 230,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 67,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Translucent",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E6E9E633",
+    "color_info": {
+      "colors": [
+        "#E6E9E633"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 4130606631,
+    "img_src": "https://cdn.tigertag.io/img?id=4130606631&v=1798710098",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Transparent",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Transparent",
+    "title": "PLA Basic - Transparent",
+    "updated_at": 1798710099112
   },
   {
     "RFID_Data": {
@@ -1848155,6 +1852555,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 188,
+      "color_g": 137,
+      "color_r": 148,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#9489BCFF",
+    "color_info": {
+      "colors": [
+        "#9489BCFF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 4217986954,
+    "img_src": "https://cdn.tigertag.io/img?id=4217986954&v=1798711348",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Purple",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Purple",
+    "title": "PETG - Purple",
+    "updated_at": 1798711348547
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 79,
       "color_g": 158,
       "color_r": 46,
@@ -1849153,6 +1853608,61 @@
     "sku": "B0301002",
     "title": "PLA Matte High Speed - Frost Mint",
     "updated_at": 1788313529326
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 166,
+      "color_g": 200,
+      "color_r": 231,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#E7C8A6FF",
+    "color_info": {
+      "colors": [
+        "#E7C8A6FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 4220108743,
+    "img_src": "https://cdn.tigertag.io/img?id=4220108743&v=1798710696",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Light Brown",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Light brown",
+    "title": "PLA Matte - Light Brown",
+    "updated_at": 1798710697075
   },
   {
     "RFID_Data": {
@@ -1862453,6 +1866963,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 164,
+      "color_g": 89,
+      "color_r": 100,
+      "data1": 56,
+      "data2": 230,
+      "data3": 250,
+      "data4": 55,
+      "data5": null,
+      "data6": 70,
+      "data7": 80,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38256,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#6459A4FF",
+    "color_info": {
+      "colors": [
+        "#6459A4FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 4248549928,
+    "img_src": "https://cdn.tigertag.io/img?id=4248549928&v=1798711369",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PETG",
+    "measure": "1000 g",
+    "name": "Klein Purple",
+    "product_type": "Filament",
+    "series": "PETG",
+    "sku": "GG-PETG-Klein Blue",
+    "title": "PETG - Klein Purple",
+    "updated_at": 1798711369686
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 0,
       "color_g": 0,
       "color_r": 0,
@@ -1869570,6 +1874135,61 @@
     "sku": "RBS15467",
     "title": "Matte PLA - Grey",
     "updated_at": 1797766536236
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
+      "color_b": 68,
+      "color_g": 120,
+      "color_r": 236,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 104,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Basic",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#EC7844FF",
+    "color_info": {
+      "colors": [
+        "#EC7844FF"
+      ],
+      "pantone": null,
+      "pantones": null,
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": null,
+      "ral_sources": null,
+      "rals": null,
+      "type": "mono"
+    },
+    "id": 4264432774,
+    "img_src": "https://cdn.tigertag.io/img?id=4264432774&v=1798710136",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Orange",
+    "product_type": "Filament",
+    "series": "PLA Basic",
+    "sku": "GG-PLA(Basic)-Orange",
+    "title": "PLA Basic - Orange",
+    "updated_at": 1798710136795
   },
   {
     "RFID_Data": {
@@ -1878150,6 +1882770,61 @@
   {
     "RFID_Data": {
       "color_a": 255,
+      "color_b": 230,
+      "color_g": 220,
+      "color_r": 169,
+      "data1": 56,
+      "data2": 190,
+      "data3": 220,
+      "data4": 50,
+      "data5": null,
+      "data6": 45,
+      "data7": 60,
+      "id_aspect1": 247,
+      "id_aspect2": null,
+      "id_brand": 4538,
+      "id_material": 38219,
+      "id_type": 142,
+      "id_unit": 21,
+      "measure": 1000
+    },
+    "aspect1": "Matt",
+    "aspect2": null,
+    "barcode": null,
+    "brand": "G&G",
+    "color": "#A9DCE6FF",
+    "color_info": {
+      "colors": [
+        "#A9DCE6FF"
+      ],
+      "pantone": null,
+      "pantones": [],
+      "ral": null,
+      "ral_delta_e": null,
+      "ral_source": null,
+      "ral_source_url": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
+      "type": "mono"
+    },
+    "id": 4287205718,
+    "img_src": "https://cdn.tigertag.io/img?id=4287205718&v=1798710585",
+    "info1": false,
+    "info2": false,
+    "info3": false,
+    "material": "PLA",
+    "measure": "1000 g",
+    "name": "Ocean Blue",
+    "product_type": "Filament",
+    "series": "PLA Matte",
+    "sku": "GG-PLA(Matte)-Sea blue",
+    "title": "PLA Matte - Ocean Blue",
+    "updated_at": 1798710680771
+  },
+  {
+    "RFID_Data": {
+      "color_a": 255,
       "color_b": 148,
       "color_g": 146,
       "color_r": 142,
@@ -1878671,18 +1883346,18 @@
     "aspect2": null,
     "barcode": "LTG04A01K11",
     "brand": "Lotactree",
-    "color": "#000000",
+    "color": "#000000FF",
     "color_info": {
       "colors": [
-        "#000000"
+        "#000000FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9005",
       "ral_delta_e": 2.1,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -1878698,12 +1883373,12 @@
     "info3": false,
     "material": "PETG-CF",
     "measure": "1 kg",
-    "name": "PETG-CF 20",
+    "name": "Black",
     "product_type": "Filament",
     "series": "PETG",
     "sku": "LTG04A01K11",
-    "title": "PETG - PETG-CF 20",
-    "updated_at": 1793722660584
+    "title": "PETG - Black",
+    "updated_at": 1798707974622
   },
   {
     "RFID_Data": {

@@ -4346,7 +4346,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -4361,14 +4361,14 @@
         "#45B34BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 571495522,
@@ -4376,14 +4376,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Green",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-GN-1KG",
     "title": "High Speed PLA - Green",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -7789,7 +7789,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -7804,14 +7804,14 @@
         "#E1E1E1FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 926716147,
@@ -7819,14 +7819,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "White",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-WT-1KG",
     "title": "High Speed PLA - White",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -10045,7 +10045,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -10060,14 +10060,14 @@
         "#2A3FA0FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1271640943,
@@ -10075,14 +10075,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Blue(Klein Blue)",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-BL-1KG",
     "title": "High Speed PLA - Blue(Klein Blue)",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -11043,7 +11043,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -11058,12 +11058,12 @@
         "#44484BFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 7024",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -11077,14 +11077,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Grey",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-GREY",
     "title": "High Speed PLA - Grey",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -11727,7 +11727,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -11742,14 +11742,14 @@
         "#FAEA0CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 1493780857,
@@ -11757,14 +11757,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Yellow",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-YL-1KG",
     "title": "High Speed PLA - Yellow",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -17123,7 +17123,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -17138,12 +17138,12 @@
         "#2C2C2CFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 9004",
       "ral_delta_e": 2,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -17157,14 +17157,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Black",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-BK-1KG",
     "title": "High Speed PLA - Black",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -19410,7 +19410,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -19425,14 +19425,14 @@
         "#EB7EA5FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 2595123435,
@@ -19440,14 +19440,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Pink",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-PK-1KG",
     "title": "High Speed PLA - Pink",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -22208,7 +22208,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -22223,12 +22223,12 @@
         "#B73931FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 3016",
       "ral_delta_e": 2.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -22242,14 +22242,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Red",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-RD-1KG",
     "title": "High Speed PLA - Red",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -24197,7 +24197,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -24212,14 +24212,14 @@
         "#7ED957FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3152553764,
@@ -24227,14 +24227,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Jelly Green",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-JG-1KG",
     "title": "High Speed PLA - Jelly Green",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -25903,7 +25903,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -25918,14 +25918,14 @@
         "#F88B7EFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3362429235,
@@ -25933,14 +25933,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Coral Pink",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-CP-1KG",
     "title": "High Speed PLA - Coral Pink",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -26013,14 +26013,14 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
     },
     "aspect1": "Basic",
     "aspect2": null,
-    "barcode": "6949575276578",
+    "barcode": null,
     "brand": "Sunlu",
     "color": "#4D663DFF",
     "color_info": {
@@ -26028,14 +26028,14 @@
         "#4D663DFF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3406441789,
@@ -26043,14 +26043,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Olive Green",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-OG-1KG",
     "title": "High Speed PLA - Olive Green",
-    "updated_at": 1788312848517
+    "updated_at": 1798708814761
   },
   {
     "RFID_Data": {
@@ -26630,7 +26630,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -26645,12 +26645,12 @@
         "#F87832FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": "RAL 2008",
       "ral_delta_e": 1.3,
       "ral_source": "auto",
       "ral_source_url": null,
-      "ral_source_urls": null,
+      "ral_source_urls": [],
       "ral_sources": [
         "auto"
       ],
@@ -26664,14 +26664,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Orange",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-OR-1KG",
     "title": "High Speed PLA - Orange",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
@@ -29110,7 +29110,7 @@
       "id_aspect1": 104,
       "id_aspect2": null,
       "id_brand": 51857,
-      "id_material": 38219,
+      "id_material": 24629,
       "id_type": 142,
       "id_unit": 21,
       "measure": 1000
@@ -29125,14 +29125,14 @@
         "#AF7C66FF"
       ],
       "pantone": null,
-      "pantones": null,
+      "pantones": [],
       "ral": null,
       "ral_delta_e": null,
       "ral_source": null,
       "ral_source_url": null,
-      "ral_source_urls": null,
-      "ral_sources": null,
-      "rals": null,
+      "ral_source_urls": [],
+      "ral_sources": [],
+      "rals": [],
       "type": "mono"
     },
     "id": 3788619204,
@@ -29140,14 +29140,14 @@
     "info1": false,
     "info2": false,
     "info3": false,
-    "material": "PLA",
+    "material": "PLA High Speed",
     "measure": "1000 g",
     "name": "Mocha Mousse",
     "product_type": "Filament",
     "series": "High Speed PLA",
     "sku": "SL-HSPLA-MM-1KG",
     "title": "High Speed PLA - Mocha Mousse",
-    "updated_at": 1788312848517
+    "updated_at": 1798708575931
   },
   {
     "RFID_Data": {
