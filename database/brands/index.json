@@ -1,8 +1,8 @@
 {
   "format": 1,
   "source": "id_catalog.json",
-  "sourceSha256": "f3f7c7e60cd005e23e5fbadad7dde5c04a21658aea80b7098fded5276c4c283d",
-  "products": 33691,
+  "sourceSha256": "b1d5589ebf2f36e761b79e8c80b12a622f2063ca0c5aa438caecaf95ec27b3ba",
+  "products": 34220,
   "unassigned": 3,
   "brands": [
     {
@@ -132,6 +132,14 @@
       "entries": 171,
       "bytes": 219045,
       "sha256": "b77b6b04dd1945829a7da60186eaaa6a8c3c97929075162f760c424c25318945"
+    },
+    {
+      "id_brand": 64852,
+      "brand": "AllTo3D",
+      "file": "id_allto3d.json",
+      "entries": 264,
+      "bytes": 346143,
+      "sha256": "83b6d21646bd3141ba575f9b2c1ce94525407349e34d00a942020e4d37aa5daa"
     },
     {
       "id_brand": 32587,
@@ -918,6 +926,14 @@
       "sha256": "e77fef398dadb80742bc993fbed5082b021a35911be76fc61234d12d6d8e60c2"
     },
     {
+      "id_brand": 54487,
+      "brand": "NAGA",
+      "file": "id_naga.json",
+      "entries": 235,
+      "bytes": 297283,
+      "sha256": "f99f5f5414628358914ceee6949e1382f5b7c4cf0c7d565213937d565833c21b"
+    },
+    {
       "id_brand": 55763,
       "brand": "Nanovia",
       "file": "id_nanovia.json",
@@ -1225,9 +1241,9 @@
       "id_brand": 17095,
       "brand": "Sting3D",
       "file": "id_sting3d.json",
-      "entries": 125,
-      "bytes": 158907,
-      "sha256": "84a89f7da6b40055fb0eebc24288e7ea97fe0bf3c8ae337377012761a7f74b30"
+      "entries": 155,
+      "bytes": 199243,
+      "sha256": "4c2f300b6e192869deaf17397470d92a9853541f6e3d320c0d57eb1bc0ecee66"
     },
     {
       "id_brand": 40853,
